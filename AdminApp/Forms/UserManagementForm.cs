@@ -1,0 +1,32 @@
+﻿using System;
+using System.Windows.Forms;
+
+namespace AdminApp.Forms
+{
+    public partial class UserManagementForm : Form
+    {
+        public UserManagementForm()
+        {
+            InitializeComponent();
+        }
+
+        private void UserManagementForm_Load(object sender, EventArgs e)
+        {
+            btnSystemUsers_Click(this, EventArgs.Empty);
+        }
+
+        private void btnSystemUsers_Click(object sender, EventArgs e)
+        {
+            panelContent.Controls.Clear(); // Xóa control cũ
+            SystemUserControl sysUserCtrl = new SystemUserControl();
+            sysUserCtrl.Dock = DockStyle.Fill; // Chiếm toàn bộ panel
+            panelContent.Controls.Add(sysUserCtrl); // Thêm vào
+        }
+
+        private void butExit_Click(object sender, EventArgs e)
+        {
+            Application.Exit();
+        }
+
+    }
+}
