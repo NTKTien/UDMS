@@ -31,102 +31,20 @@
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
-            this.panelTop = new System.Windows.Forms.Panel();
-            this.guna2PictureBox1 = new Guna.UI2.WinForms.Guna2PictureBox();
-            this.textSearch = new Guna.UI2.WinForms.Guna2TextBox();
-            this.butRevoke = new Guna.UI2.WinForms.Guna2Button();
-            this.butGrant = new Guna.UI2.WinForms.Guna2Button();
             this.dgvUsers = new Guna.UI2.WinForms.Guna2DataGridView();
             this.USERNAME = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.GRANTED_ROLE = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.ADMIN_OPTION = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.DEFAULT_ROLE = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.INHERITED = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.panelTop.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).BeginInit();
+            this.ACCOUNT_STATUS = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.CREATED = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.EXPIRY_DATE = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.LAST_LOGIN = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.butAddUser = new Guna.UI2.WinForms.Guna2Button();
+            this.butDelete = new Guna.UI2.WinForms.Guna2Button();
+            this.textSearch = new Guna.UI2.WinForms.Guna2TextBox();
+            this.butEdit = new Guna.UI2.WinForms.Guna2Button();
+            this.guna2PictureBox1 = new Guna.UI2.WinForms.Guna2PictureBox();
             ((System.ComponentModel.ISupportInitialize)(this.dgvUsers)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).BeginInit();
             this.SuspendLayout();
-            // 
-            // panelTop
-            // 
-            this.panelTop.Controls.Add(this.guna2PictureBox1);
-            this.panelTop.Controls.Add(this.textSearch);
-            this.panelTop.Controls.Add(this.butRevoke);
-            this.panelTop.Controls.Add(this.butGrant);
-            this.panelTop.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panelTop.Location = new System.Drawing.Point(0, 0);
-            this.panelTop.Name = "panelTop";
-            this.panelTop.Size = new System.Drawing.Size(1355, 64);
-            this.panelTop.TabIndex = 0;
-            this.panelTop.Paint += new System.Windows.Forms.PaintEventHandler(this.panelTop_Paint);
-            // 
-            // guna2PictureBox1
-            // 
-            this.guna2PictureBox1.BackColor = System.Drawing.Color.White;
-            this.guna2PictureBox1.Image = global::AdminApp.Properties.Resources.search_icon;
-            this.guna2PictureBox1.ImageRotate = 0F;
-            this.guna2PictureBox1.Location = new System.Drawing.Point(1281, 13);
-            this.guna2PictureBox1.Name = "guna2PictureBox1";
-            this.guna2PictureBox1.Size = new System.Drawing.Size(32, 35);
-            this.guna2PictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.guna2PictureBox1.TabIndex = 3;
-            this.guna2PictureBox1.TabStop = false;
-            this.guna2PictureBox1.Click += new System.EventHandler(this.guna2PictureBox1_Click);
-            // 
-            // textSearch
-            // 
-            this.textSearch.Cursor = System.Windows.Forms.Cursors.IBeam;
-            this.textSearch.DefaultText = "";
-            this.textSearch.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
-            this.textSearch.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
-            this.textSearch.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.textSearch.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.textSearch.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.textSearch.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.textSearch.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.textSearch.Location = new System.Drawing.Point(977, 13);
-            this.textSearch.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
-            this.textSearch.Name = "textSearch";
-            this.textSearch.PlaceholderText = "";
-            this.textSearch.SelectedText = "";
-            this.textSearch.Size = new System.Drawing.Size(336, 39);
-            this.textSearch.TabIndex = 2;
-            // 
-            // butRevoke
-            // 
-            this.butRevoke.BorderColor = System.Drawing.Color.White;
-            this.butRevoke.BorderRadius = 7;
-            this.butRevoke.BorderThickness = 2;
-            this.butRevoke.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.butRevoke.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.butRevoke.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.butRevoke.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.butRevoke.FillColor = System.Drawing.Color.Red;
-            this.butRevoke.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.butRevoke.ForeColor = System.Drawing.Color.Black;
-            this.butRevoke.Location = new System.Drawing.Point(182, 15);
-            this.butRevoke.Name = "butRevoke";
-            this.butRevoke.Size = new System.Drawing.Size(107, 37);
-            this.butRevoke.TabIndex = 1;
-            this.butRevoke.Text = "Revoke";
-            // 
-            // butGrant
-            // 
-            this.butGrant.BorderColor = System.Drawing.Color.WhiteSmoke;
-            this.butGrant.BorderRadius = 7;
-            this.butGrant.BorderThickness = 3;
-            this.butGrant.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.butGrant.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.butGrant.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.butGrant.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.butGrant.FillColor = System.Drawing.Color.LimeGreen;
-            this.butGrant.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.butGrant.ForeColor = System.Drawing.Color.Black;
-            this.butGrant.Location = new System.Drawing.Point(30, 15);
-            this.butGrant.Name = "butGrant";
-            this.butGrant.Size = new System.Drawing.Size(107, 37);
-            this.butGrant.TabIndex = 0;
-            this.butGrant.Text = "Grant";
             // 
             // dgvUsers
             // 
@@ -145,10 +63,10 @@
             this.dgvUsers.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.EnableResizing;
             this.dgvUsers.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.USERNAME,
-            this.GRANTED_ROLE,
-            this.ADMIN_OPTION,
-            this.DEFAULT_ROLE,
-            this.INHERITED});
+            this.ACCOUNT_STATUS,
+            this.CREATED,
+            this.EXPIRY_DATE,
+            this.LAST_LOGIN});
             dataGridViewCellStyle6.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle6.BackColor = System.Drawing.Color.White;
             dataGridViewCellStyle6.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -190,72 +108,160 @@
             // 
             // USERNAME
             // 
-            this.USERNAME.FillWeight = 72.23115F;
+            this.USERNAME.FillWeight = 30.92783F;
             this.USERNAME.HeaderText = "USERNAME";
             this.USERNAME.MinimumWidth = 6;
             this.USERNAME.Name = "USERNAME";
             // 
-            // GRANTED_ROLE
+            // ACCOUNT_STATUS
             // 
-            this.GRANTED_ROLE.FillWeight = 88.48768F;
-            this.GRANTED_ROLE.HeaderText = "GRANTED_ROLE";
-            this.GRANTED_ROLE.MinimumWidth = 6;
-            this.GRANTED_ROLE.Name = "GRANTED_ROLE";
+            this.ACCOUNT_STATUS.FillWeight = 30.92783F;
+            this.ACCOUNT_STATUS.HeaderText = "ACCOUNT_STATUS";
+            this.ACCOUNT_STATUS.MinimumWidth = 6;
+            this.ACCOUNT_STATUS.Name = "ACCOUNT_STATUS";
             // 
-            // ADMIN_OPTION
+            // CREATED
             // 
-            this.ADMIN_OPTION.FillWeight = 102.5449F;
-            this.ADMIN_OPTION.HeaderText = "ADMIN_OPTION";
-            this.ADMIN_OPTION.MinimumWidth = 6;
-            this.ADMIN_OPTION.Name = "ADMIN_OPTION";
+            this.CREATED.FillWeight = 30.92783F;
+            this.CREATED.HeaderText = "CREATED";
+            this.CREATED.MinimumWidth = 6;
+            this.CREATED.Name = "CREATED";
             // 
-            // DEFAULT_ROLE
+            // EXPIRY_DATE
             // 
-            this.DEFAULT_ROLE.FillWeight = 113.4332F;
-            this.DEFAULT_ROLE.HeaderText = "DEFAULT_ROLE";
-            this.DEFAULT_ROLE.MinimumWidth = 6;
-            this.DEFAULT_ROLE.Name = "DEFAULT_ROLE";
+            this.EXPIRY_DATE.FillWeight = 30.92783F;
+            this.EXPIRY_DATE.HeaderText = "EXPIRY_DATE";
+            this.EXPIRY_DATE.MinimumWidth = 6;
+            this.EXPIRY_DATE.Name = "EXPIRY_DATE";
             // 
-            // INHERITED
+            // LAST_LOGIN
             // 
-            this.INHERITED.FillWeight = 123.3032F;
-            this.INHERITED.HeaderText = "INHERITED";
-            this.INHERITED.MinimumWidth = 6;
-            this.INHERITED.Name = "INHERITED";
+            this.LAST_LOGIN.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
+            this.LAST_LOGIN.FillWeight = 270F;
+            this.LAST_LOGIN.HeaderText = "LAST_LOGIN";
+            this.LAST_LOGIN.MinimumWidth = 270;
+            this.LAST_LOGIN.Name = "LAST_LOGIN";
+            this.LAST_LOGIN.Width = 270;
+            // 
+            // butAddUser
+            // 
+            this.butAddUser.BorderColor = System.Drawing.Color.WhiteSmoke;
+            this.butAddUser.BorderRadius = 7;
+            this.butAddUser.BorderThickness = 3;
+            this.butAddUser.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butAddUser.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butAddUser.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butAddUser.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butAddUser.FillColor = System.Drawing.Color.LimeGreen;
+            this.butAddUser.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.butAddUser.ForeColor = System.Drawing.Color.Black;
+            this.butAddUser.Location = new System.Drawing.Point(30, 37);
+            this.butAddUser.Name = "butAddUser";
+            this.butAddUser.Size = new System.Drawing.Size(107, 37);
+            this.butAddUser.TabIndex = 0;
+            this.butAddUser.Text = "Add";
+            this.butAddUser.Click += new System.EventHandler(this.butAddUser_Click);
+            // 
+            // butDelete
+            // 
+            this.butDelete.BorderColor = System.Drawing.Color.WhiteSmoke;
+            this.butDelete.BorderRadius = 7;
+            this.butDelete.BorderThickness = 3;
+            this.butDelete.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butDelete.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butDelete.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butDelete.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butDelete.FillColor = System.Drawing.Color.Red;
+            this.butDelete.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.butDelete.ForeColor = System.Drawing.Color.Black;
+            this.butDelete.Location = new System.Drawing.Point(318, 37);
+            this.butDelete.Name = "butDelete";
+            this.butDelete.Size = new System.Drawing.Size(107, 37);
+            this.butDelete.TabIndex = 0;
+            this.butDelete.Text = "Delete";
+            this.butDelete.Click += new System.EventHandler(this.butDelete_Click);
+            // 
+            // textSearch
+            // 
+            this.textSearch.Cursor = System.Windows.Forms.Cursors.IBeam;
+            this.textSearch.DefaultText = "";
+            this.textSearch.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
+            this.textSearch.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
+            this.textSearch.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.textSearch.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.textSearch.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.textSearch.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.textSearch.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.textSearch.Location = new System.Drawing.Point(977, 37);
+            this.textSearch.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.textSearch.Name = "textSearch";
+            this.textSearch.PlaceholderText = "";
+            this.textSearch.SelectedText = "";
+            this.textSearch.Size = new System.Drawing.Size(336, 39);
+            this.textSearch.TabIndex = 3;
+            this.textSearch.TextChanged += new System.EventHandler(this.textSearch_TextChanged);
+            // 
+            // butEdit
+            // 
+            this.butEdit.BorderColor = System.Drawing.Color.WhiteSmoke;
+            this.butEdit.BorderRadius = 7;
+            this.butEdit.BorderThickness = 3;
+            this.butEdit.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butEdit.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butEdit.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butEdit.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butEdit.FillColor = System.Drawing.Color.LimeGreen;
+            this.butEdit.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.butEdit.ForeColor = System.Drawing.Color.Black;
+            this.butEdit.Location = new System.Drawing.Point(173, 37);
+            this.butEdit.Name = "butEdit";
+            this.butEdit.Size = new System.Drawing.Size(107, 37);
+            this.butEdit.TabIndex = 0;
+            this.butEdit.Text = "Edit";
+            this.butEdit.Click += new System.EventHandler(this.butEdit_Click);
+            // 
+            // guna2PictureBox1
+            // 
+            this.guna2PictureBox1.BackColor = System.Drawing.Color.White;
+            this.guna2PictureBox1.Image = global::AdminApp.Properties.Resources.search_icon;
+            this.guna2PictureBox1.ImageRotate = 0F;
+            this.guna2PictureBox1.Location = new System.Drawing.Point(1274, 38);
+            this.guna2PictureBox1.Name = "guna2PictureBox1";
+            this.guna2PictureBox1.Size = new System.Drawing.Size(39, 36);
+            this.guna2PictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.guna2PictureBox1.TabIndex = 4;
+            this.guna2PictureBox1.TabStop = false;
             // 
             // SystemUserControl
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(120F, 120F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.LightBlue;
+            this.Controls.Add(this.guna2PictureBox1);
+            this.Controls.Add(this.textSearch);
             this.Controls.Add(this.dgvUsers);
-            this.Controls.Add(this.panelTop);
+            this.Controls.Add(this.butDelete);
+            this.Controls.Add(this.butEdit);
+            this.Controls.Add(this.butAddUser);
             this.Name = "SystemUserControl";
             this.Size = new System.Drawing.Size(1355, 649);
-            this.panelTop.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvUsers)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).EndInit();
             this.ResumeLayout(false);
 
         }
 
         #endregion
-
-        private System.Windows.Forms.Panel panelTop;
-        private Guna.UI2.WinForms.Guna2Button butGrant;
-        private Guna.UI2.WinForms.Guna2Button butRevoke;
-        private Guna.UI2.WinForms.Guna2TextBox textSearch;
-        private Guna.UI2.WinForms.Guna2PictureBox guna2PictureBox1;
         private Guna.UI2.WinForms.Guna2DataGridView dgvUsers;
-        private System.Windows.Forms.DataGridViewTextBoxColumn userName;
-        private System.Windows.Forms.DataGridViewTextBoxColumn grantedRole;
-        private System.Windows.Forms.DataGridViewTextBoxColumn adminOption;
-        private System.Windows.Forms.DataGridViewTextBoxColumn defaulRole;
-        private System.Windows.Forms.DataGridViewTextBoxColumn inheritedColumn;
+        private Guna.UI2.WinForms.Guna2Button butAddUser;
+        private Guna.UI2.WinForms.Guna2Button butDelete;
+        private Guna.UI2.WinForms.Guna2TextBox textSearch;
         private System.Windows.Forms.DataGridViewTextBoxColumn USERNAME;
-        private System.Windows.Forms.DataGridViewTextBoxColumn GRANTED_ROLE;
-        private System.Windows.Forms.DataGridViewTextBoxColumn ADMIN_OPTION;
-        private System.Windows.Forms.DataGridViewTextBoxColumn DEFAULT_ROLE;
-        private System.Windows.Forms.DataGridViewTextBoxColumn INHERITED;
+        private System.Windows.Forms.DataGridViewTextBoxColumn ACCOUNT_STATUS;
+        private System.Windows.Forms.DataGridViewTextBoxColumn CREATED;
+        private System.Windows.Forms.DataGridViewTextBoxColumn EXPIRY_DATE;
+        private System.Windows.Forms.DataGridViewTextBoxColumn LAST_LOGIN;
+        private Guna.UI2.WinForms.Guna2Button butEdit;
+        private Guna.UI2.WinForms.Guna2PictureBox guna2PictureBox1;
     }
 }

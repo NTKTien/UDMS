@@ -28,5 +28,12 @@ namespace AdminApp.Forms
             Application.Exit();
         }
 
+        private void guna2Button3_Click(object sender, EventArgs e)
+        {
+            panelContent.Controls.Clear(); // Xóa control cũ
+            SystemRoleControl sysRoleCtrl = new SystemRoleControl();
+            sysRoleCtrl.Dock = DockStyle.Fill; // Chiếm toàn bộ panel
+            panelContent.Controls.Add(sysRoleCtrl); // Thêm vào
+        }
     }
 }

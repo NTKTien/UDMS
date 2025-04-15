@@ -17,26 +17,13 @@ namespace AdminApp.Forms
             InitializeComponent();
         }
 
-        private void Login_Load(object sender, EventArgs e)
-        {
-            cbRole.Items.Add("default");
-            cbRole.Items.Add("SYSDBA");
-            cbRole.Items.Add("SYSOPER");
-            cbRole.Items.Add("SYSBACKUP");
-            cbRole.Items.Add("SYSDG");
-            cbRole.Items.Add("SYSKM");
-            cbRole.Items.Add("SYSASM");
-            cbRole.SelectedIndex = 0;
-        }
-
         private void butLogin_Click(object sender, EventArgs e)
         {
             string username = tbUsername.Text.Trim();
             string password = tbPass.Text;
-            string role = cbRole.SelectedItem?.ToString();
 
             // Kiểm tra các trường đã nhập chưa
-            if (string.IsNullOrEmpty(username) || string.IsNullOrEmpty(password) || string.IsNullOrEmpty(role))
+            if (string.IsNullOrEmpty(username) || string.IsNullOrEmpty(password))
             {
                 MessageBox.Show("Vui lòng nhập đầy đủ Tên đăng nhập, Mật khẩu và Role.", "Thiếu thông tin", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
@@ -44,7 +31,7 @@ namespace AdminApp.Forms
 
             try
             {
-                OracleHelper.SetConnection(username, password, role);
+                OracleHelper.SetConnection(username, password);
 
                 // Kiểm tra kết nối bằng cách chạy query đơn giản
                 OracleHelper.ExecuteQuery("SELECT 1 FROM DUAL");

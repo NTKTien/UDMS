@@ -36,8 +36,6 @@
             this.tbUsername = new Guna.UI2.WinForms.Guna2TextBox();
             this.labelPassword = new System.Windows.Forms.Label();
             this.tbPass = new Guna.UI2.WinForms.Guna2TextBox();
-            this.cbRole = new Guna.UI2.WinForms.Guna2ComboBox();
-            this.labelRole = new System.Windows.Forms.Label();
             this.butLogin = new Guna.UI2.WinForms.Guna2Button();
             this.panelHeader.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).BeginInit();
@@ -157,32 +155,6 @@
             this.tbPass.TabIndex = 2;
             this.tbPass.UseSystemPasswordChar = true;
             // 
-            // cbRole
-            // 
-            this.cbRole.BackColor = System.Drawing.Color.Transparent;
-            this.cbRole.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
-            this.cbRole.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cbRole.FocusedColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.cbRole.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.cbRole.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.cbRole.ForeColor = System.Drawing.Color.Black;
-            this.cbRole.ItemHeight = 30;
-            this.cbRole.Location = new System.Drawing.Point(94, 446);
-            this.cbRole.Name = "cbRole";
-            this.cbRole.Size = new System.Drawing.Size(140, 36);
-            this.cbRole.TabIndex = 3;
-            // 
-            // labelRole
-            // 
-            this.labelRole.AutoSize = true;
-            this.labelRole.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelRole.ForeColor = System.Drawing.Color.CornflowerBlue;
-            this.labelRole.Location = new System.Drawing.Point(89, 415);
-            this.labelRole.Name = "labelRole";
-            this.labelRole.Size = new System.Drawing.Size(54, 28);
-            this.labelRole.TabIndex = 1;
-            this.labelRole.Text = "Role";
-            // 
             // butLogin
             // 
             this.butLogin.AutoRoundedCorners = true;
@@ -193,7 +165,7 @@
             this.butLogin.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(192)))));
             this.butLogin.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.butLogin.ForeColor = System.Drawing.Color.White;
-            this.butLogin.Location = new System.Drawing.Point(172, 560);
+            this.butLogin.Location = new System.Drawing.Point(171, 427);
             this.butLogin.Name = "butLogin";
             this.butLogin.Size = new System.Drawing.Size(141, 45);
             this.butLogin.TabIndex = 4;
@@ -204,11 +176,9 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 23F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(496, 647);
+            this.ClientSize = new System.Drawing.Size(496, 507);
             this.Controls.Add(this.butLogin);
-            this.Controls.Add(this.cbRole);
             this.Controls.Add(this.tbPass);
-            this.Controls.Add(this.labelRole);
             this.Controls.Add(this.labelPassword);
             this.Controls.Add(this.tbUsername);
             this.Controls.Add(this.labelUsername);
@@ -219,7 +189,6 @@
             this.Name = "Login";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Login";
-            this.Load += new System.EventHandler(this.Login_Load);
             this.panelHeader.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).EndInit();
             this.ResumeLayout(false);
@@ -234,8 +203,6 @@
         private Guna.UI2.WinForms.Guna2TextBox tbUsername;
         private System.Windows.Forms.Label labelPassword;
         private Guna.UI2.WinForms.Guna2TextBox tbPass;
-        private Guna.UI2.WinForms.Guna2ComboBox cbRole;
-        private System.Windows.Forms.Label labelRole;
         private Guna.UI2.WinForms.Guna2Button butLogin;
         private System.Windows.Forms.Label labelHeader;
         private Guna.UI2.WinForms.Guna2PictureBox guna2PictureBox1;

@@ -8,18 +8,14 @@ public static class OracleHelper
 {
     public static string ConnectionString { get; set; }
 
-    public static void SetConnection(string user, string password, string role)
+    public static void SetConnection(string user, string password)
     {
-        string connRole = "";
 
-        if (role != "default")
-        {
-            connRole = $"DBA Privilege={role};";
-        }
+        ConnectionString = $"User Id={user};Password={password};Data Source=localhost:1521/pdbQLDLNB;";
 
-        ConnectionString = $"User Id={user};Password={password};{connRole}Data Source=localhost:1521/xe;";
         GlobalInfo.ConnectionString = ConnectionString;
     }
+
 
     public static DataTable ExecuteQuery(string query)
     {
