@@ -42,7 +42,8 @@
             this.textSearch = new Guna.UI2.WinForms.Guna2TextBox();
             this.butEdit = new Guna.UI2.WinForms.Guna2Button();
             this.guna2PictureBox1 = new Guna.UI2.WinForms.Guna2PictureBox();
-            this.guna2Button1 = new Guna.UI2.WinForms.Guna2Button();
+            this.butRevokeUser = new Guna.UI2.WinForms.Guna2Button();
+            this.butGrantUser = new Guna.UI2.WinForms.Guna2Button();
             ((System.ComponentModel.ISupportInitialize)(this.dgvUsers)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).BeginInit();
             this.SuspendLayout();
@@ -233,30 +234,50 @@
             this.guna2PictureBox1.TabIndex = 4;
             this.guna2PictureBox1.TabStop = false;
             // 
-            // guna2Button1
+            // butRevokeUser
             // 
-            this.guna2Button1.BorderColor = System.Drawing.Color.WhiteSmoke;
-            this.guna2Button1.BorderRadius = 7;
-            this.guna2Button1.BorderThickness = 3;
-            this.guna2Button1.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.guna2Button1.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.guna2Button1.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.guna2Button1.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.guna2Button1.FillColor = System.Drawing.Color.LimeGreen;
-            this.guna2Button1.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.guna2Button1.ForeColor = System.Drawing.Color.Black;
-            this.guna2Button1.Location = new System.Drawing.Point(484, 37);
-            this.guna2Button1.Name = "guna2Button1";
-            this.guna2Button1.Size = new System.Drawing.Size(107, 37);
-            this.guna2Button1.TabIndex = 5;
-            this.guna2Button1.Text = "Edit";
+            this.butRevokeUser.BorderColor = System.Drawing.Color.WhiteSmoke;
+            this.butRevokeUser.BorderRadius = 7;
+            this.butRevokeUser.BorderThickness = 3;
+            this.butRevokeUser.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butRevokeUser.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butRevokeUser.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butRevokeUser.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butRevokeUser.FillColor = System.Drawing.Color.Red;
+            this.butRevokeUser.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.butRevokeUser.ForeColor = System.Drawing.Color.Black;
+            this.butRevokeUser.Location = new System.Drawing.Point(621, 37);
+            this.butRevokeUser.Name = "butRevokeUser";
+            this.butRevokeUser.Size = new System.Drawing.Size(107, 37);
+            this.butRevokeUser.TabIndex = 15;
+            this.butRevokeUser.Text = "Revoke";
+            // 
+            // butGrantUser
+            // 
+            this.butGrantUser.BorderColor = System.Drawing.Color.WhiteSmoke;
+            this.butGrantUser.BorderRadius = 7;
+            this.butGrantUser.BorderThickness = 3;
+            this.butGrantUser.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butGrantUser.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butGrantUser.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butGrantUser.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butGrantUser.FillColor = System.Drawing.Color.LimeGreen;
+            this.butGrantUser.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.butGrantUser.ForeColor = System.Drawing.Color.Black;
+            this.butGrantUser.Location = new System.Drawing.Point(477, 37);
+            this.butGrantUser.Name = "butGrantUser";
+            this.butGrantUser.Size = new System.Drawing.Size(107, 37);
+            this.butGrantUser.TabIndex = 14;
+            this.butGrantUser.Text = "Grant";
+            this.butGrantUser.Click += new System.EventHandler(this.butGrantUser_Click);
             // 
             // SystemUserControl
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(120F, 120F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.LightBlue;
-            this.Controls.Add(this.guna2Button1);
+            this.Controls.Add(this.butRevokeUser);
+            this.Controls.Add(this.butGrantUser);
             this.Controls.Add(this.guna2PictureBox1);
             this.Controls.Add(this.textSearch);
             this.Controls.Add(this.dgvUsers);
@@ -283,6 +304,7 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn LAST_LOGIN;
         private Guna.UI2.WinForms.Guna2Button butEdit;
         private Guna.UI2.WinForms.Guna2PictureBox guna2PictureBox1;
-        private Guna.UI2.WinForms.Guna2Button guna2Button1;
+        private Guna.UI2.WinForms.Guna2Button butRevokeUser;
+        private Guna.UI2.WinForms.Guna2Button butGrantUser;
     }
 }

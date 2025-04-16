@@ -141,8 +141,7 @@
             this.tbUsername.PlaceholderText = "";
             this.tbUsername.SelectedText = "";
             this.tbUsername.Size = new System.Drawing.Size(276, 60);
-            this.tbUsername.TabIndex = 16;
-            // 
+            this.tbUsername.TabIndex = 16;            // 
             // labelUsername
             // 
             this.labelUsername.AutoSize = true;

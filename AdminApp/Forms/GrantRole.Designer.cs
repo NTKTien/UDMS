@@ -60,7 +60,6 @@
             this.butConfirmGrantRole.Size = new System.Drawing.Size(107, 37);
             this.butConfirmGrantRole.TabIndex = 27;
             this.butConfirmGrantRole.Text = "Confirm";
-            this.butConfirmGrantRole.Click += new System.EventHandler(this.butConfirmGrantUser_Click);
             // 
             // butCancelGrantRole
             // 
@@ -79,7 +78,6 @@
             this.butCancelGrantRole.Size = new System.Drawing.Size(107, 37);
             this.butCancelGrantRole.TabIndex = 26;
             this.butCancelGrantRole.Text = "Cancel";
-            this.butCancelGrantRole.Click += new System.EventHandler(this.butCancelGrantUser_Click);
             // 
             // cbWithGrantOptionRole
             // 
@@ -88,11 +86,10 @@
             this.cbWithGrantOptionRole.Font = new System.Drawing.Font("Segoe UI", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cbWithGrantOptionRole.Location = new System.Drawing.Point(113, 289);
             this.cbWithGrantOptionRole.Name = "cbWithGrantOptionRole";
-            this.cbWithGrantOptionRole.Size = new System.Drawing.Size(158, 21);
+            this.cbWithGrantOptionRole.Size = new System.Drawing.Size(134, 17);
             this.cbWithGrantOptionRole.TabIndex = 25;
             this.cbWithGrantOptionRole.Text = "WITH GRANT OPTION";
             this.cbWithGrantOptionRole.UseVisualStyleBackColor = true;
-            this.cbWithGrantOptionRole.CheckedChanged += new System.EventHandler(this.cbWithGrantOptionUser_CheckedChanged);
             // 
             // cmbColumnsRole
             // 
@@ -108,7 +105,6 @@
             this.cmbColumnsRole.Name = "cmbColumnsRole";
             this.cmbColumnsRole.Size = new System.Drawing.Size(184, 36);
             this.cmbColumnsRole.TabIndex = 24;
-            this.cmbColumnsRole.SelectedIndexChanged += new System.EventHandler(this.guna2ComboBox1_SelectedIndexChanged);
             // 
             // labelColumnsGrantRole
             // 
@@ -116,10 +112,9 @@
             this.labelColumnsGrantRole.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelColumnsGrantRole.Location = new System.Drawing.Point(26, 236);
             this.labelColumnsGrantRole.Name = "labelColumnsGrantRole";
-            this.labelColumnsGrantRole.Size = new System.Drawing.Size(109, 28);
+            this.labelColumnsGrantRole.Size = new System.Drawing.Size(89, 21);
             this.labelColumnsGrantRole.TabIndex = 23;
             this.labelColumnsGrantRole.Text = "COLUMNS";
-            this.labelColumnsGrantRole.Click += new System.EventHandler(this.labelColumnsGrant_Click);
             // 
             // cmbPrivilegesGrantRole
             // 
@@ -135,7 +130,6 @@
             this.cmbPrivilegesGrantRole.Name = "cmbPrivilegesGrantRole";
             this.cmbPrivilegesGrantRole.Size = new System.Drawing.Size(184, 36);
             this.cmbPrivilegesGrantRole.TabIndex = 22;
-            this.cmbPrivilegesGrantRole.SelectedIndexChanged += new System.EventHandler(this.cmbPrivilegesGrant_SelectedIndexChanged);
             // 
             // labelPrivilegesGrantRole
             // 
@@ -143,26 +137,26 @@
             this.labelPrivilegesGrantRole.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelPrivilegesGrantRole.Location = new System.Drawing.Point(25, 187);
             this.labelPrivilegesGrantRole.Name = "labelPrivilegesGrantRole";
-            this.labelPrivilegesGrantRole.Size = new System.Drawing.Size(119, 28);
+            this.labelPrivilegesGrantRole.Size = new System.Drawing.Size(97, 21);
             this.labelPrivilegesGrantRole.TabIndex = 21;
             this.labelPrivilegesGrantRole.Text = "PRIVILEGES";
-            this.labelPrivilegesGrantRole.Click += new System.EventHandler(this.labelPrivilegesGrant_Click);
             // 
             // cmbObjectGrantRole
             // 
             this.cmbObjectGrantRole.BackColor = System.Drawing.Color.Transparent;
             this.cmbObjectGrantRole.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
+            this.cmbObjectGrantRole.DropDownHeight = 200;
             this.cmbObjectGrantRole.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbObjectGrantRole.FocusedColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.cmbObjectGrantRole.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.cmbObjectGrantRole.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.cmbObjectGrantRole.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(88)))), ((int)(((byte)(112)))));
+            this.cmbObjectGrantRole.IntegralHeight = false;
             this.cmbObjectGrantRole.ItemHeight = 30;
             this.cmbObjectGrantRole.Location = new System.Drawing.Point(176, 129);
             this.cmbObjectGrantRole.Name = "cmbObjectGrantRole";
             this.cmbObjectGrantRole.Size = new System.Drawing.Size(184, 36);
             this.cmbObjectGrantRole.TabIndex = 20;
-            this.cmbObjectGrantRole.SelectedIndexChanged += new System.EventHandler(this.cmbObjectGrant_SelectedIndexChanged);
             // 
             // labelObjectGrantRole
             // 
@@ -170,26 +164,26 @@
             this.labelObjectGrantRole.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelObjectGrantRole.Location = new System.Drawing.Point(26, 130);
             this.labelObjectGrantRole.Name = "labelObjectGrantRole";
-            this.labelObjectGrantRole.Size = new System.Drawing.Size(84, 28);
+            this.labelObjectGrantRole.Size = new System.Drawing.Size(67, 21);
             this.labelObjectGrantRole.TabIndex = 19;
             this.labelObjectGrantRole.Text = "OBJECT";
-            this.labelObjectGrantRole.Click += new System.EventHandler(this.labelObjectGrant_Click);
             // 
             // cmbObjectTypeGrantRole
             // 
             this.cmbObjectTypeGrantRole.BackColor = System.Drawing.Color.Transparent;
             this.cmbObjectTypeGrantRole.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
+            this.cmbObjectTypeGrantRole.DropDownHeight = 200;
             this.cmbObjectTypeGrantRole.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbObjectTypeGrantRole.FocusedColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.cmbObjectTypeGrantRole.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.cmbObjectTypeGrantRole.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.cmbObjectTypeGrantRole.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(88)))), ((int)(((byte)(112)))));
+            this.cmbObjectTypeGrantRole.IntegralHeight = false;
             this.cmbObjectTypeGrantRole.ItemHeight = 30;
             this.cmbObjectTypeGrantRole.Location = new System.Drawing.Point(176, 76);
             this.cmbObjectTypeGrantRole.Name = "cmbObjectTypeGrantRole";
             this.cmbObjectTypeGrantRole.Size = new System.Drawing.Size(184, 36);
             this.cmbObjectTypeGrantRole.TabIndex = 18;
-            this.cmbObjectTypeGrantRole.SelectedIndexChanged += new System.EventHandler(this.cmbObjectTypeGrant_SelectedIndexChanged);
             // 
             // labelObjectTypeGrantRole
             // 
@@ -197,10 +191,9 @@
             this.labelObjectTypeGrantRole.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelObjectTypeGrantRole.Location = new System.Drawing.Point(25, 76);
             this.labelObjectTypeGrantRole.Name = "labelObjectTypeGrantRole";
-            this.labelObjectTypeGrantRole.Size = new System.Drawing.Size(137, 28);
+            this.labelObjectTypeGrantRole.Size = new System.Drawing.Size(109, 21);
             this.labelObjectTypeGrantRole.TabIndex = 17;
             this.labelObjectTypeGrantRole.Text = "OBJECT TYPE";
-            this.labelObjectTypeGrantRole.Click += new System.EventHandler(this.label1_Click);
             // 
             // lableRolenameGrant
             // 
@@ -208,10 +201,9 @@
             this.lableRolenameGrant.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lableRolenameGrant.Location = new System.Drawing.Point(26, 28);
             this.lableRolenameGrant.Name = "lableRolenameGrant";
-            this.lableRolenameGrant.Size = new System.Drawing.Size(121, 28);
+            this.lableRolenameGrant.Size = new System.Drawing.Size(97, 21);
             this.lableRolenameGrant.TabIndex = 16;
             this.lableRolenameGrant.Text = "ROLENAME";
-            this.lableRolenameGrant.Click += new System.EventHandler(this.lableUsernameGrant_Click);
             // 
             // tbRolenameGrant
             // 
@@ -231,11 +223,10 @@
             this.tbRolenameGrant.SelectedText = "";
             this.tbRolenameGrant.Size = new System.Drawing.Size(184, 36);
             this.tbRolenameGrant.TabIndex = 15;
-            this.tbRolenameGrant.TextChanged += new System.EventHandler(this.tbUsernameGrant_TextChanged);
             // 
             // GrantRole
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 23F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 19F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.LightBlue;
             this.ClientSize = new System.Drawing.Size(385, 385);

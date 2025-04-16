@@ -140,6 +140,20 @@ namespace AdminApp.Forms
                 }
             }
         }
+
+        private void butGrantUser_Click(object sender, EventArgs e)
+        {
+            if (dgvUsers.CurrentRow != null)
+            {
+                string selectedUsername = dgvUsers.CurrentRow.Cells["USERNAME"].Value.ToString();
+                GrantUser grantUserForm = new GrantUser(selectedUsername);
+                grantUserForm.ShowDialog();
+            }
+            else
+            {
+                MessageBox.Show("Vui lòng chọn một user để chỉnh sửa.");
+            }
+        }
     }
     
 }
