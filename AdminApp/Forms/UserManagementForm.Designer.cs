@@ -32,7 +32,7 @@
             this.tableLayoutPanel = new System.Windows.Forms.TableLayoutPanel();
             this.guna2Button1 = new Guna.UI2.WinForms.Guna2Button();
             this.guna2Button3 = new Guna.UI2.WinForms.Guna2Button();
-            this.guna2Button2 = new Guna.UI2.WinForms.Guna2Button();
+            this.PrivilegesBtn = new Guna.UI2.WinForms.Guna2Button();
             this.btnSystemUsers = new Guna.UI2.WinForms.Guna2Button();
             this.PanelHeader = new System.Windows.Forms.Panel();
             this.butExit = new Guna.UI2.WinForms.Guna2Button();
@@ -60,7 +60,7 @@
             this.tableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 20F));
             this.tableLayoutPanel.Controls.Add(this.guna2Button1, 3, 0);
             this.tableLayoutPanel.Controls.Add(this.guna2Button3, 1, 0);
-            this.tableLayoutPanel.Controls.Add(this.guna2Button2, 2, 0);
+            this.tableLayoutPanel.Controls.Add(this.PrivilegesBtn, 2, 0);
             this.tableLayoutPanel.Controls.Add(this.btnSystemUsers, 0, 0);
             this.tableLayoutPanel.Dock = System.Windows.Forms.DockStyle.Top;
             this.tableLayoutPanel.Location = new System.Drawing.Point(0, 47);
@@ -116,27 +116,29 @@
             this.guna2Button3.TextOffset = new System.Drawing.Point(20, 0);
             this.guna2Button3.Click += new System.EventHandler(this.guna2Button3_Click);
             // 
-            // guna2Button2
+            // PrivilegesBtn
             // 
-            this.guna2Button2.BorderThickness = 2;
-            this.guna2Button2.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.guna2Button2.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.guna2Button2.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.guna2Button2.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.guna2Button2.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.guna2Button2.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(152)))), ((int)(((byte)(219)))));
-            this.guna2Button2.Font = new System.Drawing.Font("Segoe UI", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.guna2Button2.ForeColor = System.Drawing.Color.Black;
-            this.guna2Button2.Image = global::AdminApp.Properties.Resources.Privileges_icon;
-            this.guna2Button2.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.guna2Button2.ImageOffset = new System.Drawing.Point(10, 0);
-            this.guna2Button2.ImageSize = new System.Drawing.Size(45, 50);
-            this.guna2Button2.Location = new System.Drawing.Point(676, 13);
-            this.guna2Button2.Name = "guna2Button2";
-            this.guna2Button2.Size = new System.Drawing.Size(316, 49);
-            this.guna2Button2.TabIndex = 8;
-            this.guna2Button2.Text = "Privileges";
-            this.guna2Button2.TextOffset = new System.Drawing.Point(10, 0);
+            this.PrivilegesBtn.BackColor = System.Drawing.Color.LavenderBlush;
+            this.PrivilegesBtn.BorderThickness = 2;
+            this.PrivilegesBtn.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.PrivilegesBtn.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.PrivilegesBtn.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.PrivilegesBtn.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.PrivilegesBtn.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.PrivilegesBtn.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(152)))), ((int)(((byte)(219)))));
+            this.PrivilegesBtn.Font = new System.Drawing.Font("Segoe UI", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.PrivilegesBtn.ForeColor = System.Drawing.Color.Black;
+            this.PrivilegesBtn.Image = global::AdminApp.Properties.Resources.Privileges_icon;
+            this.PrivilegesBtn.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            this.PrivilegesBtn.ImageOffset = new System.Drawing.Point(10, 0);
+            this.PrivilegesBtn.ImageSize = new System.Drawing.Size(45, 50);
+            this.PrivilegesBtn.Location = new System.Drawing.Point(676, 13);
+            this.PrivilegesBtn.Name = "PrivilegesBtn";
+            this.PrivilegesBtn.Size = new System.Drawing.Size(316, 49);
+            this.PrivilegesBtn.TabIndex = 8;
+            this.PrivilegesBtn.Text = "Privileges";
+            this.PrivilegesBtn.TextOffset = new System.Drawing.Point(10, 0);
+            this.PrivilegesBtn.Click += new System.EventHandler(this.guna2Button2_Click_1);
             // 
             // btnSystemUsers
             // 
@@ -232,6 +234,6 @@
         private Guna.UI2.WinForms.Guna2Button btnSystemUsers;
         private Guna.UI2.WinForms.Guna2Button guna2Button1;
         private Guna.UI2.WinForms.Guna2Button guna2Button3;
-        private Guna.UI2.WinForms.Guna2Button guna2Button2;
+        private Guna.UI2.WinForms.Guna2Button PrivilegesBtn;
     }
 }

@@ -113,11 +113,29 @@
     <Compile Include="Forms\EditUser.Designer.cs">
       <DependentUpon>EditUser.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\GrantRole.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\GrantRole.Designer.cs">
+      <DependentUpon>GrantRole.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\GrantUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\GrantUser.Designer.cs">
+      <DependentUpon>GrantUser.cs</DependentUpon>
+    </Compile>
     <Compile Include="Forms\Login.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Forms\Login.Designer.cs">
       <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SystemPrivilegesControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\SystemPrivilegesControl.Designer.cs">
+      <DependentUpon>SystemPrivilegesControl.cs</DependentUpon>
     </Compile>
     <Compile Include="Forms\SystemRoleControl.cs">
       <SubType>UserControl</SubType>
@@ -158,8 +176,17 @@
     <EmbeddedResource Include="Forms\EditUser.resx">
       <DependentUpon>EditUser.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GrantRole.resx">
+      <DependentUpon>GrantRole.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\GrantUser.resx">
+      <DependentUpon>GrantUser.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Forms\Login.resx">
       <DependentUpon>Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SystemPrivilegesControl.resx">
+      <DependentUpon>SystemPrivilegesControl.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\SystemRoleControl.resx">
       <DependentUpon>SystemRoleControl.cs</DependentUpon>
