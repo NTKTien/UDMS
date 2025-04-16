@@ -151,7 +151,7 @@ namespace AdminApp.Forms
             }
             else
             {
-                MessageBox.Show("Vui lòng chọn một user để chỉnh sửa.");
+                MessageBox.Show("Plese select user to grant.");
             }
         }
     }

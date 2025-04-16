@@ -28,10 +28,10 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.panel1 = new System.Windows.Forms.Panel();
             this.butConfirmGrantRole = new Guna.UI2.WinForms.Guna2Button();
             this.butCancelGrantRole = new Guna.UI2.WinForms.Guna2Button();
-            this.cbWithGrantOptionRole = new System.Windows.Forms.CheckBox();
-            this.cmbColumnsRole = new Guna.UI2.WinForms.Guna2ComboBox();
+            this.cmbColumnsGrantRole = new Guna.UI2.WinForms.Guna2ComboBox();
             this.labelColumnsGrantRole = new System.Windows.Forms.Label();
             this.cmbPrivilegesGrantRole = new Guna.UI2.WinForms.Guna2ComboBox();
             this.labelPrivilegesGrantRole = new System.Windows.Forms.Label();
@@ -41,7 +41,29 @@
             this.labelObjectTypeGrantRole = new System.Windows.Forms.Label();
             this.lableRolenameGrant = new System.Windows.Forms.Label();
             this.tbRolenameGrant = new Guna.UI2.WinForms.Guna2TextBox();
+            this.panel1.SuspendLayout();
             this.SuspendLayout();
+            // 
+            // panel1
+            // 
+            this.panel1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.panel1.Controls.Add(this.butConfirmGrantRole);
+            this.panel1.Controls.Add(this.butCancelGrantRole);
+            this.panel1.Controls.Add(this.cmbColumnsGrantRole);
+            this.panel1.Controls.Add(this.labelColumnsGrantRole);
+            this.panel1.Controls.Add(this.cmbPrivilegesGrantRole);
+            this.panel1.Controls.Add(this.labelPrivilegesGrantRole);
+            this.panel1.Controls.Add(this.cmbObjectGrantRole);
+            this.panel1.Controls.Add(this.labelObjectGrantRole);
+            this.panel1.Controls.Add(this.cmbObjectTypeGrantRole);
+            this.panel1.Controls.Add(this.labelObjectTypeGrantRole);
+            this.panel1.Controls.Add(this.lableRolenameGrant);
+            this.panel1.Controls.Add(this.tbRolenameGrant);
+            this.panel1.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panel1.Location = new System.Drawing.Point(0, 0);
+            this.panel1.Name = "panel1";
+            this.panel1.Size = new System.Drawing.Size(800, 400);
+            this.panel1.TabIndex = 0;
             // 
             // butConfirmGrantRole
             // 
@@ -55,10 +77,10 @@
             this.butConfirmGrantRole.FillColor = System.Drawing.Color.LimeGreen;
             this.butConfirmGrantRole.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butConfirmGrantRole.ForeColor = System.Drawing.Color.Black;
-            this.butConfirmGrantRole.Location = new System.Drawing.Point(220, 327);
+            this.butConfirmGrantRole.Location = new System.Drawing.Point(469, 339);
             this.butConfirmGrantRole.Name = "butConfirmGrantRole";
-            this.butConfirmGrantRole.Size = new System.Drawing.Size(107, 37);
-            this.butConfirmGrantRole.TabIndex = 27;
+            this.butConfirmGrantRole.Size = new System.Drawing.Size(100, 30);
+            this.butConfirmGrantRole.TabIndex = 40;
             this.butConfirmGrantRole.Text = "Confirm";
             // 
             // butCancelGrantRole
@@ -73,47 +95,35 @@
             this.butCancelGrantRole.FillColor = System.Drawing.Color.Red;
             this.butCancelGrantRole.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butCancelGrantRole.ForeColor = System.Drawing.Color.Black;
-            this.butCancelGrantRole.Location = new System.Drawing.Point(68, 327);
+            this.butCancelGrantRole.Location = new System.Drawing.Point(269, 339);
             this.butCancelGrantRole.Name = "butCancelGrantRole";
-            this.butCancelGrantRole.Size = new System.Drawing.Size(107, 37);
-            this.butCancelGrantRole.TabIndex = 26;
+            this.butCancelGrantRole.Size = new System.Drawing.Size(100, 30);
+            this.butCancelGrantRole.TabIndex = 39;
             this.butCancelGrantRole.Text = "Cancel";
             // 
-            // cbWithGrantOptionRole
+            // cmbColumnsGrantRole
             // 
-            this.cbWithGrantOptionRole.AutoSize = true;
-            this.cbWithGrantOptionRole.CheckAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.cbWithGrantOptionRole.Font = new System.Drawing.Font("Segoe UI", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.cbWithGrantOptionRole.Location = new System.Drawing.Point(113, 289);
-            this.cbWithGrantOptionRole.Name = "cbWithGrantOptionRole";
-            this.cbWithGrantOptionRole.Size = new System.Drawing.Size(134, 17);
-            this.cbWithGrantOptionRole.TabIndex = 25;
-            this.cbWithGrantOptionRole.Text = "WITH GRANT OPTION";
-            this.cbWithGrantOptionRole.UseVisualStyleBackColor = true;
-            // 
-            // cmbColumnsRole
-            // 
-            this.cmbColumnsRole.BackColor = System.Drawing.Color.Transparent;
-            this.cmbColumnsRole.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
-            this.cmbColumnsRole.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmbColumnsRole.FocusedColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.cmbColumnsRole.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.cmbColumnsRole.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.cmbColumnsRole.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(88)))), ((int)(((byte)(112)))));
-            this.cmbColumnsRole.ItemHeight = 30;
-            this.cmbColumnsRole.Location = new System.Drawing.Point(176, 233);
-            this.cmbColumnsRole.Name = "cmbColumnsRole";
-            this.cmbColumnsRole.Size = new System.Drawing.Size(184, 36);
-            this.cmbColumnsRole.TabIndex = 24;
+            this.cmbColumnsGrantRole.BackColor = System.Drawing.Color.Transparent;
+            this.cmbColumnsGrantRole.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
+            this.cmbColumnsGrantRole.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbColumnsGrantRole.FocusedColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.cmbColumnsGrantRole.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.cmbColumnsGrantRole.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.cmbColumnsGrantRole.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(88)))), ((int)(((byte)(112)))));
+            this.cmbColumnsGrantRole.ItemHeight = 30;
+            this.cmbColumnsGrantRole.Location = new System.Drawing.Point(159, 269);
+            this.cmbColumnsGrantRole.Name = "cmbColumnsGrantRole";
+            this.cmbColumnsGrantRole.Size = new System.Drawing.Size(600, 36);
+            this.cmbColumnsGrantRole.TabIndex = 37;
             // 
             // labelColumnsGrantRole
             // 
             this.labelColumnsGrantRole.AutoSize = true;
             this.labelColumnsGrantRole.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelColumnsGrantRole.Location = new System.Drawing.Point(26, 236);
+            this.labelColumnsGrantRole.Location = new System.Drawing.Point(39, 269);
             this.labelColumnsGrantRole.Name = "labelColumnsGrantRole";
             this.labelColumnsGrantRole.Size = new System.Drawing.Size(89, 21);
-            this.labelColumnsGrantRole.TabIndex = 23;
+            this.labelColumnsGrantRole.TabIndex = 36;
             this.labelColumnsGrantRole.Text = "COLUMNS";
             // 
             // cmbPrivilegesGrantRole
@@ -126,26 +136,26 @@
             this.cmbPrivilegesGrantRole.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.cmbPrivilegesGrantRole.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(88)))), ((int)(((byte)(112)))));
             this.cmbPrivilegesGrantRole.ItemHeight = 30;
-            this.cmbPrivilegesGrantRole.Location = new System.Drawing.Point(176, 183);
+            this.cmbPrivilegesGrantRole.Location = new System.Drawing.Point(159, 209);
             this.cmbPrivilegesGrantRole.Name = "cmbPrivilegesGrantRole";
-            this.cmbPrivilegesGrantRole.Size = new System.Drawing.Size(184, 36);
-            this.cmbPrivilegesGrantRole.TabIndex = 22;
+            this.cmbPrivilegesGrantRole.Size = new System.Drawing.Size(600, 36);
+            this.cmbPrivilegesGrantRole.TabIndex = 35;
             // 
             // labelPrivilegesGrantRole
             // 
             this.labelPrivilegesGrantRole.AutoSize = true;
             this.labelPrivilegesGrantRole.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelPrivilegesGrantRole.Location = new System.Drawing.Point(25, 187);
+            this.labelPrivilegesGrantRole.Location = new System.Drawing.Point(39, 209);
             this.labelPrivilegesGrantRole.Name = "labelPrivilegesGrantRole";
             this.labelPrivilegesGrantRole.Size = new System.Drawing.Size(97, 21);
-            this.labelPrivilegesGrantRole.TabIndex = 21;
+            this.labelPrivilegesGrantRole.TabIndex = 34;
             this.labelPrivilegesGrantRole.Text = "PRIVILEGES";
             // 
             // cmbObjectGrantRole
             // 
             this.cmbObjectGrantRole.BackColor = System.Drawing.Color.Transparent;
             this.cmbObjectGrantRole.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
-            this.cmbObjectGrantRole.DropDownHeight = 200;
+            this.cmbObjectGrantRole.DropDownHeight = 250;
             this.cmbObjectGrantRole.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbObjectGrantRole.FocusedColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.cmbObjectGrantRole.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
@@ -153,26 +163,26 @@
             this.cmbObjectGrantRole.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(88)))), ((int)(((byte)(112)))));
             this.cmbObjectGrantRole.IntegralHeight = false;
             this.cmbObjectGrantRole.ItemHeight = 30;
-            this.cmbObjectGrantRole.Location = new System.Drawing.Point(176, 129);
+            this.cmbObjectGrantRole.Location = new System.Drawing.Point(159, 149);
             this.cmbObjectGrantRole.Name = "cmbObjectGrantRole";
-            this.cmbObjectGrantRole.Size = new System.Drawing.Size(184, 36);
-            this.cmbObjectGrantRole.TabIndex = 20;
+            this.cmbObjectGrantRole.Size = new System.Drawing.Size(600, 36);
+            this.cmbObjectGrantRole.TabIndex = 33;
             // 
             // labelObjectGrantRole
             // 
             this.labelObjectGrantRole.AutoSize = true;
             this.labelObjectGrantRole.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelObjectGrantRole.Location = new System.Drawing.Point(26, 130);
+            this.labelObjectGrantRole.Location = new System.Drawing.Point(39, 149);
             this.labelObjectGrantRole.Name = "labelObjectGrantRole";
             this.labelObjectGrantRole.Size = new System.Drawing.Size(67, 21);
-            this.labelObjectGrantRole.TabIndex = 19;
+            this.labelObjectGrantRole.TabIndex = 32;
             this.labelObjectGrantRole.Text = "OBJECT";
             // 
             // cmbObjectTypeGrantRole
             // 
             this.cmbObjectTypeGrantRole.BackColor = System.Drawing.Color.Transparent;
             this.cmbObjectTypeGrantRole.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
-            this.cmbObjectTypeGrantRole.DropDownHeight = 200;
+            this.cmbObjectTypeGrantRole.DropDownHeight = 250;
             this.cmbObjectTypeGrantRole.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbObjectTypeGrantRole.FocusedColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.cmbObjectTypeGrantRole.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
@@ -180,29 +190,29 @@
             this.cmbObjectTypeGrantRole.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(88)))), ((int)(((byte)(112)))));
             this.cmbObjectTypeGrantRole.IntegralHeight = false;
             this.cmbObjectTypeGrantRole.ItemHeight = 30;
-            this.cmbObjectTypeGrantRole.Location = new System.Drawing.Point(176, 76);
+            this.cmbObjectTypeGrantRole.Location = new System.Drawing.Point(159, 89);
             this.cmbObjectTypeGrantRole.Name = "cmbObjectTypeGrantRole";
-            this.cmbObjectTypeGrantRole.Size = new System.Drawing.Size(184, 36);
-            this.cmbObjectTypeGrantRole.TabIndex = 18;
+            this.cmbObjectTypeGrantRole.Size = new System.Drawing.Size(600, 36);
+            this.cmbObjectTypeGrantRole.TabIndex = 31;
             // 
             // labelObjectTypeGrantRole
             // 
             this.labelObjectTypeGrantRole.AutoSize = true;
             this.labelObjectTypeGrantRole.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelObjectTypeGrantRole.Location = new System.Drawing.Point(25, 76);
+            this.labelObjectTypeGrantRole.Location = new System.Drawing.Point(39, 89);
             this.labelObjectTypeGrantRole.Name = "labelObjectTypeGrantRole";
             this.labelObjectTypeGrantRole.Size = new System.Drawing.Size(109, 21);
-            this.labelObjectTypeGrantRole.TabIndex = 17;
+            this.labelObjectTypeGrantRole.TabIndex = 30;
             this.labelObjectTypeGrantRole.Text = "OBJECT TYPE";
             // 
             // lableRolenameGrant
             // 
             this.lableRolenameGrant.AutoSize = true;
             this.lableRolenameGrant.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lableRolenameGrant.Location = new System.Drawing.Point(26, 28);
+            this.lableRolenameGrant.Location = new System.Drawing.Point(39, 29);
             this.lableRolenameGrant.Name = "lableRolenameGrant";
             this.lableRolenameGrant.Size = new System.Drawing.Size(97, 21);
-            this.lableRolenameGrant.TabIndex = 16;
+            this.lableRolenameGrant.TabIndex = 29;
             this.lableRolenameGrant.Text = "ROLENAME";
             // 
             // tbRolenameGrant
@@ -216,50 +226,39 @@
             this.tbRolenameGrant.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.tbRolenameGrant.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tbRolenameGrant.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.tbRolenameGrant.Location = new System.Drawing.Point(176, 20);
+            this.tbRolenameGrant.Location = new System.Drawing.Point(159, 29);
             this.tbRolenameGrant.Margin = new System.Windows.Forms.Padding(3, 6, 3, 6);
             this.tbRolenameGrant.Name = "tbRolenameGrant";
             this.tbRolenameGrant.PlaceholderText = "";
             this.tbRolenameGrant.SelectedText = "";
-            this.tbRolenameGrant.Size = new System.Drawing.Size(184, 36);
-            this.tbRolenameGrant.TabIndex = 15;
+            this.tbRolenameGrant.Size = new System.Drawing.Size(600, 36);
+            this.tbRolenameGrant.TabIndex = 28;
             // 
             // GrantRole
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 19F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.LightBlue;
-            this.ClientSize = new System.Drawing.Size(385, 385);
-            this.Controls.Add(this.butConfirmGrantRole);
-            this.Controls.Add(this.butCancelGrantRole);
-            this.Controls.Add(this.cbWithGrantOptionRole);
-            this.Controls.Add(this.cmbColumnsRole);
-            this.Controls.Add(this.labelColumnsGrantRole);
-            this.Controls.Add(this.cmbPrivilegesGrantRole);
-            this.Controls.Add(this.labelPrivilegesGrantRole);
-            this.Controls.Add(this.cmbObjectGrantRole);
-            this.Controls.Add(this.labelObjectGrantRole);
-            this.Controls.Add(this.cmbObjectTypeGrantRole);
-            this.Controls.Add(this.labelObjectTypeGrantRole);
-            this.Controls.Add(this.lableRolenameGrant);
-            this.Controls.Add(this.tbRolenameGrant);
+            this.ClientSize = new System.Drawing.Size(800, 400);
+            this.Controls.Add(this.panel1);
             this.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.Name = "GrantRole";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "GrantRole";
+            this.panel1.ResumeLayout(false);
+            this.panel1.PerformLayout();
             this.ResumeLayout(false);
-            this.PerformLayout();
 
         }
 
         #endregion
 
+        private System.Windows.Forms.Panel panel1;
         private Guna.UI2.WinForms.Guna2Button butConfirmGrantRole;
         private Guna.UI2.WinForms.Guna2Button butCancelGrantRole;
-        private System.Windows.Forms.CheckBox cbWithGrantOptionRole;
-        private Guna.UI2.WinForms.Guna2ComboBox cmbColumnsRole;
+        private Guna.UI2.WinForms.Guna2ComboBox cmbColumnsGrantRole;
         private System.Windows.Forms.Label labelColumnsGrantRole;
         private Guna.UI2.WinForms.Guna2ComboBox cmbPrivilegesGrantRole;
         private System.Windows.Forms.Label labelPrivilegesGrantRole;

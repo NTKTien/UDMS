@@ -23,6 +23,7 @@ namespace AdminApp.Forms
 
             cmbObjectTypeGrantUser.SelectedIndexChanged += cmbObjectTypeGrantUser_SelectedIndexChanged;
             cmbObjectGrantUser.SelectedIndexChanged += cmbObjectGrantUser_SelectedIndexChanged;
+            cmbPrivilegesGrantUser.SelectedIndexChanged += cmbPrivilegesGrantUser_SelectedIndexChanged;
             butConfirmGrantUser.Click += butConfirmGrantUser_Click;
             butCancelGrantUser.Click += butCancelGrantUser_Click;
         }
@@ -41,20 +42,18 @@ namespace AdminApp.Forms
             cmbPrivilegesGrantUser.Items.Clear();
             cmbColumnsGrantUser.Items.Clear();
             cmbObjectGrantUser.Enabled = true;
-            cmbPrivilegesGrantUser.Enabled = true;
-            cmbColumnsGrantUser.Enabled = true;
+            cmbPrivilegesGrantUser.Enabled = false;
+            cmbColumnsGrantUser.Enabled = false;
 
             switch (selectedType)
             {
                 case "Role":
-                    cmbPrivilegesGrantUser.Enabled = false;
-                    cmbColumnsGrantUser.Enabled = false;
                     LoadRoles();
                     break;
-
                 case "Table":
                 case "View":
                     LoadObjectsByType(selectedType);
+                    cmbPrivilegesGrantUser.Enabled = true;
                     cmbPrivilegesGrantUser.Items.AddRange(new object[] {
                         "ALL", "SELECT", "INSERT", "UPDATE", "DELETE"
                     });
@@ -63,22 +62,26 @@ namespace AdminApp.Forms
                 case "Stored Procedure":
                 case "Function":
                     LoadObjectsByType(selectedType);
-                    cmbPrivilegesGrantUser.Enabled = false;
-                    cmbColumnsGrantUser.Enabled = false;
                     break;
             }
         }
 
         private void cmbObjectGrantUser_SelectedIndexChanged(object sender, EventArgs e)
         {
-            string selectedObject = cmbObjectGrantUser.SelectedItem?.ToString();
-            string selectedType = cmbObjectTypeGrantUser.SelectedItem?.ToString();
+            cmbColumnsGrantUser.Items.Clear();
+            cmbColumnsGrantUser.Enabled = false;
+        }
 
-            if (string.IsNullOrEmpty(selectedObject) || string.IsNullOrEmpty(selectedType)) return;
+        private void cmbPrivilegesGrantUser_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            string privilege = cmbPrivilegesGrantUser.SelectedItem?.ToString();
+            string objectName = cmbObjectGrantUser.SelectedItem?.ToString();
+            string objectType = cmbObjectTypeGrantUser.SelectedItem?.ToString();
 
-            if (selectedType == "Table" || selectedType == "View")
+            if (privilege == "UPDATE" && (objectType == "Table" || objectType == "View") && !string.IsNullOrEmpty(objectName))
             {
                 cmbColumnsGrantUser.Items.Clear();
+                cmbColumnsGrantUser.Enabled = true;
 
                 using (OracleConnection conn = new OracleConnection(GlobalInfo.ConnectionString))
                 {
@@ -87,7 +90,7 @@ namespace AdminApp.Forms
 
                     using (OracleCommand cmd = new OracleCommand(query, conn))
                     {
-                        cmd.Parameters.Add(new OracleParameter("name", selectedObject.ToUpper()));
+                        cmd.Parameters.Add(new OracleParameter("name", objectName.ToUpper()));
                         using (OracleDataReader reader = cmd.ExecuteReader())
                         {
                             while (reader.Read())
@@ -98,14 +101,21 @@ namespace AdminApp.Forms
                     }
                 }
             }
+            else
+            {
+                cmbColumnsGrantUser.Items.Clear();
+                cmbColumnsGrantUser.Enabled = false;
+            }
         }
+
 
         private void LoadRoles()
         {
             using (OracleConnection conn = new OracleConnection(GlobalInfo.ConnectionString))
             {
                 conn.Open();
-                string query = "SELECT role FROM dba_roles";
+                string query = "SELECT role FROM dba_roles WHERE 'GRANT ANY ROLE' IN (SELECT privilege FROM session_privs) " +
+                    "UNION SELECT granted_role AS role FROM user_role_privs WHERE admin_option = 'YES'";
 
                 using (OracleCommand cmd = new OracleCommand(query, conn))
                 using (OracleDataReader reader = cmd.ExecuteReader())
@@ -142,8 +152,8 @@ namespace AdminApp.Forms
                         query = "SELECT object_name FROM user_procedures WHERE object_type = 'FUNCTION'";
                         break;
                     default:
-                        MessageBox.Show("Loại đối tượng không hợp lệ.", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
-                        return; // hoặc return sớm để không thực hiện query
+                        MessageBox.Show("Invalid object type.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        return; 
                 }
 
 
@@ -193,8 +203,6 @@ namespace AdminApp.Forms
 
                 if (withGrantOption) sql += " WITH GRANT OPTION";
 
-                MessageBox.Show(sql, "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
-
                 using (OracleCommand cmd = new OracleCommand(sql, conn))
                 {
                     cmd.ExecuteNonQuery();
@@ -213,9 +221,14 @@ namespace AdminApp.Forms
                 string column = cmbColumnsGrantUser.SelectedItem?.ToString();
                 bool withGrantOption = cbWithGrantOptionUser.Checked;
 
+                if (objectType == "Function" || objectType == "Stored Procedure")
+                {
+                    privilege = "EXECUTE";
+                }
+
                 if (string.IsNullOrEmpty(objectType) || string.IsNullOrEmpty(objectName))
                 {
-                    MessageBox.Show("Vui lòng chọn loại và tên đối tượng!", "Thiếu thông tin", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    MessageBox.Show("Please choose object type and onject!", "Missing data", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                     return;
                 }
 
@@ -227,17 +240,17 @@ namespace AdminApp.Forms
                 {
                     if (string.IsNullOrEmpty(privilege))
                     {
-                        MessageBox.Show("Vui lòng chọn quyền!", "Thiếu thông tin", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                        MessageBox.Show("Please choose privilege!", "Missing data", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                         return;
                     }
                     GrantPrivilege(username, privilege, objectName, column, withGrantOption);
                 }
 
-                MessageBox.Show("Cấp quyền thành công", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show("Granting success!", "Notice", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Lỗi khi cấp quyền:\n" + ex.Message, "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Granting failed:\n" + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
     }

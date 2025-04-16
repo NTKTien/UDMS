@@ -149,9 +149,18 @@ namespace AdminApp.Forms
             }
         }
 
-        private void guna2Button1_Click(object sender, EventArgs e)
+        private void butGrantRole_Click(object sender, EventArgs e)
         {
-
+            if (dgvRoles.CurrentRow != null)
+            {
+                string selectedRole = dgvRoles.CurrentRow.Cells["ROLE"].Value.ToString();
+                GrantRole grantUserForm = new GrantRole(selectedRole);
+                grantUserForm.ShowDialog();
+            }
+            else
+            {
+                MessageBox.Show("Plese select role to grant.");
+            }
         }
     }
 }

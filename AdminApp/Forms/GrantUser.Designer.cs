@@ -63,9 +63,9 @@
             this.panelContentGrantUser.Controls.Add(this.tbUsernameGrant);
             this.panelContentGrantUser.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panelContentGrantUser.Location = new System.Drawing.Point(0, 0);
-            this.panelContentGrantUser.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.panelContentGrantUser.Margin = new System.Windows.Forms.Padding(2);
             this.panelContentGrantUser.Name = "panelContentGrantUser";
-            this.panelContentGrantUser.Size = new System.Drawing.Size(308, 308);
+            this.panelContentGrantUser.Size = new System.Drawing.Size(800, 400);
             this.panelContentGrantUser.TabIndex = 0;
             // 
             // butConfirmGrantUser
@@ -80,10 +80,10 @@
             this.butConfirmGrantUser.FillColor = System.Drawing.Color.LimeGreen;
             this.butConfirmGrantUser.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butConfirmGrantUser.ForeColor = System.Drawing.Color.Black;
-            this.butConfirmGrantUser.Location = new System.Drawing.Point(176, 262);
-            this.butConfirmGrantUser.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.butConfirmGrantUser.Location = new System.Drawing.Point(450, 350);
+            this.butConfirmGrantUser.Margin = new System.Windows.Forms.Padding(2);
             this.butConfirmGrantUser.Name = "butConfirmGrantUser";
-            this.butConfirmGrantUser.Size = new System.Drawing.Size(86, 30);
+            this.butConfirmGrantUser.Size = new System.Drawing.Size(100, 30);
             this.butConfirmGrantUser.TabIndex = 40;
             this.butConfirmGrantUser.Text = "Confirm";
             // 
@@ -99,10 +99,10 @@
             this.butCancelGrantUser.FillColor = System.Drawing.Color.Red;
             this.butCancelGrantUser.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butCancelGrantUser.ForeColor = System.Drawing.Color.Black;
-            this.butCancelGrantUser.Location = new System.Drawing.Point(54, 262);
-            this.butCancelGrantUser.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.butCancelGrantUser.Location = new System.Drawing.Point(250, 350);
+            this.butCancelGrantUser.Margin = new System.Windows.Forms.Padding(2);
             this.butCancelGrantUser.Name = "butCancelGrantUser";
-            this.butCancelGrantUser.Size = new System.Drawing.Size(86, 30);
+            this.butCancelGrantUser.Size = new System.Drawing.Size(100, 30);
             this.butCancelGrantUser.TabIndex = 39;
             this.butCancelGrantUser.Text = "Cancel";
             this.butCancelGrantUser.Click += new System.EventHandler(this.butCancelGrantUser_Click);
@@ -112,8 +112,8 @@
             this.cbWithGrantOptionUser.AutoSize = true;
             this.cbWithGrantOptionUser.CheckAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.cbWithGrantOptionUser.Font = new System.Drawing.Font("Segoe UI", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.cbWithGrantOptionUser.Location = new System.Drawing.Point(90, 231);
-            this.cbWithGrantOptionUser.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.cbWithGrantOptionUser.Location = new System.Drawing.Point(600, 330);
+            this.cbWithGrantOptionUser.Margin = new System.Windows.Forms.Padding(2);
             this.cbWithGrantOptionUser.Name = "cbWithGrantOptionUser";
             this.cbWithGrantOptionUser.Size = new System.Drawing.Size(134, 17);
             this.cbWithGrantOptionUser.TabIndex = 38;
@@ -130,17 +130,17 @@
             this.cmbColumnsGrantUser.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.cmbColumnsGrantUser.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(88)))), ((int)(((byte)(112)))));
             this.cmbColumnsGrantUser.ItemHeight = 30;
-            this.cmbColumnsGrantUser.Location = new System.Drawing.Point(141, 186);
-            this.cmbColumnsGrantUser.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.cmbColumnsGrantUser.Location = new System.Drawing.Point(140, 280);
+            this.cmbColumnsGrantUser.Margin = new System.Windows.Forms.Padding(2);
             this.cmbColumnsGrantUser.Name = "cmbColumnsGrantUser";
-            this.cmbColumnsGrantUser.Size = new System.Drawing.Size(148, 36);
+            this.cmbColumnsGrantUser.Size = new System.Drawing.Size(600, 36);
             this.cmbColumnsGrantUser.TabIndex = 37;
             // 
             // labelColumnsGrantUser
             // 
             this.labelColumnsGrantUser.AutoSize = true;
             this.labelColumnsGrantUser.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelColumnsGrantUser.Location = new System.Drawing.Point(21, 189);
+            this.labelColumnsGrantUser.Location = new System.Drawing.Point(20, 280);
             this.labelColumnsGrantUser.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.labelColumnsGrantUser.Name = "labelColumnsGrantUser";
             this.labelColumnsGrantUser.Size = new System.Drawing.Size(89, 21);
@@ -157,17 +157,17 @@
             this.cmbPrivilegesGrantUser.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.cmbPrivilegesGrantUser.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(88)))), ((int)(((byte)(112)))));
             this.cmbPrivilegesGrantUser.ItemHeight = 30;
-            this.cmbPrivilegesGrantUser.Location = new System.Drawing.Point(141, 146);
-            this.cmbPrivilegesGrantUser.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.cmbPrivilegesGrantUser.Location = new System.Drawing.Point(140, 220);
+            this.cmbPrivilegesGrantUser.Margin = new System.Windows.Forms.Padding(2);
             this.cmbPrivilegesGrantUser.Name = "cmbPrivilegesGrantUser";
-            this.cmbPrivilegesGrantUser.Size = new System.Drawing.Size(148, 36);
+            this.cmbPrivilegesGrantUser.Size = new System.Drawing.Size(600, 36);
             this.cmbPrivilegesGrantUser.TabIndex = 35;
             // 
             // labelPrivilegesGrantUser
             // 
             this.labelPrivilegesGrantUser.AutoSize = true;
             this.labelPrivilegesGrantUser.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelPrivilegesGrantUser.Location = new System.Drawing.Point(20, 150);
+            this.labelPrivilegesGrantUser.Location = new System.Drawing.Point(20, 220);
             this.labelPrivilegesGrantUser.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.labelPrivilegesGrantUser.Name = "labelPrivilegesGrantUser";
             this.labelPrivilegesGrantUser.Size = new System.Drawing.Size(97, 21);
@@ -187,10 +187,10 @@
             this.cmbObjectGrantUser.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(88)))), ((int)(((byte)(112)))));
             this.cmbObjectGrantUser.IntegralHeight = false;
             this.cmbObjectGrantUser.ItemHeight = 30;
-            this.cmbObjectGrantUser.Location = new System.Drawing.Point(141, 103);
-            this.cmbObjectGrantUser.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.cmbObjectGrantUser.Location = new System.Drawing.Point(140, 160);
+            this.cmbObjectGrantUser.Margin = new System.Windows.Forms.Padding(2);
             this.cmbObjectGrantUser.Name = "cmbObjectGrantUser";
-            this.cmbObjectGrantUser.Size = new System.Drawing.Size(148, 36);
+            this.cmbObjectGrantUser.Size = new System.Drawing.Size(600, 36);
             this.cmbObjectGrantUser.Sorted = true;
             this.cmbObjectGrantUser.TabIndex = 33;
             // 
@@ -198,7 +198,7 @@
             // 
             this.labelObjectGrantUser.AutoSize = true;
             this.labelObjectGrantUser.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelObjectGrantUser.Location = new System.Drawing.Point(21, 104);
+            this.labelObjectGrantUser.Location = new System.Drawing.Point(20, 160);
             this.labelObjectGrantUser.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.labelObjectGrantUser.Name = "labelObjectGrantUser";
             this.labelObjectGrantUser.Size = new System.Drawing.Size(67, 21);
@@ -217,10 +217,10 @@
             this.cmbObjectTypeGrantUser.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(88)))), ((int)(((byte)(112)))));
             this.cmbObjectTypeGrantUser.IntegralHeight = false;
             this.cmbObjectTypeGrantUser.ItemHeight = 30;
-            this.cmbObjectTypeGrantUser.Location = new System.Drawing.Point(141, 61);
-            this.cmbObjectTypeGrantUser.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.cmbObjectTypeGrantUser.Location = new System.Drawing.Point(140, 100);
+            this.cmbObjectTypeGrantUser.Margin = new System.Windows.Forms.Padding(2);
             this.cmbObjectTypeGrantUser.Name = "cmbObjectTypeGrantUser";
-            this.cmbObjectTypeGrantUser.Size = new System.Drawing.Size(148, 36);
+            this.cmbObjectTypeGrantUser.Size = new System.Drawing.Size(600, 36);
             this.cmbObjectTypeGrantUser.Sorted = true;
             this.cmbObjectTypeGrantUser.TabIndex = 33;
             this.cmbObjectTypeGrantUser.SelectedIndexChanged += new System.EventHandler(this.cmbObjectTypeGrantUser_SelectedIndexChanged);
@@ -229,7 +229,7 @@
             // 
             this.labelObjectTypeUser.AutoSize = true;
             this.labelObjectTypeUser.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelObjectTypeUser.Location = new System.Drawing.Point(20, 61);
+            this.labelObjectTypeUser.Location = new System.Drawing.Point(20, 100);
             this.labelObjectTypeUser.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.labelObjectTypeUser.Name = "labelObjectTypeUser";
             this.labelObjectTypeUser.Size = new System.Drawing.Size(109, 21);
@@ -240,7 +240,7 @@
             // 
             this.lableUsernameGrant.AutoSize = true;
             this.lableUsernameGrant.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lableUsernameGrant.Location = new System.Drawing.Point(21, 22);
+            this.lableUsernameGrant.Location = new System.Drawing.Point(20, 40);
             this.lableUsernameGrant.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lableUsernameGrant.Name = "lableUsernameGrant";
             this.lableUsernameGrant.Size = new System.Drawing.Size(98, 21);
@@ -258,13 +258,13 @@
             this.tbUsernameGrant.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.tbUsernameGrant.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tbUsernameGrant.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.tbUsernameGrant.Location = new System.Drawing.Point(141, 16);
+            this.tbUsernameGrant.Location = new System.Drawing.Point(140, 40);
             this.tbUsernameGrant.Margin = new System.Windows.Forms.Padding(2, 5, 2, 5);
             this.tbUsernameGrant.Name = "tbUsernameGrant";
             this.tbUsernameGrant.PlaceholderText = "";
             this.tbUsernameGrant.ReadOnly = true;
             this.tbUsernameGrant.SelectedText = "";
-            this.tbUsernameGrant.Size = new System.Drawing.Size(147, 29);
+            this.tbUsernameGrant.Size = new System.Drawing.Size(600, 36);
             this.tbUsernameGrant.TabIndex = 28;
             // 
             // GrantUser
@@ -272,7 +272,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.LightBlue;
-            this.ClientSize = new System.Drawing.Size(308, 308);
+            this.ClientSize = new System.Drawing.Size(800, 400);
             this.Controls.Add(this.panelContentGrantUser);
             this.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
