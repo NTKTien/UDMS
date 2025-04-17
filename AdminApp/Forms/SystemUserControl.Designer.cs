@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
             this.dgvUsers = new Guna.UI2.WinForms.Guna2DataGridView();
             this.USERNAME = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.ACCOUNT_STATUS = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -54,17 +54,17 @@
             this.dgvUsers.AllowUserToDeleteRows = false;
             this.dgvUsers.AllowUserToResizeColumns = false;
             this.dgvUsers.AllowUserToResizeRows = false;
-            dataGridViewCellStyle1.BackColor = System.Drawing.Color.White;
-            this.dgvUsers.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle4.BackColor = System.Drawing.Color.White;
+            this.dgvUsers.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle4;
             this.dgvUsers.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.Single;
-            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(88)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvUsers.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(88)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle5.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle5.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle5.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle5.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle5.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvUsers.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle5;
             this.dgvUsers.ColumnHeadersHeight = 50;
             this.dgvUsers.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.EnableResizing;
             this.dgvUsers.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
@@ -73,14 +73,14 @@
             this.CREATED,
             this.EXPIRY_DATE,
             this.LAST_LOGIN});
-            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = System.Drawing.Color.White;
-            dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
-            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
-            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvUsers.DefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle6.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle6.BackColor = System.Drawing.Color.White;
+            dataGridViewCellStyle6.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
+            dataGridViewCellStyle6.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle6.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
+            dataGridViewCellStyle6.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvUsers.DefaultCellStyle = dataGridViewCellStyle6;
             this.dgvUsers.GridColor = System.Drawing.Color.Black;
             this.dgvUsers.Location = new System.Drawing.Point(30, 92);
             this.dgvUsers.Margin = new System.Windows.Forms.Padding(2);
@@ -162,10 +162,10 @@
             this.butAddUser.FillColor = System.Drawing.Color.LimeGreen;
             this.butAddUser.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butAddUser.ForeColor = System.Drawing.Color.Black;
-            this.butAddUser.Location = new System.Drawing.Point(30, 38);
+            this.butAddUser.Location = new System.Drawing.Point(30, 40);
             this.butAddUser.Margin = new System.Windows.Forms.Padding(2);
             this.butAddUser.Name = "butAddUser";
-            this.butAddUser.Size = new System.Drawing.Size(108, 38);
+            this.butAddUser.Size = new System.Drawing.Size(120, 40);
             this.butAddUser.TabIndex = 0;
             this.butAddUser.Text = "Add";
             this.butAddUser.Click += new System.EventHandler(this.butAddUser_Click);
@@ -182,10 +182,10 @@
             this.butDelete.FillColor = System.Drawing.Color.Red;
             this.butDelete.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butDelete.ForeColor = System.Drawing.Color.Black;
-            this.butDelete.Location = new System.Drawing.Point(318, 38);
+            this.butDelete.Location = new System.Drawing.Point(330, 40);
             this.butDelete.Margin = new System.Windows.Forms.Padding(2);
             this.butDelete.Name = "butDelete";
-            this.butDelete.Size = new System.Drawing.Size(108, 38);
+            this.butDelete.Size = new System.Drawing.Size(120, 40);
             this.butDelete.TabIndex = 0;
             this.butDelete.Text = "Delete";
             this.butDelete.Click += new System.EventHandler(this.butDelete_Click);
@@ -222,10 +222,10 @@
             this.butEdit.FillColor = System.Drawing.Color.LimeGreen;
             this.butEdit.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butEdit.ForeColor = System.Drawing.Color.Black;
-            this.butEdit.Location = new System.Drawing.Point(172, 38);
+            this.butEdit.Location = new System.Drawing.Point(180, 40);
             this.butEdit.Margin = new System.Windows.Forms.Padding(2);
             this.butEdit.Name = "butEdit";
-            this.butEdit.Size = new System.Drawing.Size(108, 38);
+            this.butEdit.Size = new System.Drawing.Size(120, 40);
             this.butEdit.TabIndex = 0;
             this.butEdit.Text = "Edit";
             this.butEdit.Click += new System.EventHandler(this.butEdit_Click);
@@ -235,7 +235,7 @@
             this.guna2PictureBox1.BackColor = System.Drawing.Color.White;
             this.guna2PictureBox1.Image = global::AdminApp.Properties.Resources.search_icon;
             this.guna2PictureBox1.ImageRotate = 0F;
-            this.guna2PictureBox1.Location = new System.Drawing.Point(1274, 38);
+            this.guna2PictureBox1.Location = new System.Drawing.Point(1274, 40);
             this.guna2PictureBox1.Margin = new System.Windows.Forms.Padding(2);
             this.guna2PictureBox1.Name = "guna2PictureBox1";
             this.guna2PictureBox1.Size = new System.Drawing.Size(39, 36);
@@ -255,10 +255,10 @@
             this.butRevokeUser.FillColor = System.Drawing.Color.Red;
             this.butRevokeUser.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butRevokeUser.ForeColor = System.Drawing.Color.Black;
-            this.butRevokeUser.Location = new System.Drawing.Point(776, 46);
+            this.butRevokeUser.Location = new System.Drawing.Point(630, 40);
             this.butRevokeUser.Margin = new System.Windows.Forms.Padding(4);
             this.butRevokeUser.Name = "butRevokeUser";
-            this.butRevokeUser.Size = new System.Drawing.Size(134, 46);
+            this.butRevokeUser.Size = new System.Drawing.Size(120, 40);
             this.butRevokeUser.TabIndex = 15;
             this.butRevokeUser.Text = "Revoke";
             // 
@@ -274,10 +274,10 @@
             this.butGrantUser.FillColor = System.Drawing.Color.LimeGreen;
             this.butGrantUser.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butGrantUser.ForeColor = System.Drawing.Color.Black;
-            this.butGrantUser.Location = new System.Drawing.Point(596, 46);
+            this.butGrantUser.Location = new System.Drawing.Point(480, 40);
             this.butGrantUser.Margin = new System.Windows.Forms.Padding(4);
             this.butGrantUser.Name = "butGrantUser";
-            this.butGrantUser.Size = new System.Drawing.Size(134, 46);
+            this.butGrantUser.Size = new System.Drawing.Size(120, 40);
             this.butGrantUser.TabIndex = 14;
             this.butGrantUser.Text = "Grant";
             this.butGrantUser.Click += new System.EventHandler(this.butGrantUser_Click);

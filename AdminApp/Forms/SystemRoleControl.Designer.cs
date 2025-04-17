@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
             this.panelContent = new System.Windows.Forms.Panel();
             this.butRevokeRole = new Guna.UI2.WinForms.Guna2Button();
             this.butGrantRole = new Guna.UI2.WinForms.Guna2Button();
@@ -40,18 +40,19 @@
             this.PASSWORD_REQUIRED = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.butDelete = new Guna.UI2.WinForms.Guna2Button();
             this.butAddRole = new Guna.UI2.WinForms.Guna2Button();
+            this.guna2PictureBox1 = new Guna.UI2.WinForms.Guna2PictureBox();
             this.textSearch = new Guna.UI2.WinForms.Guna2TextBox();
             this.butEdit = new Guna.UI2.WinForms.Guna2Button();
-            this.butGrantRole = new Guna.UI2.WinForms.Guna2Button();
-            this.butRevokeRole = new Guna.UI2.WinForms.Guna2Button();
-            this.guna2PictureBox1 = new Guna.UI2.WinForms.Guna2PictureBox();
+            this.guna2PictureBox2 = new Guna.UI2.WinForms.Guna2PictureBox();
             this.panelContent.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvRoles)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox2)).BeginInit();
             this.SuspendLayout();
             // 
             // panelContent
             // 
+            this.panelContent.Controls.Add(this.guna2PictureBox2);
             this.panelContent.Controls.Add(this.butRevokeRole);
             this.panelContent.Controls.Add(this.butGrantRole);
             this.panelContent.Controls.Add(this.dgvRoles);
@@ -62,9 +63,9 @@
             this.panelContent.Controls.Add(this.butEdit);
             this.panelContent.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panelContent.Location = new System.Drawing.Point(0, 0);
-            this.panelContent.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.panelContent.Margin = new System.Windows.Forms.Padding(2);
             this.panelContent.Name = "panelContent";
-            this.panelContent.Size = new System.Drawing.Size(1084, 519);
+            this.panelContent.Size = new System.Drawing.Size(1355, 649);
             this.panelContent.TabIndex = 0;
             // 
             // butRevokeRole
@@ -79,10 +80,10 @@
             this.butRevokeRole.FillColor = System.Drawing.Color.Red;
             this.butRevokeRole.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butRevokeRole.ForeColor = System.Drawing.Color.Black;
-            this.butRevokeRole.Location = new System.Drawing.Point(492, 27);
-            this.butRevokeRole.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.butRevokeRole.Location = new System.Drawing.Point(630, 40);
+            this.butRevokeRole.Margin = new System.Windows.Forms.Padding(2);
             this.butRevokeRole.Name = "butRevokeRole";
-            this.butRevokeRole.Size = new System.Drawing.Size(86, 30);
+            this.butRevokeRole.Size = new System.Drawing.Size(120, 40);
             this.butRevokeRole.TabIndex = 13;
             this.butRevokeRole.Text = "Revoke";
             // 
@@ -98,51 +99,51 @@
             this.butGrantRole.FillColor = System.Drawing.Color.LimeGreen;
             this.butGrantRole.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butGrantRole.ForeColor = System.Drawing.Color.Black;
-            this.butGrantRole.Location = new System.Drawing.Point(377, 27);
-            this.butGrantRole.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.butGrantRole.Location = new System.Drawing.Point(480, 40);
+            this.butGrantRole.Margin = new System.Windows.Forms.Padding(2);
             this.butGrantRole.Name = "butGrantRole";
-            this.butGrantRole.Size = new System.Drawing.Size(86, 30);
+            this.butGrantRole.Size = new System.Drawing.Size(120, 40);
             this.butGrantRole.TabIndex = 12;
             this.butGrantRole.Text = "Grant";
             this.butGrantRole.Click += new System.EventHandler(this.butGrantRole_Click);
             // 
             // dgvRoles
             // 
-            dataGridViewCellStyle1.BackColor = System.Drawing.Color.White;
-            this.dgvRoles.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle4.BackColor = System.Drawing.Color.White;
+            this.dgvRoles.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle4;
             this.dgvRoles.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.Single;
-            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle2.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(88)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvRoles.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(88)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle5.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle5.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle5.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle5.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle5.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvRoles.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle5;
             this.dgvRoles.ColumnHeadersHeight = 50;
             this.dgvRoles.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.EnableResizing;
             this.dgvRoles.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.ROLE,
             this.ROLE_ID,
             this.PASSWORD_REQUIRED});
-            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = System.Drawing.Color.White;
-            dataGridViewCellStyle3.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
-            dataGridViewCellStyle3.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle3.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
-            dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvRoles.DefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle6.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle6.BackColor = System.Drawing.Color.White;
+            dataGridViewCellStyle6.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
+            dataGridViewCellStyle6.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle6.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
+            dataGridViewCellStyle6.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvRoles.DefaultCellStyle = dataGridViewCellStyle6;
             this.dgvRoles.GridColor = System.Drawing.Color.Black;
-            this.dgvRoles.Location = new System.Drawing.Point(29, 70);
-            this.dgvRoles.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.dgvRoles.Location = new System.Drawing.Point(36, 88);
+            this.dgvRoles.Margin = new System.Windows.Forms.Padding(2);
             this.dgvRoles.Name = "dgvRoles";
             this.dgvRoles.ReadOnly = true;
             this.dgvRoles.RowHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.Single;
             this.dgvRoles.RowHeadersVisible = false;
             this.dgvRoles.RowHeadersWidth = 51;
             this.dgvRoles.RowTemplate.Height = 24;
-            this.dgvRoles.Size = new System.Drawing.Size(1026, 421);
+            this.dgvRoles.Size = new System.Drawing.Size(1282, 526);
             this.dgvRoles.TabIndex = 9;
             this.dgvRoles.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.White;
             this.dgvRoles.ThemeStyle.AlternatingRowsStyle.Font = null;
@@ -201,10 +202,10 @@
             this.butDelete.FillColor = System.Drawing.Color.Red;
             this.butDelete.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butDelete.ForeColor = System.Drawing.Color.Black;
-            this.butDelete.Location = new System.Drawing.Point(261, 27);
-            this.butDelete.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.butDelete.Location = new System.Drawing.Point(330, 40);
+            this.butDelete.Margin = new System.Windows.Forms.Padding(2);
             this.butDelete.Name = "butDelete";
-            this.butDelete.Size = new System.Drawing.Size(86, 30);
+            this.butDelete.Size = new System.Drawing.Size(120, 40);
             this.butDelete.TabIndex = 6;
             this.butDelete.Text = "Delete";
             this.butDelete.Click += new System.EventHandler(this.butDelete_Click);
@@ -221,10 +222,10 @@
             this.butAddRole.FillColor = System.Drawing.Color.LimeGreen;
             this.butAddRole.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butAddRole.ForeColor = System.Drawing.Color.Black;
-            this.butAddRole.Location = new System.Drawing.Point(29, 27);
-            this.butAddRole.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.butAddRole.Location = new System.Drawing.Point(30, 40);
+            this.butAddRole.Margin = new System.Windows.Forms.Padding(2);
             this.butAddRole.Name = "butAddRole";
-            this.butAddRole.Size = new System.Drawing.Size(86, 30);
+            this.butAddRole.Size = new System.Drawing.Size(120, 40);
             this.butAddRole.TabIndex = 7;
             this.butAddRole.Text = "Add";
             this.butAddRole.Click += new System.EventHandler(this.butAddRole_Click);
@@ -234,10 +235,10 @@
             this.guna2PictureBox1.BackColor = System.Drawing.Color.White;
             this.guna2PictureBox1.Image = global::AdminApp.Properties.Resources.search_icon;
             this.guna2PictureBox1.ImageRotate = 0F;
-            this.guna2PictureBox1.Location = new System.Drawing.Point(1024, 28);
-            this.guna2PictureBox1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.guna2PictureBox1.Location = new System.Drawing.Point(1600, 44);
+            this.guna2PictureBox1.Margin = new System.Windows.Forms.Padding(2);
             this.guna2PictureBox1.Name = "guna2PictureBox1";
-            this.guna2PictureBox1.Size = new System.Drawing.Size(31, 29);
+            this.guna2PictureBox1.Size = new System.Drawing.Size(49, 45);
             this.guna2PictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.guna2PictureBox1.TabIndex = 11;
             this.guna2PictureBox1.TabStop = false;
@@ -253,12 +254,12 @@
             this.textSearch.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.textSearch.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.textSearch.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.textSearch.Location = new System.Drawing.Point(786, 27);
-            this.textSearch.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
+            this.textSearch.Location = new System.Drawing.Point(982, 34);
+            this.textSearch.Margin = new System.Windows.Forms.Padding(2, 4, 2, 4);
             this.textSearch.Name = "textSearch";
             this.textSearch.PlaceholderText = "";
             this.textSearch.SelectedText = "";
-            this.textSearch.Size = new System.Drawing.Size(269, 31);
+            this.textSearch.Size = new System.Drawing.Size(336, 39);
             this.textSearch.TabIndex = 10;
             this.textSearch.TextChanged += new System.EventHandler(this.textSearch_TextChanged);
             // 
@@ -274,74 +275,40 @@
             this.butEdit.FillColor = System.Drawing.Color.LimeGreen;
             this.butEdit.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butEdit.ForeColor = System.Drawing.Color.Black;
-            this.butEdit.Location = new System.Drawing.Point(146, 27);
-            this.butEdit.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.butEdit.Location = new System.Drawing.Point(180, 40);
+            this.butEdit.Margin = new System.Windows.Forms.Padding(2);
             this.butEdit.Name = "butEdit";
-            this.butEdit.Size = new System.Drawing.Size(86, 30);
+            this.butEdit.Size = new System.Drawing.Size(120, 40);
             this.butEdit.TabIndex = 8;
             this.butEdit.Text = "Edit";
             this.butEdit.Click += new System.EventHandler(this.butEdit_Click);
             // 
-            // butGrantRole
+            // guna2PictureBox2
             // 
-            this.butGrantRole.BorderColor = System.Drawing.Color.WhiteSmoke;
-            this.butGrantRole.BorderRadius = 7;
-            this.butGrantRole.BorderThickness = 3;
-            this.butGrantRole.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.butGrantRole.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.butGrantRole.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.butGrantRole.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.butGrantRole.FillColor = System.Drawing.Color.LimeGreen;
-            this.butGrantRole.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.butGrantRole.ForeColor = System.Drawing.Color.Black;
-            this.butGrantRole.Location = new System.Drawing.Point(471, 34);
-            this.butGrantRole.Name = "butGrantRole";
-            this.butGrantRole.Size = new System.Drawing.Size(107, 37);
-            this.butGrantRole.TabIndex = 12;
-            this.butGrantRole.Text = "Grant";
-            // 
-            // butRevokeRole
-            // 
-            this.butRevokeRole.BorderColor = System.Drawing.Color.WhiteSmoke;
-            this.butRevokeRole.BorderRadius = 7;
-            this.butRevokeRole.BorderThickness = 3;
-            this.butRevokeRole.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.butRevokeRole.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.butRevokeRole.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.butRevokeRole.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.butRevokeRole.FillColor = System.Drawing.Color.Red;
-            this.butRevokeRole.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.butRevokeRole.ForeColor = System.Drawing.Color.Black;
-            this.butRevokeRole.Location = new System.Drawing.Point(615, 34);
-            this.butRevokeRole.Name = "butRevokeRole";
-            this.butRevokeRole.Size = new System.Drawing.Size(107, 37);
-            this.butRevokeRole.TabIndex = 13;
-            this.butRevokeRole.Text = "Revoke";
-            // 
-            // guna2PictureBox1
-            // 
-            this.guna2PictureBox1.BackColor = System.Drawing.Color.White;
-            this.guna2PictureBox1.Image = global::AdminApp.Properties.Resources.search_icon;
-            this.guna2PictureBox1.ImageRotate = 0F;
-            this.guna2PictureBox1.Location = new System.Drawing.Point(1280, 35);
-            this.guna2PictureBox1.Name = "guna2PictureBox1";
-            this.guna2PictureBox1.Size = new System.Drawing.Size(39, 36);
-            this.guna2PictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.guna2PictureBox1.TabIndex = 11;
-            this.guna2PictureBox1.TabStop = false;
+            this.guna2PictureBox2.BackColor = System.Drawing.Color.White;
+            this.guna2PictureBox2.Image = global::AdminApp.Properties.Resources.search_icon;
+            this.guna2PictureBox2.ImageRotate = 0F;
+            this.guna2PictureBox2.Location = new System.Drawing.Point(1279, 36);
+            this.guna2PictureBox2.Margin = new System.Windows.Forms.Padding(2);
+            this.guna2PictureBox2.Name = "guna2PictureBox2";
+            this.guna2PictureBox2.Size = new System.Drawing.Size(39, 36);
+            this.guna2PictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.guna2PictureBox2.TabIndex = 14;
+            this.guna2PictureBox2.TabStop = false;
             // 
             // SystemRoleControl
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(120F, 120F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.LightBlue;
             this.Controls.Add(this.panelContent);
-            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "SystemRoleControl";
-            this.Size = new System.Drawing.Size(1084, 519);
+            this.Size = new System.Drawing.Size(1355, 649);
             this.panelContent.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.dgvRoles)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox2)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -360,5 +327,6 @@
         private Guna.UI2.WinForms.Guna2Button butEdit;
         private Guna.UI2.WinForms.Guna2Button butGrantRole;
         private Guna.UI2.WinForms.Guna2Button butRevokeRole;
+        private Guna.UI2.WinForms.Guna2PictureBox guna2PictureBox2;
     }
 }
