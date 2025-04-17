@@ -9,5 +9,6 @@ namespace AdminApp.Utils
     public static class GlobalInfo
     {
         public static string ConnectionString { get; set; }
+        public static string CurrentUsername { get; set; }
     }
 }

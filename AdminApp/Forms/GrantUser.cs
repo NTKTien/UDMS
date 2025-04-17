@@ -62,6 +62,8 @@ namespace AdminApp.Forms
                 case "Stored Procedure":
                 case "Function":
                     LoadObjectsByType(selectedType);
+                    cmbPrivilegesGrantUser.Enabled = false;
+                    cmbColumnsGrantUser.Enabled = false;
                     break;
             }
         }
@@ -107,7 +109,6 @@ namespace AdminApp.Forms
                 cmbColumnsGrantUser.Enabled = false;
             }
         }
-
 
         private void LoadRoles()
         {

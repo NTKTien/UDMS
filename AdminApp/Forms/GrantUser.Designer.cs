@@ -64,8 +64,7 @@
             this.panelContentGrantUser.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panelContentGrantUser.Location = new System.Drawing.Point(0, 0);
             this.panelContentGrantUser.Margin = new System.Windows.Forms.Padding(2);
-            this.panelContentGrantUser.Name = "panelContentGrantUser";
-            this.panelContentGrantUser.Size = new System.Drawing.Size(800, 400);
+            this.panelContentGrantUser.Name = "panelContentGrantUser
             this.panelContentGrantUser.TabIndex = 0;
             // 
             // butConfirmGrantUser
@@ -89,7 +88,7 @@
             // 
             // butCancelGrantUser
             // 
-            this.butCancelGrantUser.BorderColor = System.Drawing.Color.WhiteSmoke;
+            this.butCancelGrantUser.BorderColor = System.Drawing.ColteSmoke;
             this.butCancelGrantUser.BorderRadius = 7;
             this.butCancelGrantUser.BorderThickness = 3;
             this.butCancelGrantUser.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
@@ -286,6 +285,8 @@
 
         }
 
+      
+      
         #endregion
 
         private System.Windows.Forms.Panel panelContentGrantUser;

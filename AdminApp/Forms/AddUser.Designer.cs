@@ -29,13 +29,13 @@
         private void InitializeComponent()
         {
             this.panelContent = new System.Windows.Forms.Panel();
+            this.butExit = new Guna.UI2.WinForms.Guna2Button();
             this.butAdd = new Guna.UI2.WinForms.Guna2Button();
             this.tbPass = new Guna.UI2.WinForms.Guna2TextBox();
             this.labelPass = new System.Windows.Forms.Label();
             this.tbUsername = new Guna.UI2.WinForms.Guna2TextBox();
             this.labelUsername = new System.Windows.Forms.Label();
             this.lableAddUser = new System.Windows.Forms.Label();
-            this.butExit = new Guna.UI2.WinForms.Guna2Button();
             this.panelContent.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -54,6 +54,25 @@
             this.panelContent.Name = "panelContent";
             this.panelContent.Size = new System.Drawing.Size(375, 367);
             this.panelContent.TabIndex = 0;
+            this.panelContent.Paint += new System.Windows.Forms.PaintEventHandler(this.panelContent_Paint);
+            // 
+            // butExit
+            // 
+            this.butExit.AutoRoundedCorners = true;
+            this.butExit.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butExit.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butExit.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butExit.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butExit.FillColor = System.Drawing.Color.Transparent;
+            this.butExit.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.butExit.ForeColor = System.Drawing.Color.White;
+            this.butExit.Image = global::AdminApp.Properties.Resources.ButExit;
+            this.butExit.ImageSize = new System.Drawing.Size(50, 50);
+            this.butExit.Location = new System.Drawing.Point(328, -1);
+            this.butExit.Name = "butExit";
+            this.butExit.Size = new System.Drawing.Size(46, 36);
+            this.butExit.TabIndex = 10;
+            this.butExit.Click += new System.EventHandler(this.butExit_Click);
             // 
             // butAdd
             // 
@@ -101,7 +120,7 @@
             this.labelPass.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelPass.Location = new System.Drawing.Point(45, 177);
             this.labelPass.Name = "labelPass";
-            this.labelPass.Size = new System.Drawing.Size(93, 28);
+            this.labelPass.Size = new System.Drawing.Size(76, 21);
             this.labelPass.TabIndex = 5;
             this.labelPass.Text = "Password";
             // 
@@ -131,7 +150,7 @@
             this.labelUsername.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelUsername.Location = new System.Drawing.Point(45, 67);
             this.labelUsername.Name = "labelUsername";
-            this.labelUsername.Size = new System.Drawing.Size(99, 28);
+            this.labelUsername.Size = new System.Drawing.Size(81, 21);
             this.labelUsername.TabIndex = 6;
             this.labelUsername.Text = "Username";
             // 
@@ -141,31 +160,13 @@
             this.lableAddUser.Font = new System.Drawing.Font("Segoe UI", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lableAddUser.Location = new System.Drawing.Point(4, 4);
             this.lableAddUser.Name = "lableAddUser";
-            this.lableAddUser.Size = new System.Drawing.Size(109, 31);
+            this.lableAddUser.Size = new System.Drawing.Size(92, 25);
             this.lableAddUser.TabIndex = 4;
             this.lableAddUser.Text = "Add user";
             // 
-            // butExit
-            // 
-            this.butExit.AutoRoundedCorners = true;
-            this.butExit.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.butExit.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.butExit.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.butExit.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.butExit.FillColor = System.Drawing.Color.Transparent;
-            this.butExit.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.butExit.ForeColor = System.Drawing.Color.White;
-            this.butExit.Image = global::AdminApp.Properties.Resources.ButExit;
-            this.butExit.ImageSize = new System.Drawing.Size(50, 50);
-            this.butExit.Location = new System.Drawing.Point(328, -1);
-            this.butExit.Name = "butExit";
-            this.butExit.Size = new System.Drawing.Size(46, 36);
-            this.butExit.TabIndex = 10;
-            this.butExit.Click += new System.EventHandler(this.butExit_Click);
-            // 
             // AddUser
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 23F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 19F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.LightBlue;
             this.ClientSize = new System.Drawing.Size(375, 367);

@@ -40,9 +40,11 @@
             this.PASSWORD_REQUIRED = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.butDelete = new Guna.UI2.WinForms.Guna2Button();
             this.butAddRole = new Guna.UI2.WinForms.Guna2Button();
-            this.guna2PictureBox1 = new Guna.UI2.WinForms.Guna2PictureBox();
             this.textSearch = new Guna.UI2.WinForms.Guna2TextBox();
             this.butEdit = new Guna.UI2.WinForms.Guna2Button();
+            this.butGrantRole = new Guna.UI2.WinForms.Guna2Button();
+            this.butRevokeRole = new Guna.UI2.WinForms.Guna2Button();
+            this.guna2PictureBox1 = new Guna.UI2.WinForms.Guna2PictureBox();
             this.panelContent.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvRoles)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).BeginInit();
@@ -279,6 +281,55 @@
             this.butEdit.TabIndex = 8;
             this.butEdit.Text = "Edit";
             this.butEdit.Click += new System.EventHandler(this.butEdit_Click);
+            // 
+            // butGrantRole
+            // 
+            this.butGrantRole.BorderColor = System.Drawing.Color.WhiteSmoke;
+            this.butGrantRole.BorderRadius = 7;
+            this.butGrantRole.BorderThickness = 3;
+            this.butGrantRole.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butGrantRole.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butGrantRole.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butGrantRole.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butGrantRole.FillColor = System.Drawing.Color.LimeGreen;
+            this.butGrantRole.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.butGrantRole.ForeColor = System.Drawing.Color.Black;
+            this.butGrantRole.Location = new System.Drawing.Point(471, 34);
+            this.butGrantRole.Name = "butGrantRole";
+            this.butGrantRole.Size = new System.Drawing.Size(107, 37);
+            this.butGrantRole.TabIndex = 12;
+            this.butGrantRole.Text = "Grant";
+            this.butGrantRole.Click += new System.EventHandler(this.guna2Button1_Click);
+            // 
+            // butRevokeRole
+            // 
+            this.butRevokeRole.BorderColor = System.Drawing.Color.WhiteSmoke;
+            this.butRevokeRole.BorderRadius = 7;
+            this.butRevokeRole.BorderThickness = 3;
+            this.butRevokeRole.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butRevokeRole.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butRevokeRole.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butRevokeRole.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butRevokeRole.FillColor = System.Drawing.Color.Red;
+            this.butRevokeRole.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.butRevokeRole.ForeColor = System.Drawing.Color.Black;
+            this.butRevokeRole.Location = new System.Drawing.Point(615, 34);
+            this.butRevokeRole.Name = "butRevokeRole";
+            this.butRevokeRole.Size = new System.Drawing.Size(107, 37);
+            this.butRevokeRole.TabIndex = 13;
+            this.butRevokeRole.Text = "Revoke";
+            // 
+            // guna2PictureBox1
+            // 
+            this.guna2PictureBox1.BackColor = System.Drawing.Color.White;
+            this.guna2PictureBox1.Image = global::AdminApp.Properties.Resources.search_icon;
+            this.guna2PictureBox1.ImageRotate = 0F;
+            this.guna2PictureBox1.Location = new System.Drawing.Point(1280, 35);
+            this.guna2PictureBox1.Name = "guna2PictureBox1";
+            this.guna2PictureBox1.Size = new System.Drawing.Size(39, 36);
+            this.guna2PictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.guna2PictureBox1.TabIndex = 11;
+            this.guna2PictureBox1.TabStop = false;
             // 
             // SystemRoleControl
             // 

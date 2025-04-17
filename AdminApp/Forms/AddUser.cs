@@ -59,5 +59,10 @@ namespace AdminApp.Forms
                 }
             }
         }
+
+        private void panelContent_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 }
