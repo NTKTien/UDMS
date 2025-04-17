@@ -28,8 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.cbWithGrantOptionRole = new System.Windows.Forms.CheckBox();
-            this.cmbColumnsRole = new Guna.UI2.WinForms.Guna2ComboBox();
+            this.panel1 = new System.Windows.Forms.Panel();
             this.panel1 = new System.Windows.Forms.Panel();
             this.butConfirmGrantRole = new Guna.UI2.WinForms.Guna2Button();
             this.butCancelGrantRole = new Guna.UI2.WinForms.Guna2Button();
@@ -97,15 +96,6 @@
             this.butCancelGrantRole.FillColor = System.Drawing.Color.Red;
             this.butCancelGrantRole.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butCancelGrantRole.ForeColor = System.Drawing.Color.Black;
-            this.cbWithGrantOptionRole.AutoSize = true;
-            this.cbWithGrantOptionRole.CheckAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.cbWithGrantOptionRole.Font = new System.Drawing.Font("Segoe UI", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.cbWithGrantOptionRole.Location = new System.Drawing.Point(113, 289);
-            this.cbWithGrantOptionRole.Name = "cbWithGrantOptionRole";
-            this.cbWithGrantOptionRole.Size = new System.Drawing.Size(134, 17);
-            this.cbWithGrantOptionRole.TabIndex = 25;
-            this.cbWithGrantOptionRole.Text = "WITH GRANT OPTION";
-            this.cbWithGrantOptionRole.UseVisualStyleBackColor = true;
             // 
             // cmbColumnsRole
             // 

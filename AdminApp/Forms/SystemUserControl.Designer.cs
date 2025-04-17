@@ -112,7 +112,6 @@
             this.dgvUsers.ThemeStyle.RowsStyle.Height = 24;
             this.dgvUsers.ThemeStyle.RowsStyle.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
             this.dgvUsers.ThemeStyle.RowsStyle.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
-            this.dgvUsers.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvUsers_CellContentClick);
             // 
             // USERNAME
             // 
@@ -262,7 +261,6 @@
             this.butRevokeUser.Size = new System.Drawing.Size(134, 46);
             this.butRevokeUser.TabIndex = 15;
             this.butRevokeUser.Text = "Revoke";
-            this.butRevokeUser.Click += new System.EventHandler(this.butRevokeUser_Click);
             // 
             // butGrantUser
             // 

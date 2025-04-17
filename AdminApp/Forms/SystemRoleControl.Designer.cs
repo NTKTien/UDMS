@@ -299,7 +299,6 @@
             this.butGrantRole.Size = new System.Drawing.Size(107, 37);
             this.butGrantRole.TabIndex = 12;
             this.butGrantRole.Text = "Grant";
-            this.butGrantRole.Click += new System.EventHandler(this.guna2Button1_Click);
             // 
             // butRevokeRole
             // 
