@@ -143,11 +143,11 @@
     <Compile Include="Forms\SystemPrivilegesTable.Designer.cs">
       <DependentUpon>SystemPrivilegesTable.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\RevokeUser.cs">
+    <Compile Include="Forms\Revoke.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\RevokeUser.Designer.cs">
-      <DependentUpon>RevokeUser.cs</DependentUpon>
+    <Compile Include="Forms\Revoke.Designer.cs">
+      <DependentUpon>Revoke.cs</DependentUpon>
     </Compile>
     <Compile Include="Forms\Login.cs">
       <SubType>Form</SubType>
@@ -209,8 +209,8 @@
     <EmbeddedResource Include="Forms\ObjectPrivilegesTable.resx">
       <DependentUpon>ObjectPrivilegesTable.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\RevokeUser.resx">
-      <DependentUpon>RevokeUser.cs</DependentUpon>
+    <EmbeddedResource Include="Forms\Revoke.resx">
+      <DependentUpon>Revoke.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Login.resx">
       <DependentUpon>Login.cs</DependentUpon>

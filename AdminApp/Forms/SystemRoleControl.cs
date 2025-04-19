@@ -162,5 +162,12 @@ namespace AdminApp.Forms
                 MessageBox.Show("Plese select role to grant.");
             }
         }
+
+        private void butRevokeRole_Click(object sender, EventArgs e)
+        {
+            string selectedRole = dgvRoles.CurrentRow.Cells["ROLE"].Value.ToString();
+            Revoke revokeRole = new Revoke(selectedRole, "role");
+            revokeRole.ShowDialog();
+        }
     }
 }

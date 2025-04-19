@@ -1,6 +1,6 @@
 ﻿namespace AdminApp.Forms
 {
-    partial class RevokeUser
+    partial class Revoke
     {
         /// <summary>
         /// Required designer variable.
@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
-            this.guna2HtmlLabel1 = new Guna.UI2.WinForms.Guna2HtmlLabel();
+            this.typeShow = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.currentUsername = new Guna.UI2.WinForms.Guna2TextBox();
             this.guna2HtmlLabel2 = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.guna2HtmlLabel3 = new Guna.UI2.WinForms.Guna2HtmlLabel();
@@ -40,15 +40,15 @@
             this.guna2ColorTransition1 = new Guna.UI2.WinForms.Guna2ColorTransition(this.components);
             this.SuspendLayout();
             // 
-            // guna2HtmlLabel1
+            // typeShow
             // 
-            this.guna2HtmlLabel1.BackColor = System.Drawing.Color.Transparent;
-            this.guna2HtmlLabel1.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.guna2HtmlLabel1.Location = new System.Drawing.Point(42, 24);
-            this.guna2HtmlLabel1.Name = "guna2HtmlLabel1";
-            this.guna2HtmlLabel1.Size = new System.Drawing.Size(95, 23);
-            this.guna2HtmlLabel1.TabIndex = 0;
-            this.guna2HtmlLabel1.Text = "USERNAME:";
+            this.typeShow.BackColor = System.Drawing.Color.Transparent;
+            this.typeShow.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.typeShow.Location = new System.Drawing.Point(42, 24);
+            this.typeShow.Name = "typeShow";
+            this.typeShow.Size = new System.Drawing.Size(95, 23);
+            this.typeShow.TabIndex = 0;
+            this.typeShow.Text = "USERNAME:";
             // 
             // currentUsername
             // 
@@ -145,7 +145,7 @@
         System.Drawing.Color.Blue,
         System.Drawing.Color.Orange};
             // 
-            // RevokeUser
+            // Revoke
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 21F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -157,11 +157,11 @@
             this.Controls.Add(this.guna2HtmlLabel3);
             this.Controls.Add(this.guna2HtmlLabel2);
             this.Controls.Add(this.currentUsername);
-            this.Controls.Add(this.guna2HtmlLabel1);
+            this.Controls.Add(this.typeShow);
             this.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Margin = new System.Windows.Forms.Padding(4);
-            this.Name = "RevokeUser";
+            this.Name = "Revoke";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Form2";
             this.ResumeLayout(false);
@@ -171,7 +171,7 @@
 
         #endregion
 
-        private Guna.UI2.WinForms.Guna2HtmlLabel guna2HtmlLabel1;
+        private Guna.UI2.WinForms.Guna2HtmlLabel typeShow;
         private Guna.UI2.WinForms.Guna2TextBox currentUsername;
         private Guna.UI2.WinForms.Guna2HtmlLabel guna2HtmlLabel2;
         private Guna.UI2.WinForms.Guna2HtmlLabel guna2HtmlLabel3;

@@ -25,6 +25,7 @@ namespace AdminApp.Forms
 
         private void butExit_Click(object sender, EventArgs e)
         {
+            OracleHelper.CloseConnection();
             Application.Exit();
         }
 
@@ -42,6 +43,23 @@ namespace AdminApp.Forms
             SystemPrivilegesControl sysPrivilegeCtrl = new SystemPrivilegesControl();
             sysPrivilegeCtrl.Dock = DockStyle.Fill; // Chiếm toàn bộ panel
             panelContent.Controls.Add(sysPrivilegeCtrl); // Thêm vào
+        }
+
+        private void guna2Button1_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                OracleHelper.CloseConnection(); 
+
+                this.Hide();
+
+                Login loginForm = new Login();
+                loginForm.Show();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Lỗi khi đăng xuất: " + ex.Message, "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
         }
     }
 }

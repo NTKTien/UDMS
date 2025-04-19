@@ -4,13 +4,14 @@ using static System.Windows.Forms.VisualStyles.VisualStyleElement.StartPanel;
 
 namespace AdminApp.Forms
 {
-    public partial class RevokeUser : Form
+    public partial class Revoke : Form
     {
         private string selectedUsername;
-        public RevokeUser(string username)
+        public Revoke(string username, string type)
         {
             InitializeComponent();
             currentUsername.Text = username;
+            typeShow.Text = (type == "user") ? ("USERNAME:") : ("ROLE NAME:");
             currentUsername.Enabled = false; // Không cho sửa username
             selectedUsername = username;
             privilegesType.Items.Add("SYSTEM_PRIVILEGES");

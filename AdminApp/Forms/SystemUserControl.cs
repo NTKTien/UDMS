@@ -8,6 +8,7 @@ using System.Drawing;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Web.WebSockets;
 using System.Windows.Forms;
 
 namespace AdminApp.Forms
@@ -153,6 +154,13 @@ namespace AdminApp.Forms
             {
                 MessageBox.Show("Plese select user to grant.");
             }
+        }
+
+        private void butRevokeUser_Click(object sender, EventArgs e)
+        {
+            string selectedUsername = dgvUsers.CurrentRow.Cells["USERNAME"].Value.ToString();
+            Revoke revokeUser = new Revoke(selectedUsername, "user");
+            revokeUser.ShowDialog();
         }
     }
     

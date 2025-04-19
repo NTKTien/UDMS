@@ -8,16 +8,26 @@ public static class OracleHelper
 {
     public static string ConnectionString { get; set; }
 
+    private static OracleConnection connection;
 
     public static void SetConnection(string user, string password)
     {
 
         ConnectionString = $"User Id={user};Password={password};Data Source=localhost:1521/pdbQLDLNB;";
+        connection = new OracleConnection(ConnectionString);
+        connection.Open();
 
         GlobalInfo.ConnectionString = ConnectionString;
         GlobalInfo.CurrentUsername = user;
     }
 
+    public static void CloseConnection()
+    {
+        if (connection != null && connection.State == ConnectionState.Open)
+        {
+            connection.Close();
+        }
+    }
 
     public static DataTable ExecuteQuery(string query)
     {
