@@ -29,16 +29,15 @@
         private void InitializeComponent()
         {
             this.panelContent = new System.Windows.Forms.Panel();
-            this.tableLayoutPanel = new System.Windows.Forms.TableLayoutPanel();
-            this.guna2Button1 = new Guna.UI2.WinForms.Guna2Button();
-            this.guna2Button3 = new Guna.UI2.WinForms.Guna2Button();
-            this.PrivilegesBtn = new Guna.UI2.WinForms.Guna2Button();
-            this.btnSystemUsers = new Guna.UI2.WinForms.Guna2Button();
             this.PanelHeader = new System.Windows.Forms.Panel();
             this.butExit = new Guna.UI2.WinForms.Guna2Button();
             this.L_Header = new System.Windows.Forms.Label();
-            this.tableLayoutPanel.SuspendLayout();
+            this.btnSystemUsers = new Guna.UI2.WinForms.Guna2Button();
+            this.guna2Button3 = new Guna.UI2.WinForms.Guna2Button();
+            this.guna2Button1 = new Guna.UI2.WinForms.Guna2Button();
+            this.tableLayoutPanel = new System.Windows.Forms.TableLayoutPanel();
             this.PanelHeader.SuspendLayout();
+            this.tableLayoutPanel.SuspendLayout();
             this.SuspendLayout();
             // 
             // panelContent
@@ -48,120 +47,6 @@
             this.panelContent.Name = "panelContent";
             this.panelContent.Size = new System.Drawing.Size(1355, 655);
             this.panelContent.TabIndex = 0;
-            // 
-            // tableLayoutPanel
-            // 
-            this.tableLayoutPanel.BackColor = System.Drawing.Color.LightBlue;
-            this.tableLayoutPanel.ColumnCount = 4;
-            this.tableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 20F));
-            this.tableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 20F));
-            this.tableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 20F));
-            this.tableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 20F));
-            this.tableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 20F));
-            this.tableLayoutPanel.Controls.Add(this.guna2Button1, 3, 0);
-            this.tableLayoutPanel.Controls.Add(this.guna2Button3, 1, 0);
-            this.tableLayoutPanel.Controls.Add(this.PrivilegesBtn, 2, 0);
-            this.tableLayoutPanel.Controls.Add(this.btnSystemUsers, 0, 0);
-            this.tableLayoutPanel.Dock = System.Windows.Forms.DockStyle.Top;
-            this.tableLayoutPanel.Location = new System.Drawing.Point(0, 47);
-            this.tableLayoutPanel.Name = "tableLayoutPanel";
-            this.tableLayoutPanel.Padding = new System.Windows.Forms.Padding(29, 10, 38, 0);
-            this.tableLayoutPanel.RowCount = 1;
-            this.tableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tableLayoutPanel.Size = new System.Drawing.Size(1355, 65);
-            this.tableLayoutPanel.TabIndex = 0;
-            // 
-            // guna2Button1
-            // 
-            this.guna2Button1.BorderThickness = 2;
-            this.guna2Button1.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.guna2Button1.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.guna2Button1.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.guna2Button1.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.guna2Button1.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.guna2Button1.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(152)))), ((int)(((byte)(219)))));
-            this.guna2Button1.Font = new System.Drawing.Font("Segoe UI", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.guna2Button1.ForeColor = System.Drawing.Color.Black;
-            this.guna2Button1.Image = global::AdminApp.Properties.Resources.logout_icon;
-            this.guna2Button1.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.guna2Button1.ImageOffset = new System.Drawing.Point(-10, 0);
-            this.guna2Button1.ImageSize = new System.Drawing.Size(80, 60);
-            this.guna2Button1.Location = new System.Drawing.Point(998, 13);
-            this.guna2Button1.Name = "guna2Button1";
-            this.guna2Button1.Size = new System.Drawing.Size(316, 49);
-            this.guna2Button1.TabIndex = 10;
-            this.guna2Button1.Text = "Logout";
-            this.guna2Button1.TextOffset = new System.Drawing.Point(5, 0);
-            this.guna2Button1.Click += new System.EventHandler(this.guna2Button1_Click);
-            // 
-            // guna2Button3
-            // 
-            this.guna2Button3.BorderThickness = 2;
-            this.guna2Button3.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.guna2Button3.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.guna2Button3.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.guna2Button3.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.guna2Button3.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.guna2Button3.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(152)))), ((int)(((byte)(219)))));
-            this.guna2Button3.Font = new System.Drawing.Font("Segoe UI", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.guna2Button3.ForeColor = System.Drawing.Color.Black;
-            this.guna2Button3.Image = global::AdminApp.Properties.Resources.userRole_icon;
-            this.guna2Button3.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.guna2Button3.ImageOffset = new System.Drawing.Point(10, 0);
-            this.guna2Button3.ImageSize = new System.Drawing.Size(45, 50);
-            this.guna2Button3.Location = new System.Drawing.Point(354, 13);
-            this.guna2Button3.Name = "guna2Button3";
-            this.guna2Button3.Size = new System.Drawing.Size(316, 49);
-            this.guna2Button3.TabIndex = 9;
-            this.guna2Button3.Text = "Roles";
-            this.guna2Button3.TextOffset = new System.Drawing.Point(20, 0);
-            this.guna2Button3.Click += new System.EventHandler(this.guna2Button3_Click);
-            // 
-            // PrivilegesBtn
-            // 
-            this.PrivilegesBtn.BackColor = System.Drawing.Color.LavenderBlush;
-            this.PrivilegesBtn.BorderThickness = 2;
-            this.PrivilegesBtn.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.PrivilegesBtn.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.PrivilegesBtn.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.PrivilegesBtn.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.PrivilegesBtn.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.PrivilegesBtn.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(152)))), ((int)(((byte)(219)))));
-            this.PrivilegesBtn.Font = new System.Drawing.Font("Segoe UI", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.PrivilegesBtn.ForeColor = System.Drawing.Color.Black;
-            this.PrivilegesBtn.Image = global::AdminApp.Properties.Resources.Privileges_icon;
-            this.PrivilegesBtn.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.PrivilegesBtn.ImageOffset = new System.Drawing.Point(10, 0);
-            this.PrivilegesBtn.ImageSize = new System.Drawing.Size(45, 50);
-            this.PrivilegesBtn.Location = new System.Drawing.Point(676, 13);
-            this.PrivilegesBtn.Name = "PrivilegesBtn";
-            this.PrivilegesBtn.Size = new System.Drawing.Size(316, 49);
-            this.PrivilegesBtn.TabIndex = 8;
-            this.PrivilegesBtn.Text = "Privileges";
-            this.PrivilegesBtn.TextOffset = new System.Drawing.Point(10, 0);
-            this.PrivilegesBtn.Click += new System.EventHandler(this.guna2Button2_Click_1);
-            // 
-            // btnSystemUsers
-            // 
-            this.btnSystemUsers.BorderThickness = 2;
-            this.btnSystemUsers.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.btnSystemUsers.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.btnSystemUsers.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.btnSystemUsers.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.btnSystemUsers.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.btnSystemUsers.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(152)))), ((int)(((byte)(219)))));
-            this.btnSystemUsers.Font = new System.Drawing.Font("Segoe UI", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnSystemUsers.ForeColor = System.Drawing.Color.Black;
-            this.btnSystemUsers.Image = global::AdminApp.Properties.Resources.systemUser_icon;
-            this.btnSystemUsers.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
-            this.btnSystemUsers.ImageSize = new System.Drawing.Size(60, 50);
-            this.btnSystemUsers.Location = new System.Drawing.Point(32, 13);
-            this.btnSystemUsers.Name = "btnSystemUsers";
-            this.btnSystemUsers.Size = new System.Drawing.Size(316, 49);
-            this.btnSystemUsers.TabIndex = 0;
-            this.btnSystemUsers.Text = "Users";
-            this.btnSystemUsers.TextOffset = new System.Drawing.Point(15, 0);
-            this.btnSystemUsers.Click += new System.EventHandler(this.btnSystemUsers_Click);
             // 
             // PanelHeader
             // 
@@ -203,6 +88,94 @@
             this.L_Header.TabIndex = 0;
             this.L_Header.Text = "Oracle DB Server Manager";
             // 
+            // btnSystemUsers
+            // 
+            this.btnSystemUsers.BorderThickness = 2;
+            this.btnSystemUsers.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnSystemUsers.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnSystemUsers.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnSystemUsers.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnSystemUsers.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.btnSystemUsers.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(152)))), ((int)(((byte)(219)))));
+            this.btnSystemUsers.Font = new System.Drawing.Font("Segoe UI", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnSystemUsers.ForeColor = System.Drawing.Color.Black;
+            this.btnSystemUsers.Image = global::AdminApp.Properties.Resources.systemUser_icon;
+            this.btnSystemUsers.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            this.btnSystemUsers.ImageSize = new System.Drawing.Size(60, 50);
+            this.btnSystemUsers.Location = new System.Drawing.Point(32, 13);
+            this.btnSystemUsers.Name = "btnSystemUsers";
+            this.btnSystemUsers.Size = new System.Drawing.Size(423, 49);
+            this.btnSystemUsers.TabIndex = 0;
+            this.btnSystemUsers.Text = "Users";
+            this.btnSystemUsers.TextOffset = new System.Drawing.Point(15, 0);
+            this.btnSystemUsers.Click += new System.EventHandler(this.btnSystemUsers_Click);
+            // 
+            // guna2Button3
+            // 
+            this.guna2Button3.BorderThickness = 2;
+            this.guna2Button3.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.guna2Button3.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.guna2Button3.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.guna2Button3.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.guna2Button3.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.guna2Button3.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(152)))), ((int)(((byte)(219)))));
+            this.guna2Button3.Font = new System.Drawing.Font("Segoe UI", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.guna2Button3.ForeColor = System.Drawing.Color.Black;
+            this.guna2Button3.Image = global::AdminApp.Properties.Resources.userRole_icon;
+            this.guna2Button3.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            this.guna2Button3.ImageOffset = new System.Drawing.Point(10, 0);
+            this.guna2Button3.ImageSize = new System.Drawing.Size(45, 50);
+            this.guna2Button3.Location = new System.Drawing.Point(461, 13);
+            this.guna2Button3.Name = "guna2Button3";
+            this.guna2Button3.Size = new System.Drawing.Size(423, 49);
+            this.guna2Button3.TabIndex = 9;
+            this.guna2Button3.Text = "Roles";
+            this.guna2Button3.TextOffset = new System.Drawing.Point(20, 0);
+            this.guna2Button3.Click += new System.EventHandler(this.guna2Button3_Click);
+            // 
+            // guna2Button1
+            // 
+            this.guna2Button1.BorderThickness = 2;
+            this.guna2Button1.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.guna2Button1.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.guna2Button1.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.guna2Button1.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.guna2Button1.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.guna2Button1.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(52)))), ((int)(((byte)(152)))), ((int)(((byte)(219)))));
+            this.guna2Button1.Font = new System.Drawing.Font("Segoe UI", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.guna2Button1.ForeColor = System.Drawing.Color.Black;
+            this.guna2Button1.Image = global::AdminApp.Properties.Resources.logout_icon;
+            this.guna2Button1.ImageAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            this.guna2Button1.ImageOffset = new System.Drawing.Point(-10, 0);
+            this.guna2Button1.ImageSize = new System.Drawing.Size(80, 60);
+            this.guna2Button1.Location = new System.Drawing.Point(890, 13);
+            this.guna2Button1.Name = "guna2Button1";
+            this.guna2Button1.Size = new System.Drawing.Size(424, 49);
+            this.guna2Button1.TabIndex = 10;
+            this.guna2Button1.Text = "Logout";
+            this.guna2Button1.TextOffset = new System.Drawing.Point(5, 0);
+            this.guna2Button1.Click += new System.EventHandler(this.guna2Button1_Click);
+            // 
+            // tableLayoutPanel
+            // 
+            this.tableLayoutPanel.BackColor = System.Drawing.Color.LightBlue;
+            this.tableLayoutPanel.ColumnCount = 3;
+            this.tableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33333F));
+            this.tableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33333F));
+            this.tableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33333F));
+            this.tableLayoutPanel.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Absolute, 20F));
+            this.tableLayoutPanel.Controls.Add(this.guna2Button1, 2, 0);
+            this.tableLayoutPanel.Controls.Add(this.guna2Button3, 1, 0);
+            this.tableLayoutPanel.Controls.Add(this.btnSystemUsers, 0, 0);
+            this.tableLayoutPanel.Dock = System.Windows.Forms.DockStyle.Top;
+            this.tableLayoutPanel.Location = new System.Drawing.Point(0, 47);
+            this.tableLayoutPanel.Name = "tableLayoutPanel";
+            this.tableLayoutPanel.Padding = new System.Windows.Forms.Padding(29, 10, 38, 0);
+            this.tableLayoutPanel.RowCount = 1;
+            this.tableLayoutPanel.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tableLayoutPanel.Size = new System.Drawing.Size(1355, 65);
+            this.tableLayoutPanel.TabIndex = 0;
+            // 
             // UserManagementForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(120F, 120F);
@@ -219,8 +192,8 @@
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "UserManagementForm";
             this.Load += new System.EventHandler(this.UserManagementForm_Load);
-            this.tableLayoutPanel.ResumeLayout(false);
             this.PanelHeader.ResumeLayout(false);
+            this.tableLayoutPanel.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -231,10 +204,9 @@
         private System.Windows.Forms.Panel PanelHeader;
         private System.Windows.Forms.Label L_Header;
         private Guna.UI2.WinForms.Guna2Button butExit;
-        private System.Windows.Forms.TableLayoutPanel tableLayoutPanel;
         private Guna.UI2.WinForms.Guna2Button btnSystemUsers;
-        private Guna.UI2.WinForms.Guna2Button guna2Button1;
         private Guna.UI2.WinForms.Guna2Button guna2Button3;
-        private Guna.UI2.WinForms.Guna2Button PrivilegesBtn;
+        private Guna.UI2.WinForms.Guna2Button guna2Button1;
+        private System.Windows.Forms.TableLayoutPanel tableLayoutPanel;
     }
 }

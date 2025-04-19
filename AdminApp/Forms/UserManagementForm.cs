@@ -37,14 +37,6 @@ namespace AdminApp.Forms
             panelContent.Controls.Add(sysRoleCtrl); // Thêm vào
         }
 
-        private void guna2Button2_Click_1(object sender, EventArgs e)
-        {
-            panelContent.Controls.Clear(); // Xóa control cũ
-            SystemPrivilegesControl sysPrivilegeCtrl = new SystemPrivilegesControl();
-            sysPrivilegeCtrl.Dock = DockStyle.Fill; // Chiếm toàn bộ panel
-            panelContent.Controls.Add(sysPrivilegeCtrl); // Thêm vào
-        }
-
         private void guna2Button1_Click(object sender, EventArgs e)
         {
             try
