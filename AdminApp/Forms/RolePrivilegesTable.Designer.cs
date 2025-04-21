@@ -80,6 +80,7 @@
             this.dgvUsers.Location = new System.Drawing.Point(0, 0);
             this.dgvUsers.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.dgvUsers.Name = "dgvUsers";
+            this.dgvUsers.ReadOnly = true;
             this.dgvUsers.RowHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.Single;
             this.dgvUsers.RowHeadersVisible = false;
             this.dgvUsers.RowHeadersWidth = 51;
@@ -100,7 +101,7 @@
             this.dgvUsers.ThemeStyle.HeaderStyle.ForeColor = System.Drawing.Color.White;
             this.dgvUsers.ThemeStyle.HeaderStyle.HeaightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.EnableResizing;
             this.dgvUsers.ThemeStyle.HeaderStyle.Height = 50;
-            this.dgvUsers.ThemeStyle.ReadOnly = false;
+            this.dgvUsers.ThemeStyle.ReadOnly = true;
             this.dgvUsers.ThemeStyle.RowsStyle.BackColor = System.Drawing.Color.White;
             this.dgvUsers.ThemeStyle.RowsStyle.BorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.SingleHorizontal;
             this.dgvUsers.ThemeStyle.RowsStyle.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -127,6 +128,7 @@
             this.GRANTED_ROLE.HeaderText = "GRANTED_ROLE";
             this.GRANTED_ROLE.MinimumWidth = 6;
             this.GRANTED_ROLE.Name = "GRANTED_ROLE";
+            this.GRANTED_ROLE.ReadOnly = true;
             // 
             // GRANTABLE
             // 
@@ -134,6 +136,7 @@
             this.GRANTABLE.HeaderText = "GRANTABLE";
             this.GRANTABLE.MinimumWidth = 6;
             this.GRANTABLE.Name = "GRANTABLE";
+            this.GRANTABLE.ReadOnly = true;
             // 
             // DEFAULT
             // 
@@ -141,6 +144,7 @@
             this.DEFAULT.HeaderText = "DEFAULT";
             this.DEFAULT.MinimumWidth = 6;
             this.DEFAULT.Name = "DEFAULT";
+            this.DEFAULT.ReadOnly = true;
             // 
             // REVOKE
             // 
@@ -149,6 +153,7 @@
             this.REVOKE.HeaderText = "REVOKE";
             this.REVOKE.MinimumWidth = 6;
             this.REVOKE.Name = "REVOKE";
+            this.REVOKE.ReadOnly = true;
             this.REVOKE.Resizable = System.Windows.Forms.DataGridViewTriState.True;
             this.REVOKE.SortMode = System.Windows.Forms.DataGridViewColumnSortMode.Automatic;
             this.REVOKE.Width = 70;

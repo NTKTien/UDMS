@@ -85,6 +85,7 @@
             this.dgvUsers.Location = new System.Drawing.Point(30, 92);
             this.dgvUsers.Margin = new System.Windows.Forms.Padding(2);
             this.dgvUsers.Name = "dgvUsers";
+            this.dgvUsers.ReadOnly = true;
             this.dgvUsers.RowHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.Single;
             this.dgvUsers.RowHeadersVisible = false;
             this.dgvUsers.RowHeadersWidth = 51;
@@ -104,7 +105,7 @@
             this.dgvUsers.ThemeStyle.HeaderStyle.ForeColor = System.Drawing.Color.White;
             this.dgvUsers.ThemeStyle.HeaderStyle.HeaightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.EnableResizing;
             this.dgvUsers.ThemeStyle.HeaderStyle.Height = 50;
-            this.dgvUsers.ThemeStyle.ReadOnly = false;
+            this.dgvUsers.ThemeStyle.ReadOnly = true;
             this.dgvUsers.ThemeStyle.RowsStyle.BackColor = System.Drawing.Color.White;
             this.dgvUsers.ThemeStyle.RowsStyle.BorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.SingleHorizontal;
             this.dgvUsers.ThemeStyle.RowsStyle.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -119,6 +120,7 @@
             this.USERNAME.HeaderText = "USERNAME";
             this.USERNAME.MinimumWidth = 6;
             this.USERNAME.Name = "USERNAME";
+            this.USERNAME.ReadOnly = true;
             // 
             // ACCOUNT_STATUS
             // 
@@ -126,6 +128,7 @@
             this.ACCOUNT_STATUS.HeaderText = "ACCOUNT_STATUS";
             this.ACCOUNT_STATUS.MinimumWidth = 6;
             this.ACCOUNT_STATUS.Name = "ACCOUNT_STATUS";
+            this.ACCOUNT_STATUS.ReadOnly = true;
             // 
             // CREATED
             // 
@@ -133,6 +136,7 @@
             this.CREATED.HeaderText = "CREATED";
             this.CREATED.MinimumWidth = 6;
             this.CREATED.Name = "CREATED";
+            this.CREATED.ReadOnly = true;
             // 
             // EXPIRY_DATE
             // 
@@ -140,6 +144,7 @@
             this.EXPIRY_DATE.HeaderText = "EXPIRY_DATE";
             this.EXPIRY_DATE.MinimumWidth = 6;
             this.EXPIRY_DATE.Name = "EXPIRY_DATE";
+            this.EXPIRY_DATE.ReadOnly = true;
             // 
             // LAST_LOGIN
             // 
@@ -148,6 +153,7 @@
             this.LAST_LOGIN.HeaderText = "LAST_LOGIN";
             this.LAST_LOGIN.MinimumWidth = 270;
             this.LAST_LOGIN.Name = "LAST_LOGIN";
+            this.LAST_LOGIN.ReadOnly = true;
             this.LAST_LOGIN.Width = 270;
             // 
             // butAddUser

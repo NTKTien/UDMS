@@ -81,6 +81,7 @@
             this.dgvUsers.Location = new System.Drawing.Point(0, 0);
             this.dgvUsers.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.dgvUsers.Name = "dgvUsers";
+            this.dgvUsers.ReadOnly = true;
             this.dgvUsers.RowHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.Single;
             this.dgvUsers.RowHeadersVisible = false;
             this.dgvUsers.RowHeadersWidth = 51;
@@ -100,7 +101,7 @@
             this.dgvUsers.ThemeStyle.HeaderStyle.ForeColor = System.Drawing.Color.White;
             this.dgvUsers.ThemeStyle.HeaderStyle.HeaightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.EnableResizing;
             this.dgvUsers.ThemeStyle.HeaderStyle.Height = 50;
-            this.dgvUsers.ThemeStyle.ReadOnly = false;
+            this.dgvUsers.ThemeStyle.ReadOnly = true;
             this.dgvUsers.ThemeStyle.RowsStyle.BackColor = System.Drawing.Color.White;
             this.dgvUsers.ThemeStyle.RowsStyle.BorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.SingleHorizontal;
             this.dgvUsers.ThemeStyle.RowsStyle.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -128,6 +129,7 @@
             this.OBJECT_NAME.HeaderText = "OBJECT_NAME";
             this.OBJECT_NAME.MinimumWidth = 6;
             this.OBJECT_NAME.Name = "OBJECT_NAME";
+            this.OBJECT_NAME.ReadOnly = true;
             this.OBJECT_NAME.Width = 200;
             // 
             // GRANTOR
@@ -160,6 +162,7 @@
             this.REVOKE.HeaderText = "REVOKE";
             this.REVOKE.MinimumWidth = 6;
             this.REVOKE.Name = "REVOKE";
+            this.REVOKE.ReadOnly = true;
             this.REVOKE.Width = 70;
             // 
             // ObjectPrivilegesTable

@@ -50,7 +50,7 @@ namespace AdminApp.Forms
 
         private void butExit_Click(object sender, EventArgs e)
         {
-            this.Close(); // Đóng form
+            Application.Exit();
         }
     }
 }
