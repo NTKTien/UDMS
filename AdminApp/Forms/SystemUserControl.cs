@@ -27,6 +27,18 @@ namespace AdminApp.Forms
 
         }
 
+        private DateTime? ConvertToDateTime(object value)
+        {
+            if (value is DBNull) return null;
+
+            if (value is DateTime dt)
+                return dt;
+
+            if (value is DateTimeOffset dto)
+                return dto.DateTime;
+
+            return null; // hoặc throw nếu bạn muốn kiểm soát lỗi
+        }
 
         private void LoadUsers()
         {
@@ -58,9 +70,10 @@ namespace AdminApp.Forms
                             int rowIndex = dgvUsers.Rows.Add();
                             dgvUsers.Rows[rowIndex].Cells["USERNAME"].Value = row["USERNAME"];
                             dgvUsers.Rows[rowIndex].Cells["ACCOUNT_STATUS"].Value = row["ACCOUNT_STATUS"];
-                            dgvUsers.Rows[rowIndex].Cells["CREATED"].Value = row["CREATED"];
-                            dgvUsers.Rows[rowIndex].Cells["EXPIRY_DATE"].Value = row["EXPIRY_DATE"];
-                            dgvUsers.Rows[rowIndex].Cells["LAST_LOGIN"].Value = row["LAST_LOGIN"];
+
+                            dgvUsers.Rows[rowIndex].Cells["CREATED"].Value = ConvertToDateTime(row["CREATED"]);
+                            dgvUsers.Rows[rowIndex].Cells["EXPIRY_DATE"].Value = ConvertToDateTime(row["EXPIRY_DATE"]);
+                            dgvUsers.Rows[rowIndex].Cells["LAST_LOGIN"].Value = ConvertToDateTime(row["LAST_LOGIN"]);
                         }
                     }
                 }
