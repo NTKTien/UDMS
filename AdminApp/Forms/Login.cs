@@ -21,17 +21,18 @@ namespace AdminApp.Forms
         {
             string username = tbUsername.Text.Trim();
             string password = tbPass.Text;
+            string containerName = tbContainerName.Text.Trim();
 
             // Kiểm tra các trường đã nhập chưa
-            if (string.IsNullOrEmpty(username) || string.IsNullOrEmpty(password))
+            if (string.IsNullOrEmpty(username) || string.IsNullOrEmpty(password) || string.IsNullOrEmpty(containerName))
             {
-                MessageBox.Show("Vui lòng nhập đầy đủ Tên đăng nhập, Mật khẩu và Role.", "Thiếu thông tin", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Please enter Username, Password and Container name!", "Missing fields", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
             try
             {
-                OracleHelper.SetConnection(username, password);
+                OracleHelper.SetConnection(username, password, containerName);
 
                 // Kiểm tra kết nối bằng cách chạy query đơn giản
                 OracleHelper.ExecuteQuery("SELECT 1 FROM DUAL");
@@ -43,8 +44,8 @@ namespace AdminApp.Forms
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Tên đăng nhập hoặc mật khẩu không đúng.\nChi tiết: " + ex.Message,
-                                "Lỗi đăng nhập", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Invalid username, password, or container name.\nDetail: " + ex.Message,
+                                "Failed login", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 

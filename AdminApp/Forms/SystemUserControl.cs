@@ -10,6 +10,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Web.WebSockets;
 using System.Windows.Forms;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement.StartPanel;
 
 namespace AdminApp.Forms
 {
@@ -24,7 +25,6 @@ namespace AdminApp.Forms
             dgvUsers.GridColor = Color.Black;
             dgvUsers.EnableHeadersVisualStyles = false;
             LoadUsers();
-
         }
 
         private DateTime? ConvertToDateTime(object value)
@@ -54,7 +54,9 @@ namespace AdminApp.Forms
                         CREATED,
                         EXPIRY_DATE,
                         LAST_LOGIN
-                    FROM DBA_USERS";
+                    FROM DBA_USERS
+                    WHERE username NOT IN ('SYS','SYSTEM','DBSNMP','SYSMAN','OUTLN','MDSYS','ORDSYS')
+                        AND ORACLE_MAINTAINED != 'Y'";
 
                     using (OracleDataAdapter adapter = new OracleDataAdapter(query, conn))
                     {
@@ -79,7 +81,7 @@ namespace AdminApp.Forms
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show("Lỗi khi tải danh sách users: " + ex.Message);
+                    MessageBox.Show("Failed to load user list: " + ex.Message);
                 }
             }
         }
@@ -88,6 +90,8 @@ namespace AdminApp.Forms
         {
             AddUser addUserForm = new AddUser();
             addUserForm.ShowDialog(); // Dùng ShowDialog để form mở dạng modal
+
+            LoadUsers();
         }
 
         private void butEdit_Click(object sender, EventArgs e)
@@ -95,12 +99,19 @@ namespace AdminApp.Forms
             if (dgvUsers.CurrentRow != null)
             {
                 string selectedUsername = dgvUsers.CurrentRow.Cells["USERNAME"].Value.ToString();
+
+                if (selectedUsername == GlobalInfo.CurrentUsername)
+                {
+                    MessageBox.Show("You are not authorized to edit your own account.");
+                    return;
+                }
+
                 EditUser editForm = new EditUser(selectedUsername);
                 editForm.ShowDialog();
             }
             else
             {
-                MessageBox.Show("Vui lòng chọn một user để chỉnh sửa.");
+                MessageBox.Show("Please select a role to edit!");
             }
         }
 
@@ -108,13 +119,19 @@ namespace AdminApp.Forms
         {
             if (dgvUsers.SelectedRows.Count == 0)
             {
-                MessageBox.Show("Vui lòng chọn một user để xóa.");
+                MessageBox.Show("Please select a role to delete!");
                 return;
             }
 
             string username = dgvUsers.SelectedRows[0].Cells["USERNAME"].Value.ToString();
 
-            DialogResult result = MessageBox.Show($"Bạn có chắc muốn xóa user '{username}'?", "Xác nhận", MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
+            if (username == GlobalInfo.CurrentUsername)
+            {
+                MessageBox.Show("You are not authorized to delete your own account.");
+                return;
+            }
+
+            DialogResult result = MessageBox.Show($"Are you sure you want to delete user '{username}'?", "Confirm", MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
             if (result != DialogResult.Yes) return;
 
             using (OracleConnection conn = new OracleConnection(GlobalInfo.ConnectionString))
@@ -126,12 +143,12 @@ namespace AdminApp.Forms
                     OracleCommand cmd = new OracleCommand(query, conn);
                     cmd.ExecuteNonQuery();
 
-                    MessageBox.Show("Xóa user thành công!");
+                    MessageBox.Show("User deleted successfully!");
                     LoadUsers(); // Hàm reload danh sách users
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show("Lỗi khi xóa user: " + ex.Message);
+                    MessageBox.Show("Failed to delete the user: " + ex.Message);
                 }
             }
         }
@@ -160,18 +177,32 @@ namespace AdminApp.Forms
             if (dgvUsers.CurrentRow != null)
             {
                 string selectedUsername = dgvUsers.CurrentRow.Cells["USERNAME"].Value.ToString();
+
+                if (selectedUsername == GlobalInfo.CurrentUsername)
+                {
+                    MessageBox.Show("You are not authorized to grant privileges your own account.");
+                    return;
+                }
+
                 GrantUser grantUserForm = new GrantUser(selectedUsername);
                 grantUserForm.ShowDialog();
             }
             else
             {
-                MessageBox.Show("Plese select user to grant.");
+                MessageBox.Show("Please select a user to grant!");
             }
         }
 
         private void butRevokeUser_Click(object sender, EventArgs e)
         {
             string selectedUsername = dgvUsers.CurrentRow.Cells["USERNAME"].Value.ToString();
+
+            if (selectedUsername == GlobalInfo.CurrentUsername)
+            {
+                MessageBox.Show("You are not authorized to delete privileges your own account.");
+                return;
+            }
+
             Revoke revokeUser = new Revoke(selectedUsername, "user");
             revokeUser.ShowDialog();
         }

@@ -16,10 +16,5 @@ namespace AdminApp.Forms
         {
             InitializeComponent();
         }
-
-        private void SystemPrivilegesControl_Load(object sender, EventArgs e)
-        {
-
-        }
     }
 }

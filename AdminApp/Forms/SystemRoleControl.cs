@@ -73,7 +73,7 @@ namespace AdminApp.Forms
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show("Lỗi khi tải danh sách roles: " + ex.Message);
+                    MessageBox.Show("Failed to load user list: " + ex.Message);
                 }
             }
         }
@@ -82,6 +82,8 @@ namespace AdminApp.Forms
 
             AddRole addRole = new AddRole();
             addRole.ShowDialog();
+
+            LoadRoles();
         }
 
         private void butEdit_Click(object sender, EventArgs e)
@@ -94,7 +96,7 @@ namespace AdminApp.Forms
             }
             else
             {
-                MessageBox.Show("Vui lòng chọn một role để chỉnh sửa.");
+                MessageBox.Show("Please select a role to edit!");
             }
         }
 
@@ -102,13 +104,13 @@ namespace AdminApp.Forms
         {
             if (dgvRoles.SelectedRows.Count == 0)
             {
-                MessageBox.Show("Vui lòng chọn một role để xóa.");
+                MessageBox.Show("Please select a role to delete.");
                 return;
             }
 
             string roleName = dgvRoles.SelectedRows[0].Cells["ROLE"].Value.ToString();
 
-            DialogResult result = MessageBox.Show($"Bạn có chắc muốn xóa role '{roleName}'?", "Xác nhận", MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
+            DialogResult result = MessageBox.Show($"Are you sure you want to delete role '{roleName}'?", "Confirm", MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
             if (result != DialogResult.Yes) return;
 
             using (OracleConnection conn = new OracleConnection(GlobalInfo.ConnectionString))
@@ -120,12 +122,12 @@ namespace AdminApp.Forms
                     OracleCommand cmd = new OracleCommand(query, conn);
                     cmd.ExecuteNonQuery();
 
-                    MessageBox.Show("Xóa role thành công!");
+                    MessageBox.Show("Role deleted successfully!");
                     LoadRoles(); // Hàm tự viết để reload danh sách role
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show("Lỗi khi xóa role: " + ex.Message);
+                    MessageBox.Show("Failed to delete the role: " + ex.Message);
                 }
             }
         }
@@ -159,7 +161,7 @@ namespace AdminApp.Forms
             }
             else
             {
-                MessageBox.Show("Plese select role to grant.");
+                MessageBox.Show("Plese select a role to grant.");
             }
         }
 

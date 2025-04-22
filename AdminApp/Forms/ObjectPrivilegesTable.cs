@@ -69,7 +69,7 @@ namespace AdminApp.Forms
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show("Lỗi khi tải danh sách users: " + ex.Message);
+                    MessageBox.Show("Failed to load user list: " + ex.Message);
                 }
             }
         }
@@ -87,8 +87,8 @@ namespace AdminApp.Forms
                 string grantee = selectedUsername; // Hoặc bạn có thể truyền từ bên ngoài nếu linh hoạt
 
                 DialogResult result = MessageBox.Show(
-                    $"Bạn có chắc muốn revoke quyền '{privilege}' trên '{objectName}' từ '{grantee}'?",
-                    "Xác nhận Revoke",
+                    $"Are you sure you want to revoke '{privilege}' on '{objectName}' from '{grantee}'?",
+                    "Confirm Revoke",
                     MessageBoxButtons.YesNo,
                     MessageBoxIcon.Warning
                 );
@@ -106,13 +106,13 @@ namespace AdminApp.Forms
                             OracleCommand cmd = new OracleCommand(revokeQuery, conn);
                             cmd.ExecuteNonQuery();
 
-                            MessageBox.Show("REVOKE thành công!");
+                            MessageBox.Show("REVOKE successful!");
                             LoadUsers();
                             isReloading = true;
                         }
                         catch (Exception ex)
                         {
-                            MessageBox.Show("Lỗi khi REVOKE: " + ex.Message);
+                            MessageBox.Show("Revocation failed: " + ex.Message);
                         }
                     }
                 }

@@ -36,7 +36,7 @@ namespace AdminApp.Forms
 
             if (string.IsNullOrWhiteSpace(roleName) || string.IsNullOrWhiteSpace(password))
             {
-                MessageBox.Show("Vui lòng nhập mật khẩu mới.");
+                MessageBox.Show("Please enter new password!");
                 return;
             }
 
@@ -50,13 +50,13 @@ namespace AdminApp.Forms
                     OracleCommand cmd = new OracleCommand(query, conn);
                     cmd.ExecuteNonQuery();
 
-                    MessageBox.Show("Cập nhật mật khẩu cho role thành công!");
+                    MessageBox.Show("Update password successfully!");
                     this.DialogResult = DialogResult.OK;
                     this.Close();
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show("Lỗi: " + ex.Message);
+                    MessageBox.Show("Error: " + ex.Message);
                 }
             }
         }

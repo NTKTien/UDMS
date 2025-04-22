@@ -32,7 +32,7 @@ namespace AdminApp.Forms
 
             if (string.IsNullOrWhiteSpace(username) || string.IsNullOrWhiteSpace(password))
             {
-                MessageBox.Show("Username và Password không được để trống.");
+                MessageBox.Show("Username and Password must not be null.");
                 return;
             }
 
@@ -41,28 +41,29 @@ namespace AdminApp.Forms
                 try
                 {
                     conn.Open();
-                    string query = $"CREATE USER {username} IDENTIFIED BY \"{password}\"";
 
-                    OracleCommand cmd = new OracleCommand(query, conn);
-                    cmd.ExecuteNonQuery();
+                    using (var cmd = new OracleCommand("create_user_with_base_privileges", conn))
+                    {
+                        cmd.CommandType = CommandType.StoredProcedure;
 
-                    // Gán quyền cơ bản nếu cần
-                    OracleCommand grantCmd = new OracleCommand($"GRANT CONNECT TO {username}", conn);
-                    grantCmd.ExecuteNonQuery();
+                        cmd.Parameters.Add("p_username", OracleDbType.Varchar2).Value = username;
+                        cmd.Parameters.Add("p_password", OracleDbType.Varchar2).Value = password;
 
-                    MessageBox.Show("Thêm user thành công!");
-                    this.Close();
+                        cmd.ExecuteNonQuery();
+                    }
+
+                    MessageBox.Show($"Add user {username} successfully!");
+                    
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show("Lỗi: " + ex.Message);
+                    MessageBox.Show("Error: " + ex.Message);
+                }
+                finally
+                {
+                    this.Close();
                 }
             }
-        }
-
-        private void panelContent_Paint(object sender, PaintEventArgs e)
-        {
-
         }
     }
 }

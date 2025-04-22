@@ -1,4 +1,5 @@
-﻿using System.Data;
+﻿using System;
+using System.Data;
 using System.Windows.Forms;
 using AdminApp.Utils;
 using Oracle.ManagedDataAccess.Client;
@@ -10,10 +11,9 @@ public static class OracleHelper
 
     private static OracleConnection connection;
 
-    public static void SetConnection(string user, string password)
+    public static void SetConnection(string user, string password, string pdbName)
     {
-
-        ConnectionString = $"User Id={user};Password={password};Data Source=localhost:1521/pdbQLDLNB;";
+        ConnectionString = $"User Id={user};Password={password};Data Source=localhost:1521/{pdbName};";
         connection = new OracleConnection(ConnectionString);
         connection.Open();
 

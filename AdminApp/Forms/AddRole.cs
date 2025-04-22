@@ -31,7 +31,7 @@ namespace AdminApp.Forms
 
             if (string.IsNullOrWhiteSpace(roleName))
             {
-                MessageBox.Show("Role không được để trống.");
+                MessageBox.Show("Role must not be null.");
                 return;
             }
 
@@ -50,13 +50,13 @@ namespace AdminApp.Forms
                     OracleCommand cmd = new OracleCommand(query, conn);
                     cmd.ExecuteNonQuery();
 
-                    MessageBox.Show("Tạo role thành công!");
+                    MessageBox.Show($"Create role {roleName} successfully!");
                     this.DialogResult = DialogResult.OK;
                     this.Close();
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show("Lỗi: " + ex.Message);
+                    MessageBox.Show("Error: " + ex.Message);
                 }
             }
         }

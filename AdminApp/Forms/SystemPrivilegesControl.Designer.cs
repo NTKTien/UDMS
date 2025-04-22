@@ -39,7 +39,6 @@
             this.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.Name = "SystemPrivilegesControl";
             this.Size = new System.Drawing.Size(1355, 649);
-            this.Load += new System.EventHandler(this.SystemPrivilegesControl_Load);
             this.ResumeLayout(false);
 
         }

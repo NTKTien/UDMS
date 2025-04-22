@@ -87,7 +87,6 @@
             this.dgvUsers.Name = "dgvUsers";
             this.dgvUsers.ReadOnly = true;
             this.dgvUsers.RowHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.Single;
-            this.dgvUsers.RowHeadersVisible = false;
             this.dgvUsers.RowHeadersWidth = 51;
             this.dgvUsers.RowTemplate.Height = 24;
             this.dgvUsers.Size = new System.Drawing.Size(1282, 526);
@@ -312,7 +311,6 @@
         }
 
         #endregion
-        private Guna.UI2.WinForms.Guna2DataGridView dgvUsers;
         private Guna.UI2.WinForms.Guna2Button butAddUser;
         private Guna.UI2.WinForms.Guna2Button butDelete;
         private Guna.UI2.WinForms.Guna2TextBox textSearch;
@@ -325,5 +323,6 @@
         private Guna.UI2.WinForms.Guna2PictureBox guna2PictureBox1;
         private Guna.UI2.WinForms.Guna2Button butRevokeUser;
         private Guna.UI2.WinForms.Guna2Button butGrantUser;
+        private Guna.UI2.WinForms.Guna2DataGridView dgvUsers;
     }
 }
