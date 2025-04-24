@@ -11,9 +11,9 @@ public static class OracleHelper
 
     private static OracleConnection connection;
 
-    public static void SetConnection(string user, string password, string pdbName)
+    public static void SetConnection(string user, string password)
     {
-        ConnectionString = $"User Id={user};Password={password};Data Source=localhost:1521/{pdbName};";
+        ConnectionString = $"User Id={user};Password={password};Data Source=localhost:1521/PDBQLDLNB;";
         connection = new OracleConnection(ConnectionString);
         connection.Open();
 

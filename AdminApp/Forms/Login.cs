@@ -19,20 +19,20 @@ namespace AdminApp.Forms
 
         private void butLogin_Click(object sender, EventArgs e)
         {
-            string username = tbUsername.Text.Trim();
-            string password = tbPass.Text;
-            string containerName = tbContainerName.Text.Trim();
-
+            //string username = tbUsername.Text.Trim();
+            //string password = tbPass.Text;
+            string username = "pdb_admin";
+            string password = "123";
             // Kiểm tra các trường đã nhập chưa
-            if (string.IsNullOrEmpty(username) || string.IsNullOrEmpty(password) || string.IsNullOrEmpty(containerName))
+            if (string.IsNullOrEmpty(username) || string.IsNullOrEmpty(password))
             {
-                MessageBox.Show("Please enter Username, Password and Container name!", "Missing fields", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Please enter Username and Password!", "Missing fields", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
             try
             {
-                OracleHelper.SetConnection(username, password, containerName);
+                OracleHelper.SetConnection(username, password);
 
                 // Kiểm tra kết nối bằng cách chạy query đơn giản
                 OracleHelper.ExecuteQuery("SELECT 1 FROM DUAL");

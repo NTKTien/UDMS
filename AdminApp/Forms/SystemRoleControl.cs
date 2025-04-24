@@ -51,7 +51,7 @@ namespace AdminApp.Forms
                     ROLE,
                     ROLE_ID,
                     PASSWORD_REQUIRED
-                FROM DBA_ROLES";
+                FROM DBA_ROLES WHERE COMMON = 'NO'";
 
                     using (OracleDataAdapter adapter = new OracleDataAdapter(query, conn))
                     {

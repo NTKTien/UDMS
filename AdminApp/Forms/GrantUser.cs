@@ -115,7 +115,7 @@ namespace AdminApp.Forms
             using (OracleConnection conn = new OracleConnection(GlobalInfo.ConnectionString))
             {
                 conn.Open();
-                string query = "SELECT role FROM dba_roles WHERE 'GRANT ANY ROLE' IN (SELECT privilege FROM session_privs) " +
+                string query = "SELECT role FROM dba_roles WHERE COMMON = 'NO' AND 'GRANT ANY ROLE' IN (SELECT privilege FROM session_privs) " +
                     "UNION SELECT granted_role AS role FROM user_role_privs WHERE admin_option = 'YES'";
 
                 using (OracleCommand cmd = new OracleCommand(query, conn))

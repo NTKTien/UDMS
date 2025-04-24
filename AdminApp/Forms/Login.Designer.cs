@@ -37,8 +37,6 @@
             this.labelPassword = new System.Windows.Forms.Label();
             this.tbPass = new Guna.UI2.WinForms.Guna2TextBox();
             this.butLogin = new Guna.UI2.WinForms.Guna2Button();
-            this.label1 = new System.Windows.Forms.Label();
-            this.tbContainerName = new Guna.UI2.WinForms.Guna2TextBox();
             this.panelHeader.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).BeginInit();
             this.SuspendLayout();
@@ -167,51 +165,18 @@
             this.butLogin.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(192)))));
             this.butLogin.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.butLogin.ForeColor = System.Drawing.Color.White;
-            this.butLogin.Location = new System.Drawing.Point(171, 536);
+            this.butLogin.Location = new System.Drawing.Point(171, 431);
             this.butLogin.Name = "butLogin";
             this.butLogin.Size = new System.Drawing.Size(141, 45);
             this.butLogin.TabIndex = 4;
             this.butLogin.Text = "Login";
             this.butLogin.Click += new System.EventHandler(this.butLogin_Click);
             // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.Color.CornflowerBlue;
-            this.label1.Location = new System.Drawing.Point(89, 430);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(162, 28);
-            this.label1.TabIndex = 5;
-            this.label1.Text = "Container name";
-            // 
-            // tbContainerName
-            // 
-            this.tbContainerName.Cursor = System.Windows.Forms.Cursors.IBeam;
-            this.tbContainerName.DefaultText = "";
-            this.tbContainerName.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
-            this.tbContainerName.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
-            this.tbContainerName.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.tbContainerName.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.tbContainerName.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.tbContainerName.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tbContainerName.ForeColor = System.Drawing.Color.Black;
-            this.tbContainerName.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.tbContainerName.Location = new System.Drawing.Point(93, 462);
-            this.tbContainerName.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
-            this.tbContainerName.Name = "tbContainerName";
-            this.tbContainerName.PlaceholderText = "";
-            this.tbContainerName.SelectedText = "";
-            this.tbContainerName.Size = new System.Drawing.Size(299, 48);
-            this.tbContainerName.TabIndex = 6;
-            // 
             // Login
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 23F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(496, 595);
-            this.Controls.Add(this.tbContainerName);
-            this.Controls.Add(this.label1);
+            this.ClientSize = new System.Drawing.Size(496, 512);
             this.Controls.Add(this.butLogin);
             this.Controls.Add(this.tbPass);
             this.Controls.Add(this.labelPassword);
@@ -242,7 +207,5 @@
         private System.Windows.Forms.Label labelHeader;
         private Guna.UI2.WinForms.Guna2PictureBox guna2PictureBox1;
         private Guna.UI2.WinForms.Guna2Button butExit;
-        private System.Windows.Forms.Label label1;
-        private Guna.UI2.WinForms.Guna2TextBox tbContainerName;
     }
 }
