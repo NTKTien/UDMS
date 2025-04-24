@@ -86,6 +86,7 @@ namespace AdminApp.Forms
                 cmbColumnsGrantRole.Items.Clear();
                 cmbColumnsGrantRole.Enabled = true;
 
+                cmbColumnsGrantRole.Items.Add("ALL");
                 using (OracleConnection conn = new OracleConnection(GlobalInfo.ConnectionString))
                 {
                     conn.Open();
@@ -160,7 +161,7 @@ namespace AdminApp.Forms
                 conn.Open();
 
                 string sql;
-                if (!string.IsNullOrEmpty(column))
+                if (!string.IsNullOrEmpty(column) && column != "ALL")
                 {
                     sql = $"GRANT {privilege} ({column}) ON {objectName} TO {Rolename}";
                 }
