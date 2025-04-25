@@ -29,6 +29,8 @@
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
+            this.guna2ColorTransition1 = new Guna.UI2.WinForms.Guna2ColorTransition(this.components);
+            this.guna2ColorTransition2 = new Guna.UI2.WinForms.Guna2ColorTransition(this.components);
             this.typeShow = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.currentUsername = new Guna.UI2.WinForms.Guna2TextBox();
             this.guna2HtmlLabel2 = new Guna.UI2.WinForms.Guna2HtmlLabel();
@@ -36,9 +38,22 @@
             this.privilegesType = new Guna.UI2.WinForms.Guna2ComboBox();
             this.panelContent = new System.Windows.Forms.Panel();
             this.butExit = new Guna.UI2.WinForms.Guna2Button();
-            this.guna2ColorTransition2 = new Guna.UI2.WinForms.Guna2ColorTransition(this.components);
-            this.guna2ColorTransition1 = new Guna.UI2.WinForms.Guna2ColorTransition(this.components);
             this.SuspendLayout();
+            // 
+            // guna2ColorTransition1
+            // 
+            this.guna2ColorTransition1.ColorArray = new System.Drawing.Color[] {
+        System.Drawing.Color.Red,
+        System.Drawing.Color.Blue,
+        System.Drawing.Color.Orange};
+            // 
+            // guna2ColorTransition2
+            // 
+            this.guna2ColorTransition2.ColorArray = new System.Drawing.Color[] {
+        System.Drawing.Color.Red,
+        System.Drawing.Color.Blue,
+        System.Drawing.Color.Orange};
+            this.guna2ColorTransition2.EndColor = System.Drawing.SystemColors.ButtonFace;
             // 
             // typeShow
             // 
@@ -130,21 +145,6 @@
             this.butExit.TabIndex = 11;
             this.butExit.Click += new System.EventHandler(this.butExit_Click_1);
             // 
-            // guna2ColorTransition2
-            // 
-            this.guna2ColorTransition2.ColorArray = new System.Drawing.Color[] {
-        System.Drawing.Color.Red,
-        System.Drawing.Color.Blue,
-        System.Drawing.Color.Orange};
-            this.guna2ColorTransition2.EndColor = System.Drawing.SystemColors.ButtonFace;
-            // 
-            // guna2ColorTransition1
-            // 
-            this.guna2ColorTransition1.ColorArray = new System.Drawing.Color[] {
-        System.Drawing.Color.Red,
-        System.Drawing.Color.Blue,
-        System.Drawing.Color.Orange};
-            // 
             // Revoke
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 21F);
@@ -158,10 +158,12 @@
             this.Controls.Add(this.guna2HtmlLabel2);
             this.Controls.Add(this.currentUsername);
             this.Controls.Add(this.typeShow);
+            this.Cursor = System.Windows.Forms.Cursors.Default;
             this.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "Revoke";
+            this.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Form2";
             this.ResumeLayout(false);
@@ -171,6 +173,8 @@
 
         #endregion
 
+        private Guna.UI2.WinForms.Guna2ColorTransition guna2ColorTransition1;
+        private Guna.UI2.WinForms.Guna2ColorTransition guna2ColorTransition2;
         private Guna.UI2.WinForms.Guna2HtmlLabel typeShow;
         private Guna.UI2.WinForms.Guna2TextBox currentUsername;
         private Guna.UI2.WinForms.Guna2HtmlLabel guna2HtmlLabel2;
@@ -178,7 +182,5 @@
         private Guna.UI2.WinForms.Guna2ComboBox privilegesType;
         private System.Windows.Forms.Panel panelContent;
         private Guna.UI2.WinForms.Guna2Button butExit;
-        private Guna.UI2.WinForms.Guna2ColorTransition guna2ColorTransition2;
-        private Guna.UI2.WinForms.Guna2ColorTransition guna2ColorTransition1;
     }
 }

@@ -40,10 +40,34 @@ namespace AdminApp.Forms
                 try
                 {
                     conn.Open();
-                    string query = @"
-                    SELECT 
-                        TABLE_NAME, GRANTOR, PRIVILEGE, GRANTABLE
-                    FROM DBA_TAB_PRIVS WHERE GRANTEE = '" + selectedUsername + "'";
+                    string query = $@"
+                        SELECT 
+                            TABLE_NAME, 
+                            NVL(COLUMN_NAME, 'ALL') AS COLUMN_NAME, 
+                            GRANTOR, 
+                            PRIVILEGE, 
+                            GRANTABLE
+                        FROM (
+                            SELECT 
+                                TABLE_NAME, 
+                                NULL AS COLUMN_NAME, 
+                                GRANTOR, 
+                                PRIVILEGE, 
+                                GRANTABLE
+                            FROM DBA_TAB_PRIVS 
+                            WHERE GRANTEE = '{selectedUsername}'
+
+                            UNION ALL
+
+                            SELECT 
+                                TABLE_NAME, 
+                                COLUMN_NAME, 
+                                GRANTOR, 
+                                PRIVILEGE, 
+                                GRANTABLE
+                            FROM DBA_COL_PRIVS 
+                            WHERE GRANTEE = '{selectedUsername}'
+                     )";
 
                     using (OracleDataAdapter adapter = new OracleDataAdapter(query, conn))
                     {
@@ -61,6 +85,8 @@ namespace AdminApp.Forms
                             int rowIndex = dgvUsers.Rows.Add();
                             dgvUsers.Rows[rowIndex].Cells["No"].Value = index++;
                             dgvUsers.Rows[rowIndex].Cells["OBJECT_NAME"].Value = row["TABLE_NAME"];
+                            dgvUsers.Rows[rowIndex].Cells["COLUMN_NAME"].Value =
+                                string.IsNullOrEmpty(row["COLUMN_NAME"]?.ToString()) ? "ALL" : row["COLUMN_NAME"].ToString();
                             dgvUsers.Rows[rowIndex].Cells["GRANTOR"].Value = row["GRANTOR"];
                             dgvUsers.Rows[rowIndex].Cells["PRIVILEGE_NAME"].Value = row["PRIVILEGE"];
                             dgvUsers.Rows[rowIndex].Cells["GRANTABLE"].Value = row["GRANTABLE"];

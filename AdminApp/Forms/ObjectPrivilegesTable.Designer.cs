@@ -34,9 +34,10 @@
             this.dgvUsers = new Guna.UI2.WinForms.Guna2DataGridView();
             this.No = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.OBJECT_NAME = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.GRANTOR = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.COLUMN_NAME = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.PRIVILEGE_NAME = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.GRANTABLE = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.GRANTOR = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.REVOKE = new System.Windows.Forms.DataGridViewImageColumn();
             ((System.ComponentModel.ISupportInitialize)(this.dgvUsers)).BeginInit();
             this.SuspendLayout();
@@ -64,9 +65,10 @@
             this.dgvUsers.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.No,
             this.OBJECT_NAME,
-            this.GRANTOR,
+            this.COLUMN_NAME,
             this.PRIVILEGE_NAME,
             this.GRANTABLE,
+            this.GRANTOR,
             this.REVOKE});
             dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle3.BackColor = System.Drawing.Color.White;
@@ -130,15 +132,16 @@
             this.OBJECT_NAME.MinimumWidth = 6;
             this.OBJECT_NAME.Name = "OBJECT_NAME";
             this.OBJECT_NAME.ReadOnly = true;
-            this.OBJECT_NAME.Width = 200;
+            this.OBJECT_NAME.Width = 150;
             // 
-            // GRANTOR
+            // COLUMN_NAME
             // 
-            this.GRANTOR.FillWeight = 31.06662F;
-            this.GRANTOR.HeaderText = "GRANTOR";
-            this.GRANTOR.MinimumWidth = 6;
-            this.GRANTOR.Name = "GRANTOR";
-            this.GRANTOR.ReadOnly = true;
+            this.COLUMN_NAME.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
+            this.COLUMN_NAME.HeaderText = "COLUMN_NAME";
+            this.COLUMN_NAME.MinimumWidth = 6;
+            this.COLUMN_NAME.Name = "COLUMN_NAME";
+            this.COLUMN_NAME.ReadOnly = true;
+            this.COLUMN_NAME.Width = 150;
             // 
             // PRIVILEGE_NAME
             // 
@@ -155,6 +158,14 @@
             this.GRANTABLE.MinimumWidth = 6;
             this.GRANTABLE.Name = "GRANTABLE";
             this.GRANTABLE.ReadOnly = true;
+            // 
+            // GRANTOR
+            // 
+            this.GRANTOR.FillWeight = 31.06662F;
+            this.GRANTOR.HeaderText = "GRANTOR";
+            this.GRANTOR.MinimumWidth = 6;
+            this.GRANTOR.Name = "GRANTOR";
+            this.GRANTOR.ReadOnly = true;
             // 
             // REVOKE
             // 
@@ -183,9 +194,10 @@
         private Guna.UI2.WinForms.Guna2DataGridView dgvUsers;
         private System.Windows.Forms.DataGridViewTextBoxColumn No;
         private System.Windows.Forms.DataGridViewTextBoxColumn OBJECT_NAME;
-        private System.Windows.Forms.DataGridViewTextBoxColumn GRANTOR;
+        private System.Windows.Forms.DataGridViewTextBoxColumn COLUMN_NAME;
         private System.Windows.Forms.DataGridViewTextBoxColumn PRIVILEGE_NAME;
         private System.Windows.Forms.DataGridViewTextBoxColumn GRANTABLE;
+        private System.Windows.Forms.DataGridViewTextBoxColumn GRANTOR;
         private System.Windows.Forms.DataGridViewImageColumn REVOKE;
     }
 }
