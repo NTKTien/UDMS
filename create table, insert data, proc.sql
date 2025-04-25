@@ -22442,6 +22442,8 @@ INSERT ALL
     INTO DANGKY VALUES ('SV02291', 'MM0006', NULL, NULL, NULL, NULL)
 SELECT * FROM DUAL;
 
+COMMIT;
+
 -- Tạo một số object để test trên app
 -- Tạo các role
 CREATE ROLE "NVCB";
