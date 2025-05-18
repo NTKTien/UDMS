@@ -56,7 +56,7 @@ namespace AdminApp.Forms
                         LAST_LOGIN
                     FROM DBA_USERS
                     WHERE username NOT IN ('SYS','SYSTEM','DBSNMP','SYSMAN','OUTLN','MDSYS','ORDSYS')
-                        AND ORACLE_MAINTAINED != 'Y'";
+                        AND ORACLE_MAINTAINED != 'Y' AND COMMON = 'NO'";
 
                     using (OracleDataAdapter adapter = new OracleDataAdapter(query, conn))
                     {

@@ -29,25 +29,39 @@ public static class OracleHelper
         }
     }
 
-    public static DataTable ExecuteQuery(string query)
+    // Thực thi câu truy vấn trả về DataTable, dùng kết nối mở sẵn
+    public static DataTable ExecuteQuery(string sql, params OracleParameter[] parameters)
     {
-        using (var conn = new OracleConnection(ConnectionString))
+        if (connection == null || connection.State != ConnectionState.Open)
+            throw new Exception("Connection is not opened.");
+
+        using (var cmd = new OracleCommand(sql, connection))
         {
-            var dt = new DataTable();
-            var cmd = new OracleCommand(query, conn);
-            conn.Open();
-            dt.Load(cmd.ExecuteReader());
-            return dt;
+            if (parameters != null)
+                cmd.Parameters.AddRange(parameters);
+
+            using (var da = new OracleDataAdapter(cmd))
+            {
+                var dt = new DataTable();
+                da.Fill(dt);
+                return dt;
+            }
         }
     }
 
-    public static void ExecuteNonQuery(string sql)
+    // Thực thi câu lệnh không trả về (INSERT/UPDATE/DELETE)
+    public static void ExecuteNonQuery(string sql, params OracleParameter[] parameters)
     {
-        using (var conn = new OracleConnection(ConnectionString))
+        if (connection == null || connection.State != ConnectionState.Open)
+            throw new Exception("Connection is not opened.");
+
+        using (var cmd = new OracleCommand(sql, connection))
         {
-            var cmd = new OracleCommand(sql, conn);
-            conn.Open();
+            if (parameters != null)
+                cmd.Parameters.AddRange(parameters);
+
             cmd.ExecuteNonQuery();
         }
     }
+
 }

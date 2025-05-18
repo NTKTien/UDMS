@@ -89,95 +89,107 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Forms\AddRole.cs">
+    <Compile Include="Forms\Admin\AddRole.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\AddRole.Designer.cs">
+    <Compile Include="Forms\Admin\AddRole.Designer.cs">
       <DependentUpon>AddRole.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\AddUser.cs">
+    <Compile Include="Forms\Admin\AddUser.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\AddUser.Designer.cs">
+    <Compile Include="Forms\Admin\AddUser.Designer.cs">
       <DependentUpon>AddUser.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\EditRole.cs">
+    <Compile Include="Forms\Admin\EditRole.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\EditRole.Designer.cs">
+    <Compile Include="Forms\Admin\EditRole.Designer.cs">
       <DependentUpon>EditRole.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\EditUser.cs">
+    <Compile Include="Forms\Admin\EditUser.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\EditUser.Designer.cs">
+    <Compile Include="Forms\Admin\EditUser.Designer.cs">
       <DependentUpon>EditUser.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\GrantRole.cs">
+    <Compile Include="Forms\Admin\GrantRole.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\GrantRole.Designer.cs">
+    <Compile Include="Forms\Admin\GrantRole.Designer.cs">
       <DependentUpon>GrantRole.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\GrantUser.cs">
+    <Compile Include="Forms\Admin\GrantUser.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\GrantUser.Designer.cs">
+    <Compile Include="Forms\Admin\GrantUser.Designer.cs">
       <DependentUpon>GrantUser.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\ObjectPrivilegesTable.cs">
+    <Compile Include="Forms\Admin\ObjectPrivilegesTable.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="Forms\ObjectPrivilegesTable.Designer.cs">
+    <Compile Include="Forms\Admin\ObjectPrivilegesTable.Designer.cs">
       <DependentUpon>ObjectPrivilegesTable.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\RolePrivilegesTable.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="Forms\RolePrivilegesTable.Designer.cs">
-      <DependentUpon>RolePrivilegesTable.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Forms\SystemPrivilegesTable.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="Forms\SystemPrivilegesTable.Designer.cs">
-      <DependentUpon>SystemPrivilegesTable.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Forms\Revoke.cs">
+    <Compile Include="Forms\Admin\Revoke.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\Revoke.Designer.cs">
+    <Compile Include="Forms\Admin\Revoke.Designer.cs">
       <DependentUpon>Revoke.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\Login.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Forms\Login.Designer.cs">
-      <DependentUpon>Login.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Forms\SystemPrivilegesControl.cs">
+    <Compile Include="Forms\Admin\RolePrivilegesTable.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="Forms\SystemPrivilegesControl.Designer.cs">
+    <Compile Include="Forms\Admin\RolePrivilegesTable.Designer.cs">
+      <DependentUpon>RolePrivilegesTable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Admin\SystemPrivilegesControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\Admin\SystemPrivilegesControl.Designer.cs">
       <DependentUpon>SystemPrivilegesControl.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\SystemRoleControl.cs">
+    <Compile Include="Forms\Admin\SystemPrivilegesTable.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="Forms\SystemRoleControl.Designer.cs">
+    <Compile Include="Forms\Admin\SystemPrivilegesTable.Designer.cs">
+      <DependentUpon>SystemPrivilegesTable.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Admin\SystemRoleControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\Admin\SystemRoleControl.Designer.cs">
       <DependentUpon>SystemRoleControl.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\SystemUserControl.cs">
+    <Compile Include="Forms\Admin\SystemUserControl.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="Forms\SystemUserControl.Designer.cs">
+    <Compile Include="Forms\Admin\SystemUserControl.Designer.cs">
       <DependentUpon>SystemUserControl.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\UserManagementForm.cs">
+    <Compile Include="Forms\Admin\UserManagementForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\UserManagementForm.Designer.cs">
+    <Compile Include="Forms\Admin\UserManagementForm.Designer.cs">
       <DependentUpon>UserManagementForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Common\Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Common\Login.Designer.cs">
+      <DependentUpon>Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Internal\Student.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\Student.Designer.cs">
+      <DependentUpon>Student.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Internal\SinhVienControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\SinhVienControl.Designer.cs">
+      <DependentUpon>SinhVienControl.cs</DependentUpon>
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
@@ -188,50 +200,56 @@
     </Compile>
     <Compile Include="Utils\GlobalInfo.cs" />
     <Compile Include="Utils\OracleHelper.cs" />
-    <EmbeddedResource Include="Forms\AddRole.resx">
+    <EmbeddedResource Include="Forms\Admin\AddRole.resx">
       <DependentUpon>AddRole.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\AddUser.resx">
+    <EmbeddedResource Include="Forms\Admin\AddUser.resx">
       <DependentUpon>AddUser.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\EditRole.resx">
+    <EmbeddedResource Include="Forms\Admin\EditRole.resx">
       <DependentUpon>EditRole.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\EditUser.resx">
+    <EmbeddedResource Include="Forms\Admin\EditUser.resx">
       <DependentUpon>EditUser.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\GrantRole.resx">
+    <EmbeddedResource Include="Forms\Admin\GrantRole.resx">
       <DependentUpon>GrantRole.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\GrantUser.resx">
+    <EmbeddedResource Include="Forms\Admin\GrantUser.resx">
       <DependentUpon>GrantUser.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\ObjectPrivilegesTable.resx">
+    <EmbeddedResource Include="Forms\Admin\ObjectPrivilegesTable.resx">
       <DependentUpon>ObjectPrivilegesTable.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\Revoke.resx">
+    <EmbeddedResource Include="Forms\Admin\Revoke.resx">
       <DependentUpon>Revoke.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\Login.resx">
-      <DependentUpon>Login.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Forms\SystemPrivilegesControl.resx">
-      <DependentUpon>SystemPrivilegesControl.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Forms\RolePrivilegesTable.resx">
+    <EmbeddedResource Include="Forms\Admin\RolePrivilegesTable.resx">
       <DependentUpon>RolePrivilegesTable.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\SystemPrivilegesTable.resx">
+    <EmbeddedResource Include="Forms\Admin\SystemPrivilegesControl.resx">
+      <DependentUpon>SystemPrivilegesControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Admin\SystemPrivilegesTable.resx">
       <DependentUpon>SystemPrivilegesTable.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\SystemRoleControl.resx">
+    <EmbeddedResource Include="Forms\Admin\SystemRoleControl.resx">
       <DependentUpon>SystemRoleControl.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\SystemUserControl.resx">
+    <EmbeddedResource Include="Forms\Admin\SystemUserControl.resx">
       <DependentUpon>SystemUserControl.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\UserManagementForm.resx">
+    <EmbeddedResource Include="Forms\Admin\UserManagementForm.resx">
       <DependentUpon>UserManagementForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Common\Login.resx">
+      <DependentUpon>Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\Student.resx">
+      <DependentUpon>Student.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\SinhVienControl.resx">
+      <DependentUpon>SinhVienControl.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
@@ -290,6 +308,15 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\delete_icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\butMenu.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\iconPH2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\HomePagePH2.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

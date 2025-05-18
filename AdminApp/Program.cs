@@ -1,4 +1,5 @@
 ﻿using AdminApp.Forms;
+using AdminApp.Forms.Internal;
 using System;
 using System.Collections.Generic;
 using System.Linq;
