@@ -42,6 +42,8 @@
             this.panel1 = new System.Windows.Forms.Panel();
             this.labelHeader = new System.Windows.Forms.Label();
             this.panelHeader = new System.Windows.Forms.Panel();
+            this.butfacultyStudents = new Guna.UI2.WinForms.Guna2Button();
+            this.butAssignedClasses = new Guna.UI2.WinForms.Guna2Button();
             this.butExit = new Guna.UI2.WinForms.Guna2Button();
             this.logo = new Guna.UI2.WinForms.Guna2PictureBox();
             this.panel2.SuspendLayout();
@@ -58,7 +60,7 @@
             this.panelContent.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panelContent.Location = new System.Drawing.Point(143, 51);
             this.panelContent.Name = "panelContent";
-            this.panelContent.Size = new System.Drawing.Size(790, 537);
+            this.panelContent.Size = new System.Drawing.Size(823, 516);
             this.panelContent.TabIndex = 40;
             // 
             // sidebarTransaction
@@ -160,9 +162,11 @@
             this.menuContainer.BackColor = System.Drawing.Color.LightSeaGreen;
             this.menuContainer.Controls.Add(this.menu);
             this.menuContainer.Controls.Add(this.butProfile);
+            this.menuContainer.Controls.Add(this.butfacultyStudents);
+            this.menuContainer.Controls.Add(this.butAssignedClasses);
             this.menuContainer.Location = new System.Drawing.Point(3, 52);
             this.menuContainer.Name = "menuContainer";
-            this.menuContainer.Size = new System.Drawing.Size(140, 96);
+            this.menuContainer.Size = new System.Drawing.Size(140, 185);
             this.menuContainer.TabIndex = 16;
             // 
             // sidebar
@@ -175,14 +179,14 @@
             this.sidebar.Dock = System.Windows.Forms.DockStyle.Left;
             this.sidebar.Location = new System.Drawing.Point(0, 51);
             this.sidebar.Name = "sidebar";
-            this.sidebar.Size = new System.Drawing.Size(143, 537);
+            this.sidebar.Size = new System.Drawing.Size(143, 516);
             this.sidebar.TabIndex = 39;
             // 
             // panel1
             // 
             this.panel1.BackColor = System.Drawing.Color.LightSeaGreen;
             this.panel1.Controls.Add(this.butLogout);
-            this.panel1.Location = new System.Drawing.Point(3, 154);
+            this.panel1.Location = new System.Drawing.Point(3, 243);
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(140, 43);
             this.panel1.TabIndex = 17;
@@ -205,8 +209,46 @@
             this.panelHeader.Dock = System.Windows.Forms.DockStyle.Top;
             this.panelHeader.Location = new System.Drawing.Point(0, 0);
             this.panelHeader.Name = "panelHeader";
-            this.panelHeader.Size = new System.Drawing.Size(933, 51);
+            this.panelHeader.Size = new System.Drawing.Size(966, 51);
             this.panelHeader.TabIndex = 38;
+            // 
+            // butfacultyStudents
+            // 
+            this.butfacultyStudents.BackColor = System.Drawing.Color.Transparent;
+            this.butfacultyStudents.BorderThickness = 1;
+            this.butfacultyStudents.CheckedState.FillColor = System.Drawing.Color.Gainsboro;
+            this.butfacultyStudents.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butfacultyStudents.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butfacultyStudents.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butfacultyStudents.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butfacultyStudents.FillColor = System.Drawing.Color.LightSeaGreen;
+            this.butfacultyStudents.Font = new System.Drawing.Font("Segoe UI", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.butfacultyStudents.ForeColor = System.Drawing.Color.Black;
+            this.butfacultyStudents.Location = new System.Drawing.Point(3, 95);
+            this.butfacultyStudents.Name = "butfacultyStudents";
+            this.butfacultyStudents.Size = new System.Drawing.Size(134, 40);
+            this.butfacultyStudents.TabIndex = 4;
+            this.butfacultyStudents.Text = "Faculty Students";
+            this.butfacultyStudents.Click += new System.EventHandler(this.butfacultyStudents_Click);
+            // 
+            // butAssignedClasses
+            // 
+            this.butAssignedClasses.BackColor = System.Drawing.Color.Transparent;
+            this.butAssignedClasses.BorderThickness = 1;
+            this.butAssignedClasses.CheckedState.FillColor = System.Drawing.Color.Gainsboro;
+            this.butAssignedClasses.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butAssignedClasses.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butAssignedClasses.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butAssignedClasses.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butAssignedClasses.FillColor = System.Drawing.Color.LightSeaGreen;
+            this.butAssignedClasses.Font = new System.Drawing.Font("Segoe UI", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.butAssignedClasses.ForeColor = System.Drawing.Color.Black;
+            this.butAssignedClasses.Location = new System.Drawing.Point(3, 141);
+            this.butAssignedClasses.Name = "butAssignedClasses";
+            this.butAssignedClasses.Size = new System.Drawing.Size(134, 40);
+            this.butAssignedClasses.TabIndex = 4;
+            this.butAssignedClasses.Text = "Assigned Classes";
+            this.butAssignedClasses.Click += new System.EventHandler(this.butAssignedClasses_Click);
             // 
             // butExit
             // 
@@ -221,7 +263,7 @@
             this.butExit.ForeColor = System.Drawing.Color.White;
             this.butExit.Image = global::AdminApp.Properties.Resources.ButExit;
             this.butExit.ImageSize = new System.Drawing.Size(50, 50);
-            this.butExit.Location = new System.Drawing.Point(884, -5);
+            this.butExit.Location = new System.Drawing.Point(917, -5);
             this.butExit.Name = "butExit";
             this.butExit.Size = new System.Drawing.Size(46, 47);
             this.butExit.TabIndex = 17;
@@ -246,13 +288,13 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.LightBlue;
-            this.ClientSize = new System.Drawing.Size(933, 588);
+            this.ClientSize = new System.Drawing.Size(966, 567);
             this.Controls.Add(this.panelContent);
             this.Controls.Add(this.sidebar);
             this.Controls.Add(this.panelHeader);
             this.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "GV";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "GV";
@@ -283,5 +325,7 @@
         private System.Windows.Forms.Panel panelHeader;
         private Guna.UI2.WinForms.Guna2Button butExit;
         private Guna.UI2.WinForms.Guna2PictureBox logo;
+        private Guna.UI2.WinForms.Guna2Button butfacultyStudents;
+        private Guna.UI2.WinForms.Guna2Button butAssignedClasses;
     }
 }

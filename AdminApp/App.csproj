@@ -185,11 +185,29 @@
     <Compile Include="Forms\Common\template.Designer.cs">
       <DependentUpon>template.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\Internal\GV\assignedClassesUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\GV\assignedClassesUC.Designer.cs">
+      <DependentUpon>assignedClassesUC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Internal\GV\facultyStudentsUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\GV\facultyStudentsUC.Designer.cs">
+      <DependentUpon>facultyStudentsUC.cs</DependentUpon>
+    </Compile>
     <Compile Include="Forms\Internal\GV\GV.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Forms\Internal\GV\GV.Designer.cs">
       <DependentUpon>GV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Internal\GV\scoreForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\GV\scoreForm.Designer.cs">
+      <DependentUpon>scoreForm.cs</DependentUpon>
     </Compile>
     <Compile Include="Forms\Internal\NVCB\NVCB.cs">
       <SubType>Form</SubType>
@@ -320,8 +338,17 @@
     <EmbeddedResource Include="Forms\Common\template.resx">
       <DependentUpon>template.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\GV\assignedClassesUC.resx">
+      <DependentUpon>assignedClassesUC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\GV\facultyStudentsUC.resx">
+      <DependentUpon>facultyStudentsUC.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Forms\Internal\GV\GV.resx">
       <DependentUpon>GV.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\GV\scoreForm.resx">
+      <DependentUpon>scoreForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Internal\NVCB\NVCB.resx">
       <DependentUpon>NVCB.cs</DependentUpon>
@@ -425,6 +452,12 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\HomePagePH2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_Scoreboard.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_viewScore.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

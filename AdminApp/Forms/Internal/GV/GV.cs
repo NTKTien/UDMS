@@ -16,6 +16,7 @@ namespace AdminApp.Forms.Internal.GV
         public GV()
         {
             InitializeComponent();
+            ButHome_Click(ButHome, EventArgs.Empty);
         }
 
         private void butExit_Click(object sender, EventArgs e)
@@ -96,6 +97,22 @@ namespace AdminApp.Forms.Internal.GV
             homeUC home = new homeUC();
             home.Dock = DockStyle.Fill;
             panelContent.Controls.Add(home);
+        }
+
+        private void butfacultyStudents_Click(object sender, EventArgs e)
+        {
+            panelContent.Controls.Clear();
+            facultyStudentsUC facultyStudents = new facultyStudentsUC();
+            facultyStudents.Dock = DockStyle.Fill;
+            panelContent.Controls.Add(facultyStudents);
+        }
+
+        private void butAssignedClasses_Click(object sender, EventArgs e)
+        {
+            panelContent.Controls.Clear();
+            assignedClassesUC assignedClasses = new assignedClassesUC();
+            assignedClasses.Dock = DockStyle.Fill;
+            panelContent.Controls.Add(assignedClasses);
         }
     }
 }

@@ -25,7 +25,7 @@ namespace AdminApp
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new NVPCTSV());
+            Application.Run(new Student());
         }
     }
 }

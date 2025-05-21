@@ -40,16 +40,16 @@
             this.sidebar = new System.Windows.Forms.FlowLayoutPanel();
             this.panel1 = new System.Windows.Forms.Panel();
             this.labelHeader = new System.Windows.Forms.Label();
+            this.panelHeader = new System.Windows.Forms.Panel();
             this.butExit = new Guna.UI2.WinForms.Guna2Button();
             this.logo = new Guna.UI2.WinForms.Guna2PictureBox();
-            this.panelHeader = new System.Windows.Forms.Panel();
             this.panelContent = new System.Windows.Forms.Panel();
             this.panel2.SuspendLayout();
             this.menuContainer.SuspendLayout();
             this.sidebar.SuspendLayout();
             this.panel1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.logo)).BeginInit();
             this.panelHeader.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.logo)).BeginInit();
             this.SuspendLayout();
             // 
             // sidebarTransaction
@@ -187,6 +187,18 @@
             this.labelHeader.TabIndex = 24;
             this.labelHeader.Text = "INTERNAL DATA MANAGEMENT SYSTEM";
             // 
+            // panelHeader
+            // 
+            this.panelHeader.BackColor = System.Drawing.Color.SteelBlue;
+            this.panelHeader.Controls.Add(this.labelHeader);
+            this.panelHeader.Controls.Add(this.butExit);
+            this.panelHeader.Controls.Add(this.logo);
+            this.panelHeader.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panelHeader.Location = new System.Drawing.Point(0, 0);
+            this.panelHeader.Name = "panelHeader";
+            this.panelHeader.Size = new System.Drawing.Size(966, 51);
+            this.panelHeader.TabIndex = 35;
+            // 
             // butExit
             // 
             this.butExit.Anchor = System.Windows.Forms.AnchorStyles.Right;
@@ -220,18 +232,6 @@
             this.logo.TabStop = false;
             this.logo.Click += new System.EventHandler(this.logo_Click);
             // 
-            // panelHeader
-            // 
-            this.panelHeader.BackColor = System.Drawing.Color.SteelBlue;
-            this.panelHeader.Controls.Add(this.labelHeader);
-            this.panelHeader.Controls.Add(this.butExit);
-            this.panelHeader.Controls.Add(this.logo);
-            this.panelHeader.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panelHeader.Location = new System.Drawing.Point(0, 0);
-            this.panelHeader.Name = "panelHeader";
-            this.panelHeader.Size = new System.Drawing.Size(966, 51);
-            this.panelHeader.TabIndex = 35;
-            // 
             // panelContent
             // 
             this.panelContent.BackColor = System.Drawing.Color.LightBlue;
@@ -260,8 +260,8 @@
             this.menuContainer.ResumeLayout(false);
             this.sidebar.ResumeLayout(false);
             this.panel1.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.logo)).EndInit();
             this.panelHeader.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.logo)).EndInit();
             this.ResumeLayout(false);
 
         }
