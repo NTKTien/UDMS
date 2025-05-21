@@ -179,17 +179,53 @@
     <Compile Include="Forms\Common\Login.Designer.cs">
       <DependentUpon>Login.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\Internal\Student.cs">
+    <Compile Include="Forms\Common\template.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\Internal\Student.Designer.cs">
-      <DependentUpon>Student.cs</DependentUpon>
+    <Compile Include="Forms\Common\template.Designer.cs">
+      <DependentUpon>template.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\Internal\SinhVienControl.cs">
+    <Compile Include="Forms\Internal\NVCB\NVCB.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\NVCB\NVCB.Designer.cs">
+      <DependentUpon>NVCB.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Internal\NVCB\profileUC.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="Forms\Internal\SinhVienControl.Designer.cs">
-      <DependentUpon>SinhVienControl.cs</DependentUpon>
+    <Compile Include="Forms\Internal\NVCB\profileUC.Designer.cs">
+      <DependentUpon>profileUC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Internal\Student\homeUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\Student\homeUC.Designer.cs">
+      <DependentUpon>homeUC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Internal\Student\openCoursesUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\Student\openCoursesUC.Designer.cs">
+      <DependentUpon>openCoursesUC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Internal\Student\profileUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\Student\profileUC.Designer.cs">
+      <DependentUpon>profileUC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Internal\Student\registeredCourseUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\Student\registeredCourseUC.Designer.cs">
+      <DependentUpon>registeredCourseUC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Internal\Student\Student.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\Student\Student.Designer.cs">
+      <DependentUpon>Student.cs</DependentUpon>
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
@@ -245,11 +281,29 @@
     <EmbeddedResource Include="Forms\Common\Login.resx">
       <DependentUpon>Login.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\Internal\Student.resx">
-      <DependentUpon>Student.cs</DependentUpon>
+    <EmbeddedResource Include="Forms\Common\template.resx">
+      <DependentUpon>template.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\Internal\SinhVienControl.resx">
-      <DependentUpon>SinhVienControl.cs</DependentUpon>
+    <EmbeddedResource Include="Forms\Internal\NVCB\NVCB.resx">
+      <DependentUpon>NVCB.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\NVCB\profileUC.resx">
+      <DependentUpon>profileUC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\Student\homeUC.resx">
+      <DependentUpon>homeUC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\Student\openCoursesUC.resx">
+      <DependentUpon>openCoursesUC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\Student\profileUC.resx">
+      <DependentUpon>profileUC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\Student\registeredCourseUC.resx">
+      <DependentUpon>registeredCourseUC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\Student\Student.resx">
+      <DependentUpon>Student.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
@@ -277,6 +331,12 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
+    <Folder Include="Forms\Internal\GV\" />
+    <Folder Include="Forms\Internal\NVPCTSV\" />
+    <Folder Include="Forms\Internal\NVPDT\" />
+    <Folder Include="Forms\Internal\NVPKT\" />
+    <Folder Include="Forms\Internal\NVTCHC\" />
+    <Folder Include="Forms\Internal\TRGĐV\" />
     <Folder Include="Services\" />
   </ItemGroup>
   <ItemGroup>

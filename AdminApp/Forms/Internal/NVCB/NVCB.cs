@@ -1,0 +1,100 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace AdminApp.Forms.Internal.NVCB
+{
+    public partial class NVCB : Form
+    {
+        public NVCB()
+        {
+            InitializeComponent();
+            ButHome_Click(ButHome, EventArgs.Empty);
+        }
+
+        private void butExit_Click(object sender, EventArgs e)
+        {
+            OracleHelper.CloseConnection();
+            Application.Exit();
+        }
+
+        bool menuExpand = false;
+        private void menuTransaction_Tick(object sender, EventArgs e)
+        {
+
+            if (menuExpand == false)
+            {
+                menuContainer.Height += 10;
+                if (menuContainer.Height >= 140)
+                {
+                    menuTransaction.Stop();
+                    menuExpand = true;
+                }
+            }
+            else
+            {
+                menuContainer.Height -= 10;
+                if (menuContainer.Height <= 40)
+                {
+                    menuTransaction.Stop();
+                    menuExpand = false;
+                }
+            }
+        }
+
+        private void menu_Click(object sender, EventArgs e)
+        {
+            menuTransaction.Start();
+        }
+
+        bool sideBarExpand = true;
+        private void sidebarTransaction_Tick(object sender, EventArgs e)
+        {
+            if (sideBarExpand)
+            {
+
+                sidebar.Width -= 115;
+                if (sidebar.Width <= 0)
+                {
+                    sideBarExpand = false;
+                    sidebarTransaction.Stop();
+                }
+            }
+            else
+            {
+                sidebar.Width += 115;
+                if (sidebar.Width >= 115)
+                {
+                    sideBarExpand = true;
+                    sidebarTransaction.Stop();
+                }
+            }
+        }
+
+        private void logo_Click(object sender, EventArgs e)
+        {
+            sidebarTransaction.Start();
+        }
+
+        private void butProfile_Click(object sender, EventArgs e)
+        {
+            panelContent.Controls.Clear();
+            profileUC profile = new profileUC();
+            profile.Dock = DockStyle.Fill;
+            panelContent.Controls.Add(profile);
+        }
+
+        private void ButHome_Click(object sender, EventArgs e)
+        {
+            panelContent.Controls.Clear();
+            homeUC home = new homeUC();
+            panelContent.Controls.Add(home);
+        }
+    }
+}

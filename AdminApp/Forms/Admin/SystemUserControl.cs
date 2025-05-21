@@ -46,6 +46,7 @@ namespace AdminApp.Forms
             {
                 try
                 {
+
                     conn.Open();
                     string query = @"
                     SELECT 

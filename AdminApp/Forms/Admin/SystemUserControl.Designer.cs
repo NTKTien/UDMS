@@ -41,9 +41,10 @@
             this.butDelete = new Guna.UI2.WinForms.Guna2Button();
             this.textSearch = new Guna.UI2.WinForms.Guna2TextBox();
             this.butEdit = new Guna.UI2.WinForms.Guna2Button();
-            this.guna2PictureBox1 = new Guna.UI2.WinForms.Guna2PictureBox();
             this.butRevokeUser = new Guna.UI2.WinForms.Guna2Button();
             this.butGrantUser = new Guna.UI2.WinForms.Guna2Button();
+            this.guna2PictureBox1 = new Guna.UI2.WinForms.Guna2PictureBox();
+            this.oracleCommand1 = new Oracle.ManagedDataAccess.Client.OracleCommand();
             ((System.ComponentModel.ISupportInitialize)(this.dgvUsers)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).BeginInit();
             this.SuspendLayout();
@@ -82,14 +83,15 @@
             dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
             this.dgvUsers.DefaultCellStyle = dataGridViewCellStyle3;
             this.dgvUsers.GridColor = System.Drawing.Color.Black;
-            this.dgvUsers.Location = new System.Drawing.Point(30, 92);
+            this.dgvUsers.Location = new System.Drawing.Point(24, 74);
             this.dgvUsers.Margin = new System.Windows.Forms.Padding(2);
             this.dgvUsers.Name = "dgvUsers";
             this.dgvUsers.ReadOnly = true;
             this.dgvUsers.RowHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.Single;
+            this.dgvUsers.RowHeadersVisible = false;
             this.dgvUsers.RowHeadersWidth = 51;
             this.dgvUsers.RowTemplate.Height = 24;
-            this.dgvUsers.Size = new System.Drawing.Size(1282, 526);
+            this.dgvUsers.Size = new System.Drawing.Size(1026, 421);
             this.dgvUsers.TabIndex = 1;
             this.dgvUsers.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.White;
             this.dgvUsers.ThemeStyle.AlternatingRowsStyle.Font = null;
@@ -167,10 +169,10 @@
             this.butAddUser.FillColor = System.Drawing.Color.LimeGreen;
             this.butAddUser.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butAddUser.ForeColor = System.Drawing.Color.Black;
-            this.butAddUser.Location = new System.Drawing.Point(30, 40);
+            this.butAddUser.Location = new System.Drawing.Point(24, 32);
             this.butAddUser.Margin = new System.Windows.Forms.Padding(2);
             this.butAddUser.Name = "butAddUser";
-            this.butAddUser.Size = new System.Drawing.Size(120, 40);
+            this.butAddUser.Size = new System.Drawing.Size(96, 32);
             this.butAddUser.TabIndex = 0;
             this.butAddUser.Text = "Add";
             this.butAddUser.Click += new System.EventHandler(this.butAddUser_Click);
@@ -187,10 +189,10 @@
             this.butDelete.FillColor = System.Drawing.Color.Red;
             this.butDelete.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butDelete.ForeColor = System.Drawing.Color.Black;
-            this.butDelete.Location = new System.Drawing.Point(330, 40);
+            this.butDelete.Location = new System.Drawing.Point(264, 32);
             this.butDelete.Margin = new System.Windows.Forms.Padding(2);
             this.butDelete.Name = "butDelete";
-            this.butDelete.Size = new System.Drawing.Size(120, 40);
+            this.butDelete.Size = new System.Drawing.Size(96, 32);
             this.butDelete.TabIndex = 0;
             this.butDelete.Text = "Delete";
             this.butDelete.Click += new System.EventHandler(this.butDelete_Click);
@@ -206,12 +208,12 @@
             this.textSearch.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.textSearch.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.textSearch.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.textSearch.Location = new System.Drawing.Point(978, 38);
-            this.textSearch.Margin = new System.Windows.Forms.Padding(2, 4, 2, 4);
+            this.textSearch.Location = new System.Drawing.Point(782, 30);
+            this.textSearch.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
             this.textSearch.Name = "textSearch";
             this.textSearch.PlaceholderText = "";
             this.textSearch.SelectedText = "";
-            this.textSearch.Size = new System.Drawing.Size(336, 39);
+            this.textSearch.Size = new System.Drawing.Size(269, 31);
             this.textSearch.TabIndex = 3;
             this.textSearch.TextChanged += new System.EventHandler(this.textSearch_TextChanged);
             // 
@@ -227,26 +229,13 @@
             this.butEdit.FillColor = System.Drawing.Color.LimeGreen;
             this.butEdit.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butEdit.ForeColor = System.Drawing.Color.Black;
-            this.butEdit.Location = new System.Drawing.Point(180, 40);
+            this.butEdit.Location = new System.Drawing.Point(144, 32);
             this.butEdit.Margin = new System.Windows.Forms.Padding(2);
             this.butEdit.Name = "butEdit";
-            this.butEdit.Size = new System.Drawing.Size(120, 40);
+            this.butEdit.Size = new System.Drawing.Size(96, 32);
             this.butEdit.TabIndex = 0;
             this.butEdit.Text = "Edit";
             this.butEdit.Click += new System.EventHandler(this.butEdit_Click);
-            // 
-            // guna2PictureBox1
-            // 
-            this.guna2PictureBox1.BackColor = System.Drawing.Color.White;
-            this.guna2PictureBox1.Image = global::AdminApp.Properties.Resources.search_icon;
-            this.guna2PictureBox1.ImageRotate = 0F;
-            this.guna2PictureBox1.Location = new System.Drawing.Point(1274, 40);
-            this.guna2PictureBox1.Margin = new System.Windows.Forms.Padding(2);
-            this.guna2PictureBox1.Name = "guna2PictureBox1";
-            this.guna2PictureBox1.Size = new System.Drawing.Size(39, 36);
-            this.guna2PictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.guna2PictureBox1.TabIndex = 4;
-            this.guna2PictureBox1.TabStop = false;
             // 
             // butRevokeUser
             // 
@@ -260,10 +249,9 @@
             this.butRevokeUser.FillColor = System.Drawing.Color.Red;
             this.butRevokeUser.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butRevokeUser.ForeColor = System.Drawing.Color.Black;
-            this.butRevokeUser.Location = new System.Drawing.Point(630, 40);
-            this.butRevokeUser.Margin = new System.Windows.Forms.Padding(4);
+            this.butRevokeUser.Location = new System.Drawing.Point(504, 32);
             this.butRevokeUser.Name = "butRevokeUser";
-            this.butRevokeUser.Size = new System.Drawing.Size(120, 40);
+            this.butRevokeUser.Size = new System.Drawing.Size(96, 32);
             this.butRevokeUser.TabIndex = 15;
             this.butRevokeUser.Text = "Revoke";
             this.butRevokeUser.Click += new System.EventHandler(this.butRevokeUser_Click);
@@ -280,17 +268,34 @@
             this.butGrantUser.FillColor = System.Drawing.Color.LimeGreen;
             this.butGrantUser.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butGrantUser.ForeColor = System.Drawing.Color.Black;
-            this.butGrantUser.Location = new System.Drawing.Point(480, 40);
-            this.butGrantUser.Margin = new System.Windows.Forms.Padding(4);
+            this.butGrantUser.Location = new System.Drawing.Point(384, 32);
             this.butGrantUser.Name = "butGrantUser";
-            this.butGrantUser.Size = new System.Drawing.Size(120, 40);
+            this.butGrantUser.Size = new System.Drawing.Size(96, 32);
             this.butGrantUser.TabIndex = 14;
             this.butGrantUser.Text = "Grant";
             this.butGrantUser.Click += new System.EventHandler(this.butGrantUser_Click);
             // 
+            // guna2PictureBox1
+            // 
+            this.guna2PictureBox1.BackColor = System.Drawing.Color.White;
+            this.guna2PictureBox1.Image = global::AdminApp.Properties.Resources.search_icon;
+            this.guna2PictureBox1.ImageRotate = 0F;
+            this.guna2PictureBox1.Location = new System.Drawing.Point(1019, 32);
+            this.guna2PictureBox1.Margin = new System.Windows.Forms.Padding(2);
+            this.guna2PictureBox1.Name = "guna2PictureBox1";
+            this.guna2PictureBox1.Size = new System.Drawing.Size(31, 29);
+            this.guna2PictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.guna2PictureBox1.TabIndex = 4;
+            this.guna2PictureBox1.TabStop = false;
+            // 
+            // oracleCommand1
+            // 
+            this.oracleCommand1.RowsToFetchPerRoundTrip = ((long)(0));
+            this.oracleCommand1.Transaction = null;
+            // 
             // SystemUserControl
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(120F, 120F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.LightBlue;
             this.Controls.Add(this.butRevokeUser);
@@ -303,7 +308,7 @@
             this.Controls.Add(this.butAddUser);
             this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "SystemUserControl";
-            this.Size = new System.Drawing.Size(1355, 649);
+            this.Size = new System.Drawing.Size(1084, 519);
             ((System.ComponentModel.ISupportInitialize)(this.dgvUsers)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).EndInit();
             this.ResumeLayout(false);
@@ -324,5 +329,6 @@
         private Guna.UI2.WinForms.Guna2Button butRevokeUser;
         private Guna.UI2.WinForms.Guna2Button butGrantUser;
         private Guna.UI2.WinForms.Guna2DataGridView dgvUsers;
+        private Oracle.ManagedDataAccess.Client.OracleCommand oracleCommand1;
     }
 }

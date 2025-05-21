@@ -1,5 +1,6 @@
 ﻿using AdminApp.Forms;
 using AdminApp.Forms.Internal;
+using AdminApp.Forms.Internal.NVCB;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -18,7 +19,7 @@ namespace AdminApp
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Login());
+            Application.Run(new NVCB());
         }
     }
 }
