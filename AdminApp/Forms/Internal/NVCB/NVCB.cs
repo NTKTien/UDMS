@@ -85,7 +85,7 @@ namespace AdminApp.Forms.Internal.NVCB
         private void butProfile_Click(object sender, EventArgs e)
         {
             panelContent.Controls.Clear();
-            profileUC profile = new profileUC();
+            profileNVUC profile = new profileNVUC();
             profile.Dock = DockStyle.Fill;
             panelContent.Controls.Add(profile);
         }
@@ -94,6 +94,7 @@ namespace AdminApp.Forms.Internal.NVCB
         {
             panelContent.Controls.Clear();
             homeUC home = new homeUC();
+            home.Dock = DockStyle.Fill;
             panelContent.Controls.Add(home);
         }
     }

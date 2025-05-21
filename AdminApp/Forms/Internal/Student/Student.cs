@@ -113,7 +113,7 @@ namespace AdminApp.Forms.Internal
         private void butProfile_Click(object sender, EventArgs e)
         {
             panelContent.Controls.Clear(); 
-            profileUC profile = new profileUC();
+            profileSVUC profile = new profileSVUC();
             profile.Dock = DockStyle.Fill; 
             panelContent.Controls.Add(profile); 
         }

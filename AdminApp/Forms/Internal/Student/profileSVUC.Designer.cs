@@ -1,6 +1,6 @@
 ﻿namespace AdminApp.Forms.Internal
 {
-    partial class profileUC
+    partial class profileSVUC
     {
         /// <summary> 
         /// Required designer variable.

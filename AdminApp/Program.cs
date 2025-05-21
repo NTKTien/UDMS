@@ -1,6 +1,12 @@
 ﻿using AdminApp.Forms;
 using AdminApp.Forms.Internal;
+using AdminApp.Forms.Internal.GV;
 using AdminApp.Forms.Internal.NVCB;
+using AdminApp.Forms.Internal.NVPCTSV;
+using AdminApp.Forms.Internal.NVPDT;
+using AdminApp.Forms.Internal.NVPKT;
+using AdminApp.Forms.Internal.NVTCHC;
+using AdminApp.Forms.Internal.TRGĐV;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -19,7 +25,7 @@ namespace AdminApp
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new NVCB());
+            Application.Run(new NVPCTSV());
         }
     }
 }

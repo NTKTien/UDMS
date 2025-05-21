@@ -8,13 +8,14 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace AdminApp.Forms.Internal.NVCB
+namespace AdminApp.Forms.Internal
 {
-    public partial class profileUC : UserControl
+    public partial class profileSVUC : UserControl
     {
-        public profileUC()
+        public profileSVUC()
         {
             InitializeComponent();
         }
+
     }
 }

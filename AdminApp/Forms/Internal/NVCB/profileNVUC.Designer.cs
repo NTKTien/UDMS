@@ -1,6 +1,6 @@
 ﻿namespace AdminApp.Forms.Internal.NVCB
 {
-    partial class profileUC
+    partial class profileNVUC
     {
         /// <summary> 
         /// Required designer variable.
