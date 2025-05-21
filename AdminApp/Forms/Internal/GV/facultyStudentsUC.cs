@@ -15,17 +15,7 @@ namespace AdminApp.Forms.Internal.GV
         public facultyStudentsUC()
         {
             InitializeComponent();
-
-            dgvfacultyStudent.Rows.Add(
-                "1",                 // No
-                "SV00002",           // Student ID
-                "Ông Trường Úc",     // FullName
-                "Nam",               // Sex
-                "11/02/2001",        // Date of Birth
-                "0340513385",        // Phone Number
-                "CNTT",              // Faculty
-                "Đang học"           // Status
-            );
         }
+
     }
 }

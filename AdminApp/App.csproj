@@ -221,6 +221,12 @@
     <Compile Include="Forms\Internal\NVCB\profileNVUC.Designer.cs">
       <DependentUpon>profileNVUC.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\Internal\NVPCTSV\manageStudentSUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\NVPCTSV\manageStudentSUC.Designer.cs">
+      <DependentUpon>manageStudentSUC.cs</DependentUpon>
+    </Compile>
     <Compile Include="Forms\Internal\NVPCTSV\NVPCTSV.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -355,6 +361,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Internal\NVCB\profileNVUC.resx">
       <DependentUpon>profileNVUC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\NVPCTSV\manageStudentSUC.resx">
+      <DependentUpon>manageStudentSUC.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Internal\NVPCTSV\NVPCTSV.resx">
       <DependentUpon>NVPCTSV.cs</DependentUpon>

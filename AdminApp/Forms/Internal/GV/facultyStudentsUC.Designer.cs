@@ -38,7 +38,8 @@
             this.fullName = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.sex = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dateOfBirth = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.Semester = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.address = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.phoneNumber = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Faculty = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Status = new System.Windows.Forms.DataGridViewTextBoxColumn();
             ((System.ComponentModel.ISupportInitialize)(this.dgvfacultyStudent)).BeginInit();
@@ -70,7 +71,8 @@
             this.fullName,
             this.sex,
             this.dateOfBirth,
-            this.Semester,
+            this.address,
+            this.phoneNumber,
             this.Faculty,
             this.Status});
             dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
@@ -90,7 +92,6 @@
             this.dgvfacultyStudent.RowHeadersVisible = false;
             this.dgvfacultyStudent.RowHeadersWidth = 51;
             this.dgvfacultyStudent.RowTemplate.Height = 24;
-            this.dgvfacultyStudent.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
             this.dgvfacultyStudent.Size = new System.Drawing.Size(797, 436);
             this.dgvfacultyStudent.TabIndex = 33;
             this.dgvfacultyStudent.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.White;
@@ -138,7 +139,7 @@
             // studentID
             // 
             this.studentID.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
-            this.studentID.HeaderText = "Studen ID";
+            this.studentID.HeaderText = "Student ID";
             this.studentID.MinimumWidth = 100;
             this.studentID.Name = "studentID";
             this.studentID.ReadOnly = true;
@@ -173,15 +174,25 @@
             this.dateOfBirth.ReadOnly = true;
             this.dateOfBirth.Width = 130;
             // 
-            // Semester
+            // address
             // 
-            this.Semester.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
-            this.Semester.FillWeight = 110F;
-            this.Semester.HeaderText = "Phone Number";
-            this.Semester.MinimumWidth = 110;
-            this.Semester.Name = "Semester";
-            this.Semester.ReadOnly = true;
-            this.Semester.Width = 110;
+            this.address.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
+            this.address.FillWeight = 200F;
+            this.address.HeaderText = "Address";
+            this.address.MinimumWidth = 200;
+            this.address.Name = "address";
+            this.address.ReadOnly = true;
+            this.address.Width = 200;
+            // 
+            // phoneNumber
+            // 
+            this.phoneNumber.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
+            this.phoneNumber.FillWeight = 110F;
+            this.phoneNumber.HeaderText = "Phone Number";
+            this.phoneNumber.MinimumWidth = 110;
+            this.phoneNumber.Name = "phoneNumber";
+            this.phoneNumber.ReadOnly = true;
+            this.phoneNumber.Width = 110;
             // 
             // Faculty
             // 
@@ -226,7 +237,8 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn fullName;
         private System.Windows.Forms.DataGridViewTextBoxColumn sex;
         private System.Windows.Forms.DataGridViewTextBoxColumn dateOfBirth;
-        private System.Windows.Forms.DataGridViewTextBoxColumn Semester;
+        private System.Windows.Forms.DataGridViewTextBoxColumn address;
+        private System.Windows.Forms.DataGridViewTextBoxColumn phoneNumber;
         private System.Windows.Forms.DataGridViewTextBoxColumn Faculty;
         private System.Windows.Forms.DataGridViewTextBoxColumn Status;
     }

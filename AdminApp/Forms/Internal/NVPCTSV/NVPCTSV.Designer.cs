@@ -44,6 +44,7 @@
             this.panelHeader = new System.Windows.Forms.Panel();
             this.butExit = new Guna.UI2.WinForms.Guna2Button();
             this.logo = new Guna.UI2.WinForms.Guna2PictureBox();
+            this.butManageSV = new Guna.UI2.WinForms.Guna2Button();
             this.panel2.SuspendLayout();
             this.menuContainer.SuspendLayout();
             this.sidebar.SuspendLayout();
@@ -160,9 +161,10 @@
             this.menuContainer.BackColor = System.Drawing.Color.LightSeaGreen;
             this.menuContainer.Controls.Add(this.menu);
             this.menuContainer.Controls.Add(this.butProfile);
+            this.menuContainer.Controls.Add(this.butManageSV);
             this.menuContainer.Location = new System.Drawing.Point(3, 52);
             this.menuContainer.Name = "menuContainer";
-            this.menuContainer.Size = new System.Drawing.Size(140, 96);
+            this.menuContainer.Size = new System.Drawing.Size(140, 140);
             this.menuContainer.TabIndex = 16;
             // 
             // sidebar
@@ -182,7 +184,7 @@
             // 
             this.panel1.BackColor = System.Drawing.Color.LightSeaGreen;
             this.panel1.Controls.Add(this.butLogout);
-            this.panel1.Location = new System.Drawing.Point(3, 154);
+            this.panel1.Location = new System.Drawing.Point(3, 198);
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(140, 43);
             this.panel1.TabIndex = 17;
@@ -241,6 +243,25 @@
             this.logo.TabStop = false;
             this.logo.Click += new System.EventHandler(this.logo_Click);
             // 
+            // butManageSV
+            // 
+            this.butManageSV.BackColor = System.Drawing.Color.Transparent;
+            this.butManageSV.BorderThickness = 1;
+            this.butManageSV.CheckedState.FillColor = System.Drawing.Color.Gainsboro;
+            this.butManageSV.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butManageSV.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butManageSV.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butManageSV.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butManageSV.FillColor = System.Drawing.Color.LightSeaGreen;
+            this.butManageSV.Font = new System.Drawing.Font("Segoe UI", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.butManageSV.ForeColor = System.Drawing.Color.Black;
+            this.butManageSV.Location = new System.Drawing.Point(3, 95);
+            this.butManageSV.Name = "butManageSV";
+            this.butManageSV.Size = new System.Drawing.Size(134, 40);
+            this.butManageSV.TabIndex = 4;
+            this.butManageSV.Text = "Manage students";
+            this.butManageSV.Click += new System.EventHandler(this.butProfile_Click);
+            // 
             // NVPCTSV
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
@@ -252,7 +273,7 @@
             this.Controls.Add(this.panelHeader);
             this.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "NVPCTSV";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "NVPCTSV";
@@ -283,5 +304,6 @@
         private System.Windows.Forms.Panel panelHeader;
         private Guna.UI2.WinForms.Guna2Button butExit;
         private Guna.UI2.WinForms.Guna2PictureBox logo;
+        private Guna.UI2.WinForms.Guna2Button butManageSV;
     }
 }
