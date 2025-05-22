@@ -38,6 +38,9 @@
             this.ButHome = new Guna.UI2.WinForms.Guna2Button();
             this.menuTransaction = new System.Windows.Forms.Timer(this.components);
             this.menuContainer = new System.Windows.Forms.FlowLayoutPanel();
+            this.buSetStatus = new Guna.UI2.WinForms.Guna2Button();
+            this.butManageCourses = new Guna.UI2.WinForms.Guna2Button();
+            this.butManageRegisment = new Guna.UI2.WinForms.Guna2Button();
             this.sidebar = new System.Windows.Forms.FlowLayoutPanel();
             this.panel1 = new System.Windows.Forms.Panel();
             this.labelHeader = new System.Windows.Forms.Label();
@@ -160,10 +163,70 @@
             this.menuContainer.BackColor = System.Drawing.Color.LightSeaGreen;
             this.menuContainer.Controls.Add(this.menu);
             this.menuContainer.Controls.Add(this.butProfile);
+            this.menuContainer.Controls.Add(this.buSetStatus);
+            this.menuContainer.Controls.Add(this.butManageCourses);
+            this.menuContainer.Controls.Add(this.butManageRegisment);
             this.menuContainer.Location = new System.Drawing.Point(3, 52);
             this.menuContainer.Name = "menuContainer";
-            this.menuContainer.Size = new System.Drawing.Size(140, 96);
+            this.menuContainer.Size = new System.Drawing.Size(140, 231);
             this.menuContainer.TabIndex = 16;
+            // 
+            // buSetStatus
+            // 
+            this.buSetStatus.BackColor = System.Drawing.Color.Transparent;
+            this.buSetStatus.BorderThickness = 1;
+            this.buSetStatus.CheckedState.FillColor = System.Drawing.Color.Gainsboro;
+            this.buSetStatus.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.buSetStatus.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.buSetStatus.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.buSetStatus.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.buSetStatus.FillColor = System.Drawing.Color.LightSeaGreen;
+            this.buSetStatus.Font = new System.Drawing.Font("Segoe UI", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.buSetStatus.ForeColor = System.Drawing.Color.Black;
+            this.buSetStatus.Location = new System.Drawing.Point(3, 95);
+            this.buSetStatus.Name = "buSetStatus";
+            this.buSetStatus.Size = new System.Drawing.Size(134, 40);
+            this.buSetStatus.TabIndex = 4;
+            this.buSetStatus.Text = "Set academic status ";
+            this.buSetStatus.Click += new System.EventHandler(this.buSetStatus_Click);
+            // 
+            // butManageCourses
+            // 
+            this.butManageCourses.BackColor = System.Drawing.Color.Transparent;
+            this.butManageCourses.BorderThickness = 1;
+            this.butManageCourses.CheckedState.FillColor = System.Drawing.Color.Gainsboro;
+            this.butManageCourses.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butManageCourses.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butManageCourses.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butManageCourses.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butManageCourses.FillColor = System.Drawing.Color.LightSeaGreen;
+            this.butManageCourses.Font = new System.Drawing.Font("Segoe UI", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.butManageCourses.ForeColor = System.Drawing.Color.Black;
+            this.butManageCourses.Location = new System.Drawing.Point(3, 141);
+            this.butManageCourses.Name = "butManageCourses";
+            this.butManageCourses.Size = new System.Drawing.Size(134, 40);
+            this.butManageCourses.TabIndex = 4;
+            this.butManageCourses.Text = "Manage Courses";
+            this.butManageCourses.Click += new System.EventHandler(this.butManageCourses_Click);
+            // 
+            // butManageRegisment
+            // 
+            this.butManageRegisment.BackColor = System.Drawing.Color.Transparent;
+            this.butManageRegisment.BorderThickness = 1;
+            this.butManageRegisment.CheckedState.FillColor = System.Drawing.Color.Gainsboro;
+            this.butManageRegisment.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butManageRegisment.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butManageRegisment.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butManageRegisment.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butManageRegisment.FillColor = System.Drawing.Color.LightSeaGreen;
+            this.butManageRegisment.Font = new System.Drawing.Font("Segoe UI", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.butManageRegisment.ForeColor = System.Drawing.Color.Black;
+            this.butManageRegisment.Location = new System.Drawing.Point(3, 187);
+            this.butManageRegisment.Name = "butManageRegisment";
+            this.butManageRegisment.Size = new System.Drawing.Size(134, 40);
+            this.butManageRegisment.TabIndex = 4;
+            this.butManageRegisment.Text = "Manage erollment";
+            this.butManageRegisment.Click += new System.EventHandler(this.butManageRegisment_Click);
             // 
             // sidebar
             // 
@@ -182,7 +245,7 @@
             // 
             this.panel1.BackColor = System.Drawing.Color.LightSeaGreen;
             this.panel1.Controls.Add(this.butLogout);
-            this.panel1.Location = new System.Drawing.Point(3, 154);
+            this.panel1.Location = new System.Drawing.Point(3, 289);
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(140, 43);
             this.panel1.TabIndex = 17;
@@ -252,7 +315,7 @@
             this.Controls.Add(this.panelHeader);
             this.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "NVPDT";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "NVPDT";
@@ -283,5 +346,8 @@
         private System.Windows.Forms.Panel panelHeader;
         private Guna.UI2.WinForms.Guna2Button butExit;
         private Guna.UI2.WinForms.Guna2PictureBox logo;
+        private Guna.UI2.WinForms.Guna2Button buSetStatus;
+        private Guna.UI2.WinForms.Guna2Button butManageCourses;
+        private Guna.UI2.WinForms.Guna2Button butManageRegisment;
     }
 }

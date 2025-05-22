@@ -41,6 +41,7 @@
             this.pracScore = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.progScore = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.finalScore = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.avgScore = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Semester = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Year = new System.Windows.Forms.DataGridViewTextBoxColumn();
             ((System.ComponentModel.ISupportInitialize)(this.dgvRegisteredCourses)).BeginInit();
@@ -74,6 +75,7 @@
             this.pracScore,
             this.progScore,
             this.finalScore,
+            this.avgScore,
             this.Semester,
             this.Year});
             dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
@@ -85,7 +87,7 @@
             dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
             this.dgvRegisteredCourses.DefaultCellStyle = dataGridViewCellStyle3;
             this.dgvRegisteredCourses.GridColor = System.Drawing.Color.Black;
-            this.dgvRegisteredCourses.Location = new System.Drawing.Point(12, 45);
+            this.dgvRegisteredCourses.Location = new System.Drawing.Point(15, 56);
             this.dgvRegisteredCourses.Margin = new System.Windows.Forms.Padding(2);
             this.dgvRegisteredCourses.Name = "dgvRegisteredCourses";
             this.dgvRegisteredCourses.ReadOnly = true;
@@ -94,7 +96,7 @@
             this.dgvRegisteredCourses.RowHeadersWidth = 51;
             this.dgvRegisteredCourses.RowTemplate.Height = 24;
             this.dgvRegisteredCourses.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
-            this.dgvRegisteredCourses.Size = new System.Drawing.Size(798, 417);
+            this.dgvRegisteredCourses.Size = new System.Drawing.Size(998, 521);
             this.dgvRegisteredCourses.TabIndex = 29;
             this.dgvRegisteredCourses.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.White;
             this.dgvRegisteredCourses.ThemeStyle.AlternatingRowsStyle.Font = null;
@@ -121,10 +123,10 @@
             // labelHeader
             // 
             this.labelHeader.Font = new System.Drawing.Font("Segoe UI", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelHeader.Location = new System.Drawing.Point(268, 9);
+            this.labelHeader.Location = new System.Drawing.Point(335, 11);
             this.labelHeader.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.labelHeader.Name = "labelHeader";
-            this.labelHeader.Size = new System.Drawing.Size(294, 26);
+            this.labelHeader.Size = new System.Drawing.Size(368, 32);
             this.labelHeader.TabIndex = 28;
             this.labelHeader.Text = "LIST OF REGISTERED COURSES";
             // 
@@ -140,10 +142,10 @@
             this.butDelete.FillColor = System.Drawing.Color.Red;
             this.butDelete.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butDelete.ForeColor = System.Drawing.Color.Black;
-            this.butDelete.Location = new System.Drawing.Point(714, 472);
+            this.butDelete.Location = new System.Drawing.Point(892, 590);
             this.butDelete.Margin = new System.Windows.Forms.Padding(2);
             this.butDelete.Name = "butDelete";
-            this.butDelete.Size = new System.Drawing.Size(96, 32);
+            this.butDelete.Size = new System.Drawing.Size(120, 40);
             this.butDelete.TabIndex = 30;
             this.butDelete.Text = "Cancel";
             // 
@@ -175,6 +177,7 @@
             this.courseID.MinimumWidth = 100;
             this.courseID.Name = "courseID";
             this.courseID.ReadOnly = true;
+            this.courseID.Width = 125;
             // 
             // CourseName
             // 
@@ -209,15 +212,23 @@
             this.finalScore.Name = "finalScore";
             this.finalScore.ReadOnly = true;
             // 
+            // avgScore
+            // 
+            this.avgScore.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
+            this.avgScore.HeaderText = "Avg. Score";
+            this.avgScore.MinimumWidth = 100;
+            this.avgScore.Name = "avgScore";
+            this.avgScore.ReadOnly = true;
+            // 
             // Semester
             // 
             this.Semester.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
-            this.Semester.FillWeight = 70F;
+            this.Semester.FillWeight = 80F;
             this.Semester.HeaderText = "Semester";
-            this.Semester.MinimumWidth = 70;
+            this.Semester.MinimumWidth = 80;
             this.Semester.Name = "Semester";
             this.Semester.ReadOnly = true;
-            this.Semester.Width = 70;
+            this.Semester.Width = 80;
             // 
             // Year
             // 
@@ -231,16 +242,16 @@
             // 
             // registeredCourseUC
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(120F, 120F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.LightBlue;
             this.Controls.Add(this.butDelete);
             this.Controls.Add(this.dgvRegisteredCourses);
             this.Controls.Add(this.labelHeader);
             this.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Margin = new System.Windows.Forms.Padding(4);
+            this.Margin = new System.Windows.Forms.Padding(5, 5, 5, 5);
             this.Name = "registeredCourseUC";
-            this.Size = new System.Drawing.Size(823, 516);
+            this.Size = new System.Drawing.Size(1029, 645);
             ((System.ComponentModel.ISupportInitialize)(this.dgvRegisteredCourses)).EndInit();
             this.ResumeLayout(false);
 
@@ -250,6 +261,7 @@
 
         private Guna.UI2.WinForms.Guna2DataGridView dgvRegisteredCourses;
         private System.Windows.Forms.Label labelHeader;
+        private Guna.UI2.WinForms.Guna2Button butDelete;
         private System.Windows.Forms.DataGridViewTextBoxColumn No;
         private System.Windows.Forms.DataGridViewTextBoxColumn subOpenID;
         private System.Windows.Forms.DataGridViewTextBoxColumn courseID;
@@ -257,8 +269,8 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn pracScore;
         private System.Windows.Forms.DataGridViewTextBoxColumn progScore;
         private System.Windows.Forms.DataGridViewTextBoxColumn finalScore;
+        private System.Windows.Forms.DataGridViewTextBoxColumn avgScore;
         private System.Windows.Forms.DataGridViewTextBoxColumn Semester;
         private System.Windows.Forms.DataGridViewTextBoxColumn Year;
-        private Guna.UI2.WinForms.Guna2Button butDelete;
     }
 }

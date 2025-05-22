@@ -221,6 +221,12 @@
     <Compile Include="Forms\Internal\NVCB\profileNVUC.Designer.cs">
       <DependentUpon>profileNVUC.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\Internal\NVPCTSV\addStudentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\NVPCTSV\addStudentForm.Designer.cs">
+      <DependentUpon>addStudentForm.cs</DependentUpon>
+    </Compile>
     <Compile Include="Forms\Internal\NVPCTSV\manageStudentSUC.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -233,11 +239,59 @@
     <Compile Include="Forms\Internal\NVPCTSV\NVPCTSV.Designer.cs">
       <DependentUpon>NVPCTSV.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\Internal\NVPCTSV\updateStudentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\NVPCTSV\updateStudentForm.Designer.cs">
+      <DependentUpon>updateStudentForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Internal\NVPDT\addCoursesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\NVPDT\addCoursesForm.Designer.cs">
+      <DependentUpon>addCoursesForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Internal\NVPDT\addRegistrationForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\NVPDT\addRegistrationForm.Designer.cs">
+      <DependentUpon>addRegistrationForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Internal\NVPDT\manageCourseUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\NVPDT\manageCourseUC.Designer.cs">
+      <DependentUpon>manageCourseUC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Internal\NVPDT\manageRegistrationUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\NVPDT\manageRegistrationUC.Designer.cs">
+      <DependentUpon>manageRegistrationUC.cs</DependentUpon>
+    </Compile>
     <Compile Include="Forms\Internal\NVPDT\NVPDT.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Forms\Internal\NVPDT\NVPDT.Designer.cs">
       <DependentUpon>NVPDT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Internal\NVPDT\updateOpenCourseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\NVPDT\updateOpenCourseForm.Designer.cs">
+      <DependentUpon>updateOpenCourseForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Internal\NVPDT\updateRegistrationForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\NVPDT\updateRegistrationForm.Designer.cs">
+      <DependentUpon>updateRegistrationForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Internal\NVPDT\updateStatus.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\NVPDT\updateStatus.Designer.cs">
+      <DependentUpon>updateStatus.cs</DependentUpon>
     </Compile>
     <Compile Include="Forms\Internal\NVPKT\NVPKT.cs">
       <SubType>Form</SubType>
@@ -362,14 +416,41 @@
     <EmbeddedResource Include="Forms\Internal\NVCB\profileNVUC.resx">
       <DependentUpon>profileNVUC.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\NVPCTSV\addStudentForm.resx">
+      <DependentUpon>addStudentForm.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Forms\Internal\NVPCTSV\manageStudentSUC.resx">
       <DependentUpon>manageStudentSUC.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Internal\NVPCTSV\NVPCTSV.resx">
       <DependentUpon>NVPCTSV.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\NVPCTSV\updateStudentForm.resx">
+      <DependentUpon>updateStudentForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\NVPDT\addCoursesForm.resx">
+      <DependentUpon>addCoursesForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\NVPDT\addRegistrationForm.resx">
+      <DependentUpon>addRegistrationForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\NVPDT\manageCourseUC.resx">
+      <DependentUpon>manageCourseUC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\NVPDT\manageRegistrationUC.resx">
+      <DependentUpon>manageRegistrationUC.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Forms\Internal\NVPDT\NVPDT.resx">
       <DependentUpon>NVPDT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\NVPDT\updateOpenCourseForm.resx">
+      <DependentUpon>updateOpenCourseForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\NVPDT\updateRegistrationForm.resx">
+      <DependentUpon>updateRegistrationForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\NVPDT\updateStatus.resx">
+      <DependentUpon>updateStatus.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Internal\NVPKT\NVPKT.resx">
       <DependentUpon>NVPKT.cs</DependentUpon>
@@ -467,6 +548,15 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\icon_viewScore.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_addStudent.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_addCourse.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_addRegistration.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

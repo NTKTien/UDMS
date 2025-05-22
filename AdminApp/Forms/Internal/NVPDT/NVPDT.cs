@@ -98,5 +98,27 @@ namespace AdminApp.Forms.Internal.NVPDT
             home.Dock = DockStyle.Fill;
             panelContent.Controls.Add(home);
         }
+
+        private void buSetStatus_Click(object sender, EventArgs e)
+        {
+            this.buSetStatus.Click += new System.EventHandler(this.buSetStatus_Click);
+
+        }
+
+        private void butManageCourses_Click(object sender, EventArgs e)
+        {
+            panelContent.Controls.Clear();
+            manageCourseUC manageCourse = new manageCourseUC();
+            manageCourse.Dock = DockStyle.Fill;
+            panelContent.Controls.Add(manageCourse);
+        }
+
+        private void butManageRegisment_Click(object sender, EventArgs e)
+        {
+            panelContent.Controls.Clear();
+            manageRegistrationUC manageRegistration = new manageRegistrationUC();
+            manageRegistration.Dock = DockStyle.Fill;
+            panelContent.Controls.Add(manageRegistration);
+        }
     }
 }

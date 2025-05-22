@@ -16,5 +16,18 @@ namespace AdminApp.Forms.Internal.NVPCTSV
         {
             InitializeComponent();
         }
+
+        private void butAddUser_Click(object sender, EventArgs e)
+        {
+            addStudentForm addStudent = new addStudentForm();
+            addStudent.ShowDialog();
+
+        }
+
+        private void butEdit_Click(object sender, EventArgs e)
+        {
+            updateStudentForm updateStudent = new updateStudentForm();
+            updateStudent.ShowDialog();
+        }
     }
 }
