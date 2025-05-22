@@ -153,6 +153,16 @@ namespace AdminApp.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap icon_upadteRegistration {
+            get {
+                object obj = ResourceManager.GetObject("icon_upadteRegistration", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap icon_viewScore {
             get {
                 object obj = ResourceManager.GetObject("icon_viewScore", resourceCulture);

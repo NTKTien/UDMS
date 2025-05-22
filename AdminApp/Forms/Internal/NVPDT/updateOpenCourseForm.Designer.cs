@@ -30,12 +30,11 @@
         {
             this.panelHeader = new System.Windows.Forms.Panel();
             this.labelHeader = new System.Windows.Forms.Label();
-            this.logo = new Guna.UI2.WinForms.Guna2PictureBox();
             this.butCancel = new Guna.UI2.WinForms.Guna2Button();
             this.butUpdate = new Guna.UI2.WinForms.Guna2Button();
             this.cmbSemester = new Guna.UI2.WinForms.Guna2ComboBox();
             this.lbYear = new Guna.UI2.WinForms.Guna2HtmlLabel();
-            this.guna2TextBox1 = new Guna.UI2.WinForms.Guna2TextBox();
+            this.tbYear = new Guna.UI2.WinForms.Guna2TextBox();
             this.tbLetureID = new Guna.UI2.WinForms.Guna2TextBox();
             this.tbCourseID = new Guna.UI2.WinForms.Guna2TextBox();
             this.tbOpenCourseID = new Guna.UI2.WinForms.Guna2TextBox();
@@ -43,6 +42,7 @@
             this.lbLecturerID = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.lbCourseID = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.lbOpenCourseID = new Guna.UI2.WinForms.Guna2HtmlLabel();
+            this.logo = new Guna.UI2.WinForms.Guna2PictureBox();
             this.panelHeader.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.logo)).BeginInit();
             this.SuspendLayout();
@@ -62,26 +62,12 @@
             // labelHeader
             // 
             this.labelHeader.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelHeader.Location = new System.Drawing.Point(81, 19);
+            this.labelHeader.Location = new System.Drawing.Point(66, 17);
             this.labelHeader.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelHeader.Name = "labelHeader";
             this.labelHeader.Size = new System.Drawing.Size(304, 34);
             this.labelHeader.TabIndex = 24;
             this.labelHeader.Text = "UPDATE COURSE OFFERING";
-            // 
-            // logo
-            // 
-            this.logo.Anchor = System.Windows.Forms.AnchorStyles.Left;
-            this.logo.FillColor = System.Drawing.Color.Transparent;
-            this.logo.Image = global::AdminApp.Properties.Resources.icon_addCourse;
-            this.logo.ImageRotate = 0F;
-            this.logo.Location = new System.Drawing.Point(5, 3);
-            this.logo.Margin = new System.Windows.Forms.Padding(4);
-            this.logo.Name = "logo";
-            this.logo.Size = new System.Drawing.Size(73, 56);
-            this.logo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.logo.TabIndex = 16;
-            this.logo.TabStop = false;
             // 
             // butCancel
             // 
@@ -150,24 +136,24 @@
             this.lbYear.TabIndex = 68;
             this.lbYear.Text = "Year";
             // 
-            // guna2TextBox1
+            // tbYear
             // 
-            this.guna2TextBox1.Cursor = System.Windows.Forms.Cursors.IBeam;
-            this.guna2TextBox1.DefaultText = "";
-            this.guna2TextBox1.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
-            this.guna2TextBox1.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
-            this.guna2TextBox1.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.guna2TextBox1.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.guna2TextBox1.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.guna2TextBox1.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.guna2TextBox1.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.guna2TextBox1.Location = new System.Drawing.Point(251, 403);
-            this.guna2TextBox1.Margin = new System.Windows.Forms.Padding(2, 4, 2, 4);
-            this.guna2TextBox1.Name = "guna2TextBox1";
-            this.guna2TextBox1.PlaceholderText = "";
-            this.guna2TextBox1.SelectedText = "";
-            this.guna2TextBox1.Size = new System.Drawing.Size(248, 36);
-            this.guna2TextBox1.TabIndex = 73;
+            this.tbYear.Cursor = System.Windows.Forms.Cursors.IBeam;
+            this.tbYear.DefaultText = "";
+            this.tbYear.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
+            this.tbYear.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
+            this.tbYear.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.tbYear.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.tbYear.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.tbYear.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.tbYear.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.tbYear.Location = new System.Drawing.Point(251, 403);
+            this.tbYear.Margin = new System.Windows.Forms.Padding(2, 4, 2, 4);
+            this.tbYear.Name = "tbYear";
+            this.tbYear.PlaceholderText = "";
+            this.tbYear.SelectedText = "";
+            this.tbYear.Size = new System.Drawing.Size(248, 36);
+            this.tbYear.TabIndex = 73;
             // 
             // tbLetureID
             // 
@@ -276,7 +262,21 @@
             this.lbOpenCourseID.TabIndex = 72;
             this.lbOpenCourseID.Text = "Open Course ID";
             // 
-            // updateOpenCourseUC
+            // logo
+            // 
+            this.logo.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.logo.FillColor = System.Drawing.Color.Transparent;
+            this.logo.Image = global::AdminApp.Properties.Resources.icon_upadteRegistration;
+            this.logo.ImageRotate = 0F;
+            this.logo.Location = new System.Drawing.Point(3, 3);
+            this.logo.Margin = new System.Windows.Forms.Padding(4);
+            this.logo.Name = "logo";
+            this.logo.Size = new System.Drawing.Size(52, 56);
+            this.logo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.logo.TabIndex = 16;
+            this.logo.TabStop = false;
+            // 
+            // updateOpenCourseForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(120F, 120F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
@@ -286,7 +286,7 @@
             this.Controls.Add(this.butUpdate);
             this.Controls.Add(this.cmbSemester);
             this.Controls.Add(this.lbYear);
-            this.Controls.Add(this.guna2TextBox1);
+            this.Controls.Add(this.tbYear);
             this.Controls.Add(this.tbLetureID);
             this.Controls.Add(this.tbCourseID);
             this.Controls.Add(this.tbOpenCourseID);
@@ -298,7 +298,7 @@
             this.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
-            this.Name = "updateOpenCourseUC";
+            this.Name = "updateOpenCourseForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "updateOpenCourseUC";
             this.panelHeader.ResumeLayout(false);
@@ -316,7 +316,7 @@
         private Guna.UI2.WinForms.Guna2Button butUpdate;
         private Guna.UI2.WinForms.Guna2ComboBox cmbSemester;
         private Guna.UI2.WinForms.Guna2HtmlLabel lbYear;
-        private Guna.UI2.WinForms.Guna2TextBox guna2TextBox1;
+        private Guna.UI2.WinForms.Guna2TextBox tbYear;
         private Guna.UI2.WinForms.Guna2TextBox tbLetureID;
         private Guna.UI2.WinForms.Guna2TextBox tbCourseID;
         private Guna.UI2.WinForms.Guna2TextBox tbOpenCourseID;

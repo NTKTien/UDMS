@@ -98,5 +98,13 @@ namespace AdminApp.Forms.Internal.NVPKT
             home.Dock = DockStyle.Fill;
             panelContent.Controls.Add(home);
         }
+
+        private void butScoreManagement_Click(object sender, EventArgs e)
+        {
+            panelContent.Controls?.Clear();
+            scoreManagementUC scoreManagement = new scoreManagementUC();
+            scoreManagement.Dock = DockStyle.Fill;
+            panelContent.Controls.Add(scoreManagement);
+        }
     }
 }

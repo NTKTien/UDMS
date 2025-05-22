@@ -299,6 +299,18 @@
     <Compile Include="Forms\Internal\NVPKT\NVPKT.Designer.cs">
       <DependentUpon>NVPKT.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\Internal\NVPKT\scoreManagementUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\NVPKT\scoreManagementUC.Designer.cs">
+      <DependentUpon>scoreManagementUC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Internal\NVPKT\updateScoreForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\NVPKT\updateScoreForm.Designer.cs">
+      <DependentUpon>updateScoreForm.cs</DependentUpon>
+    </Compile>
     <Compile Include="Forms\Internal\NVTCHC\NVTCHC.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -455,6 +467,12 @@
     <EmbeddedResource Include="Forms\Internal\NVPKT\NVPKT.resx">
       <DependentUpon>NVPKT.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\NVPKT\scoreManagementUC.resx">
+      <DependentUpon>scoreManagementUC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\NVPKT\updateScoreForm.resx">
+      <DependentUpon>updateScoreForm.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Forms\Internal\NVTCHC\NVTCHC.resx">
       <DependentUpon>NVTCHC.cs</DependentUpon>
     </EmbeddedResource>
@@ -557,6 +575,9 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\icon_addRegistration.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icon_upadteRegistration.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

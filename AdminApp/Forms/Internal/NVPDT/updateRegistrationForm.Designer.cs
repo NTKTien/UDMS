@@ -34,9 +34,9 @@
             this.lbStdudentID = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.butCancel = new Guna.UI2.WinForms.Guna2Button();
             this.butUpdate = new Guna.UI2.WinForms.Guna2Button();
-            this.logo = new Guna.UI2.WinForms.Guna2PictureBox();
             this.tbOpenCourseID = new Guna.UI2.WinForms.Guna2TextBox();
             this.lbOpenCourseID = new Guna.UI2.WinForms.Guna2HtmlLabel();
+            this.logo = new Guna.UI2.WinForms.Guna2PictureBox();
             this.panelHeader.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.logo)).BeginInit();
             this.SuspendLayout();
@@ -56,7 +56,7 @@
             // labelHeader
             // 
             this.labelHeader.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelHeader.Location = new System.Drawing.Point(81, 19);
+            this.labelHeader.Location = new System.Drawing.Point(60, 15);
             this.labelHeader.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelHeader.Name = "labelHeader";
             this.labelHeader.Size = new System.Drawing.Size(255, 34);
@@ -132,20 +132,6 @@
             this.butUpdate.TabIndex = 92;
             this.butUpdate.Text = "Update";
             // 
-            // logo
-            // 
-            this.logo.Anchor = System.Windows.Forms.AnchorStyles.Left;
-            this.logo.FillColor = System.Drawing.Color.Transparent;
-            this.logo.Image = global::AdminApp.Properties.Resources.icon_addRegistration;
-            this.logo.ImageRotate = 0F;
-            this.logo.Location = new System.Drawing.Point(6, 6);
-            this.logo.Margin = new System.Windows.Forms.Padding(4);
-            this.logo.Name = "logo";
-            this.logo.Size = new System.Drawing.Size(68, 49);
-            this.logo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.logo.TabIndex = 16;
-            this.logo.TabStop = false;
-            // 
             // tbOpenCourseID
             // 
             this.tbOpenCourseID.Cursor = System.Windows.Forms.Cursors.IBeam;
@@ -177,7 +163,21 @@
             this.lbOpenCourseID.TabIndex = 74;
             this.lbOpenCourseID.Text = "Open Course ID";
             // 
-            // updateRegistration
+            // logo
+            // 
+            this.logo.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.logo.FillColor = System.Drawing.Color.Transparent;
+            this.logo.Image = global::AdminApp.Properties.Resources.icon_upadteRegistration;
+            this.logo.ImageRotate = 0F;
+            this.logo.Location = new System.Drawing.Point(7, 4);
+            this.logo.Margin = new System.Windows.Forms.Padding(4);
+            this.logo.Name = "logo";
+            this.logo.Size = new System.Drawing.Size(45, 49);
+            this.logo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.logo.TabIndex = 16;
+            this.logo.TabStop = false;
+            // 
+            // updateRegistrationForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(120F, 120F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
@@ -193,7 +193,7 @@
             this.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
-            this.Name = "updateRegistration";
+            this.Name = "updateRegistrationForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "updateRegistration";
             this.panelHeader.ResumeLayout(false);

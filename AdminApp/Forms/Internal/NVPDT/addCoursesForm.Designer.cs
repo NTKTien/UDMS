@@ -32,6 +32,7 @@
             this.lbOpenCourseID = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.panelHeader = new System.Windows.Forms.Panel();
             this.labelHeader = new System.Windows.Forms.Label();
+            this.logo = new Guna.UI2.WinForms.Guna2PictureBox();
             this.lbCourseID = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.lbLecturerID = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.lbSemester = new Guna.UI2.WinForms.Guna2HtmlLabel();
@@ -40,7 +41,6 @@
             this.guna2TextBox1 = new Guna.UI2.WinForms.Guna2TextBox();
             this.butCancel = new Guna.UI2.WinForms.Guna2Button();
             this.butSave = new Guna.UI2.WinForms.Guna2Button();
-            this.logo = new Guna.UI2.WinForms.Guna2PictureBox();
             this.tbCourseID = new Guna.UI2.WinForms.Guna2TextBox();
             this.tbLetureID = new Guna.UI2.WinForms.Guna2TextBox();
             this.panelHeader.SuspendLayout();
@@ -59,7 +59,7 @@
             this.tbOpenCourseID.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.tbOpenCourseID.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.tbOpenCourseID.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.tbOpenCourseID.Location = new System.Drawing.Point(244, 97);
+            this.tbOpenCourseID.Location = new System.Drawing.Point(244, 105);
             this.tbOpenCourseID.Margin = new System.Windows.Forms.Padding(2, 4, 2, 4);
             this.tbOpenCourseID.Name = "tbOpenCourseID";
             this.tbOpenCourseID.PlaceholderText = "";
@@ -72,7 +72,7 @@
             this.lbOpenCourseID.AutoSize = false;
             this.lbOpenCourseID.BackColor = System.Drawing.Color.Transparent;
             this.lbOpenCourseID.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbOpenCourseID.Location = new System.Drawing.Point(80, 99);
+            this.lbOpenCourseID.Location = new System.Drawing.Point(80, 107);
             this.lbOpenCourseID.Margin = new System.Windows.Forms.Padding(2);
             this.lbOpenCourseID.Name = "lbOpenCourseID";
             this.lbOpenCourseID.Size = new System.Drawing.Size(160, 30);
@@ -100,6 +100,20 @@
             this.labelHeader.Size = new System.Drawing.Size(304, 34);
             this.labelHeader.TabIndex = 24;
             this.labelHeader.Text = "ADD NEW COURSE OFFERING";
+            // 
+            // logo
+            // 
+            this.logo.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.logo.FillColor = System.Drawing.Color.Transparent;
+            this.logo.Image = global::AdminApp.Properties.Resources.icon_addCourse;
+            this.logo.ImageRotate = 0F;
+            this.logo.Location = new System.Drawing.Point(5, 3);
+            this.logo.Margin = new System.Windows.Forms.Padding(4);
+            this.logo.Name = "logo";
+            this.logo.Size = new System.Drawing.Size(73, 56);
+            this.logo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.logo.TabIndex = 16;
+            this.logo.TabStop = false;
             // 
             // lbCourseID
             // 
@@ -222,20 +236,6 @@
             this.butSave.Size = new System.Drawing.Size(120, 40);
             this.butSave.TabIndex = 66;
             this.butSave.Text = "Add";
-            // 
-            // logo
-            // 
-            this.logo.Anchor = System.Windows.Forms.AnchorStyles.Left;
-            this.logo.FillColor = System.Drawing.Color.Transparent;
-            this.logo.Image = global::AdminApp.Properties.Resources.icon_addCourse;
-            this.logo.ImageRotate = 0F;
-            this.logo.Location = new System.Drawing.Point(5, 3);
-            this.logo.Margin = new System.Windows.Forms.Padding(4);
-            this.logo.Name = "logo";
-            this.logo.Size = new System.Drawing.Size(73, 56);
-            this.logo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.logo.TabIndex = 16;
-            this.logo.TabStop = false;
             // 
             // tbCourseID
             // 
