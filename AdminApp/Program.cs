@@ -25,7 +25,7 @@ namespace AdminApp
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new GV());
+            Application.Run(new Login());
         }
     }
 }

@@ -11,6 +11,13 @@ using System.Threading.Tasks;
 using System.Web.UI.HtmlControls;
 using System.Windows.Forms;
 using AdminApp.Forms.Internal;
+using AdminApp.Forms.Internal.NVCB;
+using AdminApp.Forms.Internal.GV;
+using AdminApp.Forms.Internal.NVPDT;
+using AdminApp.Forms.Internal.NVPKT;
+using AdminApp.Forms.Internal.NVPCTSV;
+using AdminApp.Forms.Internal.NVTCHC;
+using AdminApp.Forms.Internal.TRGĐV;
 
 namespace AdminApp.Forms
 {
@@ -50,7 +57,7 @@ namespace AdminApp.Forms
                 }
                 else
                 {
-                    role = "USER"; // Mặc định nếu không có role
+                    role = "USER"; 
                 }
 
 
@@ -73,33 +80,46 @@ namespace AdminApp.Forms
 
                     if (role.Equals("SV", StringComparison.OrdinalIgnoreCase))
                     {
-                        string query = "SELECT HOTEN FROM pdb_admin.SINHVIEN WHERE MASV = :username";
-                        var dtHoten = OracleHelper.ExecuteQuery(query, new OracleParameter(":username", username));
-                        if (dtHoten.Rows.Count > 0)
-                        {
-                            GlobalInfo.FullName = dtHoten.Rows[0]["HOTEN"].ToString();
-                        }
-                        else
-                        {
-                            GlobalInfo.FullName = "";
-                        }
+                        Student s = new Student();
+                        s.Show();
                     }
-                    else
+                    else if (role.Equals("NVCB", StringComparison.OrdinalIgnoreCase))
                     {
-                        string query = "SELECT HOTEN FROM pdb_admin.NHANVIEN WHERE MANV = :username";
-                        var dtHoten = OracleHelper.ExecuteQuery(query, new OracleParameter(":username", username));
-                        if (dtHoten.Rows.Count > 0)
-                        {
-                            GlobalInfo.FullName = dtHoten.Rows[0]["HOTEN"].ToString();
-                        }
-                        else
-                        {
-                            GlobalInfo.FullName = "";
-                        }
+                        NVCB nVCB = new NVCB();
+                        nVCB.Show();
                     }
+                    else if (role.Equals("GV", StringComparison.OrdinalIgnoreCase))
+                    {
+                        GV gV = new GV();
+                        gV.Show();
+                    }
+                    else if (role.Equals("NV PDT", StringComparison.OrdinalIgnoreCase))
+                    {
+                        NVPDT nvpdt = new NVPDT();
+                        nvpdt.Show();
+                    }
+                    else if (role.Equals("NV PKT", StringComparison.OrdinalIgnoreCase))
+                    {
+                        NVPKT nvpkt = new NVPKT();
+                        nvpkt.Show();
+                    }
+                    else if (role.Equals("NV CTSV", StringComparison.OrdinalIgnoreCase))
+                    {
+                        NVPCTSV nvpctsv = new NVPCTSV();
+                        nvpctsv.Show();
+                    }
+                    else if (role.Equals("NV TCHC", StringComparison.OrdinalIgnoreCase))
+                    {
+                        NVTCHC nvtchc = new NVTCHC();
+                        nvtchc.Show();
+                    }
+                    else if (role.Equals("TRGDV", StringComparison.OrdinalIgnoreCase))
+                    {
+                        TRGDV trdv = new TRGDV();
+                        trdv.Show();
+                    }
+                    else { }
 
-                    Student s = new Student();
-                    s.Show();
                 }
 
             }

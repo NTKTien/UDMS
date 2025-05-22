@@ -17,7 +17,7 @@ namespace AdminApp.Forms.Internal
         {
             InitializeComponent();
 
-            textFullName.Text = GlobalInfo.FullName;
+            textFullName.Text = GlobalInfo.CurrentUsername;
             textRole.Text = GlobalInfo.Role;
             textLoginDate.Text = GlobalInfo.LoginTime.ToString("dd/MM/yyyy HH:mm:ss");
 
