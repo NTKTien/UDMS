@@ -16,5 +16,10 @@ namespace AdminApp.Forms.Internal.NVPKT
         {
             InitializeComponent();
         }
+
+        private void butCancel_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
     }
 }

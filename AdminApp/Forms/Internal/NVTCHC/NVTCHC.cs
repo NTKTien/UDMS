@@ -98,5 +98,13 @@ namespace AdminApp.Forms.Internal.NVTCHC
             home.Dock = DockStyle.Fill;
             panelContent.Controls.Add(home);
         }
+
+        private void butManageEmployee_Click(object sender, EventArgs e)
+        {
+            panelContent.Controls.Clear();
+            manageEmployeeUC manageEmployee = new manageEmployeeUC();
+            manageEmployee.Dock = DockStyle.Fill;
+            panelContent.Controls.Add(manageEmployee);
+        }
     }
 }

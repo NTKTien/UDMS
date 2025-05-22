@@ -7,13 +7,14 @@ using System.Drawing;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Web.UI.WebControls;
 using System.Windows.Forms;
 
 namespace AdminApp.Forms.Internal.TRGĐV
 {
-    public partial class TRGDT : Form
+    public partial class TRGDV : Form
     {
-        public TRGDT()
+        public TRGDV()
         {
             InitializeComponent();
             ButHome_Click(ButHome, EventArgs.Empty);
@@ -98,6 +99,23 @@ namespace AdminApp.Forms.Internal.TRGĐV
             homeUC home = new homeUC();
             home.Dock = DockStyle.Fill;
             panelContent.Controls.Add(home);
+        }
+
+        private void butManageEmployee_Click(object sender, EventArgs e)
+        {
+            panelContent.Controls.Clear();
+            manageEmployeeTRGDV manageEmployeeTRGDV = new manageEmployeeTRGDV();
+            manageEmployeeTRGDV.Dock = DockStyle.Fill;
+            panelContent.Controls.Add(manageEmployeeTRGDV);
+        }
+
+        private void butTechingSchedule_Click(object sender, EventArgs e)
+        {
+            panelContent.Controls.Clear();
+            teachingScheduleUC teachingScheduleUC = new teachingScheduleUC();
+            teachingScheduleUC.Dock = DockStyle.Fill;
+            panelContent.Controls.Add(teachingScheduleUC);
+
         }
     }
 }

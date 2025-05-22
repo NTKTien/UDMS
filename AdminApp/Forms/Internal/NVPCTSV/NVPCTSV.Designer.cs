@@ -38,13 +38,13 @@
             this.ButHome = new Guna.UI2.WinForms.Guna2Button();
             this.menuTransaction = new System.Windows.Forms.Timer(this.components);
             this.menuContainer = new System.Windows.Forms.FlowLayoutPanel();
+            this.butManageSV = new Guna.UI2.WinForms.Guna2Button();
             this.sidebar = new System.Windows.Forms.FlowLayoutPanel();
             this.panel1 = new System.Windows.Forms.Panel();
             this.labelHeader = new System.Windows.Forms.Label();
             this.panelHeader = new System.Windows.Forms.Panel();
             this.butExit = new Guna.UI2.WinForms.Guna2Button();
             this.logo = new Guna.UI2.WinForms.Guna2PictureBox();
-            this.butManageSV = new Guna.UI2.WinForms.Guna2Button();
             this.panel2.SuspendLayout();
             this.menuContainer.SuspendLayout();
             this.sidebar.SuspendLayout();
@@ -59,7 +59,7 @@
             this.panelContent.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panelContent.Location = new System.Drawing.Point(143, 51);
             this.panelContent.Name = "panelContent";
-            this.panelContent.Size = new System.Drawing.Size(823, 516);
+            this.panelContent.Size = new System.Drawing.Size(1036, 749);
             this.panelContent.TabIndex = 40;
             // 
             // sidebarTransaction
@@ -167,6 +167,25 @@
             this.menuContainer.Size = new System.Drawing.Size(140, 140);
             this.menuContainer.TabIndex = 16;
             // 
+            // butManageSV
+            // 
+            this.butManageSV.BackColor = System.Drawing.Color.Transparent;
+            this.butManageSV.BorderThickness = 1;
+            this.butManageSV.CheckedState.FillColor = System.Drawing.Color.Gainsboro;
+            this.butManageSV.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butManageSV.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butManageSV.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butManageSV.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butManageSV.FillColor = System.Drawing.Color.LightSeaGreen;
+            this.butManageSV.Font = new System.Drawing.Font("Segoe UI", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.butManageSV.ForeColor = System.Drawing.Color.Black;
+            this.butManageSV.Location = new System.Drawing.Point(3, 95);
+            this.butManageSV.Name = "butManageSV";
+            this.butManageSV.Size = new System.Drawing.Size(134, 40);
+            this.butManageSV.TabIndex = 4;
+            this.butManageSV.Text = "Manage students";
+            this.butManageSV.Click += new System.EventHandler(this.butManageSV_Click);
+            // 
             // sidebar
             // 
             this.sidebar.BackColor = System.Drawing.Color.SteelBlue;
@@ -177,7 +196,7 @@
             this.sidebar.Dock = System.Windows.Forms.DockStyle.Left;
             this.sidebar.Location = new System.Drawing.Point(0, 51);
             this.sidebar.Name = "sidebar";
-            this.sidebar.Size = new System.Drawing.Size(143, 516);
+            this.sidebar.Size = new System.Drawing.Size(143, 749);
             this.sidebar.TabIndex = 39;
             // 
             // panel1
@@ -207,7 +226,7 @@
             this.panelHeader.Dock = System.Windows.Forms.DockStyle.Top;
             this.panelHeader.Location = new System.Drawing.Point(0, 0);
             this.panelHeader.Name = "panelHeader";
-            this.panelHeader.Size = new System.Drawing.Size(966, 51);
+            this.panelHeader.Size = new System.Drawing.Size(1179, 51);
             this.panelHeader.TabIndex = 38;
             // 
             // butExit
@@ -223,7 +242,7 @@
             this.butExit.ForeColor = System.Drawing.Color.White;
             this.butExit.Image = global::AdminApp.Properties.Resources.ButExit;
             this.butExit.ImageSize = new System.Drawing.Size(50, 50);
-            this.butExit.Location = new System.Drawing.Point(917, -5);
+            this.butExit.Location = new System.Drawing.Point(1130, -5);
             this.butExit.Name = "butExit";
             this.butExit.Size = new System.Drawing.Size(46, 47);
             this.butExit.TabIndex = 17;
@@ -243,31 +262,12 @@
             this.logo.TabStop = false;
             this.logo.Click += new System.EventHandler(this.logo_Click);
             // 
-            // butManageSV
-            // 
-            this.butManageSV.BackColor = System.Drawing.Color.Transparent;
-            this.butManageSV.BorderThickness = 1;
-            this.butManageSV.CheckedState.FillColor = System.Drawing.Color.Gainsboro;
-            this.butManageSV.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.butManageSV.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.butManageSV.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.butManageSV.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.butManageSV.FillColor = System.Drawing.Color.LightSeaGreen;
-            this.butManageSV.Font = new System.Drawing.Font("Segoe UI", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.butManageSV.ForeColor = System.Drawing.Color.Black;
-            this.butManageSV.Location = new System.Drawing.Point(3, 95);
-            this.butManageSV.Name = "butManageSV";
-            this.butManageSV.Size = new System.Drawing.Size(134, 40);
-            this.butManageSV.TabIndex = 4;
-            this.butManageSV.Text = "Manage students";
-            this.butManageSV.Click += new System.EventHandler(this.butProfile_Click);
-            // 
             // NVPCTSV
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.LightBlue;
-            this.ClientSize = new System.Drawing.Size(966, 567);
+            this.ClientSize = new System.Drawing.Size(1179, 800);
             this.Controls.Add(this.panelContent);
             this.Controls.Add(this.sidebar);
             this.Controls.Add(this.panelHeader);

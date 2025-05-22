@@ -166,7 +166,7 @@
             this.sidebar.Dock = System.Windows.Forms.DockStyle.Left;
             this.sidebar.Location = new System.Drawing.Point(0, 51);
             this.sidebar.Name = "sidebar";
-            this.sidebar.Size = new System.Drawing.Size(143, 516);
+            this.sidebar.Size = new System.Drawing.Size(143, 749);
             this.sidebar.TabIndex = 36;
             // 
             // panel1
@@ -196,7 +196,7 @@
             this.panelHeader.Dock = System.Windows.Forms.DockStyle.Top;
             this.panelHeader.Location = new System.Drawing.Point(0, 0);
             this.panelHeader.Name = "panelHeader";
-            this.panelHeader.Size = new System.Drawing.Size(966, 51);
+            this.panelHeader.Size = new System.Drawing.Size(1179, 51);
             this.panelHeader.TabIndex = 35;
             // 
             // butExit
@@ -212,7 +212,7 @@
             this.butExit.ForeColor = System.Drawing.Color.White;
             this.butExit.Image = global::AdminApp.Properties.Resources.ButExit;
             this.butExit.ImageSize = new System.Drawing.Size(50, 50);
-            this.butExit.Location = new System.Drawing.Point(917, -5);
+            this.butExit.Location = new System.Drawing.Point(1130, -5);
             this.butExit.Name = "butExit";
             this.butExit.Size = new System.Drawing.Size(46, 47);
             this.butExit.TabIndex = 17;
@@ -238,7 +238,7 @@
             this.panelContent.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panelContent.Location = new System.Drawing.Point(143, 51);
             this.panelContent.Name = "panelContent";
-            this.panelContent.Size = new System.Drawing.Size(823, 516);
+            this.panelContent.Size = new System.Drawing.Size(1036, 749);
             this.panelContent.TabIndex = 37;
             // 
             // NVCB
@@ -246,13 +246,13 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 17F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.LightBlue;
-            this.ClientSize = new System.Drawing.Size(966, 567);
+            this.ClientSize = new System.Drawing.Size(1179, 800);
             this.Controls.Add(this.panelContent);
             this.Controls.Add(this.sidebar);
             this.Controls.Add(this.panelHeader);
             this.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "NVCB";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "NVCB";

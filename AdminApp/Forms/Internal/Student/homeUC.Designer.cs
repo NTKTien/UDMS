@@ -47,7 +47,7 @@
             this.homeImg.Image = global::AdminApp.Properties.Resources.HomePagePH2;
             this.homeImg.Location = new System.Drawing.Point(0, 0);
             this.homeImg.Name = "homeImg";
-            this.homeImg.Size = new System.Drawing.Size(823, 516);
+            this.homeImg.Size = new System.Drawing.Size(1036, 749);
             this.homeImg.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.homeImg.TabIndex = 1;
             this.homeImg.TabStop = false;
@@ -74,7 +74,7 @@
             this.tableLayoutPanel1.Name = "tableLayoutPanel1";
             this.tableLayoutPanel1.RowCount = 1;
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
-            this.tableLayoutPanel1.Size = new System.Drawing.Size(719, 37);
+            this.tableLayoutPanel1.Size = new System.Drawing.Size(932, 37);
             this.tableLayoutPanel1.TabIndex = 37;
             // 
             // labelRole
@@ -82,9 +82,9 @@
             this.labelRole.BackColor = System.Drawing.Color.Transparent;
             this.labelRole.Dock = System.Windows.Forms.DockStyle.Fill;
             this.labelRole.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelRole.Location = new System.Drawing.Point(282, 0);
+            this.labelRole.Location = new System.Drawing.Point(366, 0);
             this.labelRole.Name = "labelRole";
-            this.labelRole.Size = new System.Drawing.Size(51, 37);
+            this.labelRole.Size = new System.Drawing.Size(68, 37);
             this.labelRole.TabIndex = 31;
             this.labelRole.Text = "Role: ";
             this.labelRole.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -103,13 +103,13 @@
             this.textLoginDate.Font = new System.Drawing.Font("Segoe UI", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textLoginDate.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
             this.textLoginDate.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.textLoginDate.Location = new System.Drawing.Point(533, 4);
+            this.textLoginDate.Location = new System.Drawing.Point(691, 4);
             this.textLoginDate.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.textLoginDate.Name = "textLoginDate";
             this.textLoginDate.PlaceholderText = "";
             this.textLoginDate.ReadOnly = true;
             this.textLoginDate.SelectedText = "";
-            this.textLoginDate.Size = new System.Drawing.Size(183, 29);
+            this.textLoginDate.Size = new System.Drawing.Size(238, 29);
             this.textLoginDate.TabIndex = 33;
             this.textLoginDate.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             // 
@@ -127,13 +127,13 @@
             this.textRole.Font = new System.Drawing.Font("Segoe UI", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textRole.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
             this.textRole.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.textRole.Location = new System.Drawing.Point(339, 4);
+            this.textRole.Location = new System.Drawing.Point(440, 4);
             this.textRole.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.textRole.Name = "textRole";
             this.textRole.PlaceholderText = "";
             this.textRole.ReadOnly = true;
             this.textRole.SelectedText = "";
-            this.textRole.Size = new System.Drawing.Size(83, 29);
+            this.textRole.Size = new System.Drawing.Size(109, 29);
             this.textRole.TabIndex = 34;
             this.textRole.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             // 
@@ -145,7 +145,7 @@
             this.labelWelcome.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
             this.labelWelcome.Location = new System.Drawing.Point(3, 0);
             this.labelWelcome.Name = "labelWelcome";
-            this.labelWelcome.Size = new System.Drawing.Size(92, 37);
+            this.labelWelcome.Size = new System.Drawing.Size(122, 37);
             this.labelWelcome.TabIndex = 32;
             this.labelWelcome.Text = "Wellcome: ";
             this.labelWelcome.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -154,9 +154,9 @@
             // 
             this.labelLoginDate.Dock = System.Windows.Forms.DockStyle.Fill;
             this.labelLoginDate.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelLoginDate.Location = new System.Drawing.Point(428, 0);
+            this.labelLoginDate.Location = new System.Drawing.Point(555, 0);
             this.labelLoginDate.Name = "labelLoginDate";
-            this.labelLoginDate.Size = new System.Drawing.Size(99, 37);
+            this.labelLoginDate.Size = new System.Drawing.Size(130, 37);
             this.labelLoginDate.TabIndex = 30;
             this.labelLoginDate.Text = "Login Date: ";
             this.labelLoginDate.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -175,13 +175,13 @@
             this.textFullName.Font = new System.Drawing.Font("Segoe UI", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textFullName.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(64)))), ((int)(((byte)(64)))));
             this.textFullName.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.textFullName.Location = new System.Drawing.Point(101, 4);
+            this.textFullName.Location = new System.Drawing.Point(131, 4);
             this.textFullName.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.textFullName.Name = "textFullName";
             this.textFullName.PlaceholderText = "";
             this.textFullName.ReadOnly = true;
             this.textFullName.SelectedText = "";
-            this.textFullName.Size = new System.Drawing.Size(175, 29);
+            this.textFullName.Size = new System.Drawing.Size(229, 29);
             this.textFullName.TabIndex = 35;
             this.textFullName.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             // 
@@ -195,7 +195,7 @@
             this.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "homeUC";
-            this.Size = new System.Drawing.Size(823, 516);
+            this.Size = new System.Drawing.Size(1036, 749);
             ((System.ComponentModel.ISupportInitialize)(this.homeImg)).EndInit();
             this.tableLayoutPanel1.ResumeLayout(false);
             this.ResumeLayout(false);

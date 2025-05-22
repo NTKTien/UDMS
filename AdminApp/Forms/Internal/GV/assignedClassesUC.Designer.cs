@@ -46,7 +46,10 @@
             this.labelHeader = new System.Windows.Forms.Label();
             this.dataGridViewImageColumn1 = new System.Windows.Forms.DataGridViewImageColumn();
             this.butViewScore = new Guna.UI2.WinForms.Guna2Button();
+            this.guna2PictureBox1 = new Guna.UI2.WinForms.Guna2PictureBox();
+            this.textSearch = new Guna.UI2.WinForms.Guna2TextBox();
             ((System.ComponentModel.ISupportInitialize)(this.dgvAssignedClasses)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
             // dgvAssignedClasses
@@ -88,7 +91,7 @@
             dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
             this.dgvAssignedClasses.DefaultCellStyle = dataGridViewCellStyle3;
             this.dgvAssignedClasses.GridColor = System.Drawing.Color.Black;
-            this.dgvAssignedClasses.Location = new System.Drawing.Point(11, 51);
+            this.dgvAssignedClasses.Location = new System.Drawing.Point(36, 94);
             this.dgvAssignedClasses.Margin = new System.Windows.Forms.Padding(2);
             this.dgvAssignedClasses.Name = "dgvAssignedClasses";
             this.dgvAssignedClasses.ReadOnly = true;
@@ -97,7 +100,7 @@
             this.dgvAssignedClasses.RowHeadersWidth = 51;
             this.dgvAssignedClasses.RowTemplate.Height = 24;
             this.dgvAssignedClasses.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
-            this.dgvAssignedClasses.Size = new System.Drawing.Size(798, 407);
+            this.dgvAssignedClasses.Size = new System.Drawing.Size(970, 567);
             this.dgvAssignedClasses.TabIndex = 31;
             this.dgvAssignedClasses.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.White;
             this.dgvAssignedClasses.ThemeStyle.AlternatingRowsStyle.Font = null;
@@ -124,12 +127,12 @@
             // No
             // 
             this.No.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
-            this.No.FillWeight = 40F;
+            this.No.FillWeight = 70F;
             this.No.HeaderText = "No";
-            this.No.MinimumWidth = 40;
+            this.No.MinimumWidth = 70;
             this.No.Name = "No";
             this.No.ReadOnly = true;
-            this.No.Width = 40;
+            this.No.Width = 70;
             // 
             // subOpenID
             // 
@@ -145,10 +148,12 @@
             // classesID
             // 
             this.classesID.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
+            this.classesID.FillWeight = 120F;
             this.classesID.HeaderText = "Class ID";
-            this.classesID.MinimumWidth = 100;
+            this.classesID.MinimumWidth = 120;
             this.classesID.Name = "classesID";
             this.classesID.ReadOnly = true;
+            this.classesID.Width = 120;
             // 
             // ClassName
             // 
@@ -172,46 +177,46 @@
             // theoryHours
             // 
             this.theoryHours.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
+            this.theoryHours.FillWeight = 150F;
             this.theoryHours.HeaderText = "Theory Hours";
-            this.theoryHours.MinimumWidth = 100;
+            this.theoryHours.MinimumWidth = 150;
             this.theoryHours.Name = "theoryHours";
             this.theoryHours.ReadOnly = true;
+            this.theoryHours.Width = 150;
             // 
             // practiceHours
             // 
             this.practiceHours.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
+            this.practiceHours.FillWeight = 150F;
             this.practiceHours.HeaderText = "Practice Hours";
-            this.practiceHours.MinimumWidth = 100;
+            this.practiceHours.MinimumWidth = 150;
             this.practiceHours.Name = "practiceHours";
             this.practiceHours.ReadOnly = true;
+            this.practiceHours.Width = 150;
             // 
             // Semester
             // 
             this.Semester.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
-            this.Semester.FillWeight = 70F;
             this.Semester.HeaderText = "Semester";
-            this.Semester.MinimumWidth = 70;
+            this.Semester.MinimumWidth = 100;
             this.Semester.Name = "Semester";
             this.Semester.ReadOnly = true;
-            this.Semester.Width = 70;
             // 
             // Year
             // 
             this.Year.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
-            this.Year.FillWeight = 70F;
             this.Year.HeaderText = "Year";
-            this.Year.MinimumWidth = 70;
+            this.Year.MinimumWidth = 100;
             this.Year.Name = "Year";
             this.Year.ReadOnly = true;
-            this.Year.Width = 70;
             // 
             // labelHeader
             // 
-            this.labelHeader.Font = new System.Drawing.Font("Segoe UI", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelHeader.Location = new System.Drawing.Point(264, 11);
+            this.labelHeader.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelHeader.Location = new System.Drawing.Point(384, 29);
             this.labelHeader.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.labelHeader.Name = "labelHeader";
-            this.labelHeader.Size = new System.Drawing.Size(284, 26);
+            this.labelHeader.Size = new System.Drawing.Size(302, 32);
             this.labelHeader.TabIndex = 30;
             this.labelHeader.Text = "LIST OF ASSIGNED CLASSES";
             // 
@@ -242,7 +247,7 @@
             this.butViewScore.FillColor = System.Drawing.Color.LimeGreen;
             this.butViewScore.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butViewScore.ForeColor = System.Drawing.Color.Black;
-            this.butViewScore.Location = new System.Drawing.Point(700, 469);
+            this.butViewScore.Location = new System.Drawing.Point(875, 685);
             this.butViewScore.Margin = new System.Windows.Forms.Padding(2);
             this.butViewScore.Name = "butViewScore";
             this.butViewScore.Size = new System.Drawing.Size(109, 32);
@@ -250,19 +255,54 @@
             this.butViewScore.Text = "View Score";
             this.butViewScore.Click += new System.EventHandler(this.butViewScore_Click);
             // 
+            // guna2PictureBox1
+            // 
+            this.guna2PictureBox1.BackColor = System.Drawing.Color.White;
+            this.guna2PictureBox1.Image = global::AdminApp.Properties.Resources.search_icon;
+            this.guna2PictureBox1.ImageRotate = 0F;
+            this.guna2PictureBox1.Location = new System.Drawing.Point(974, 58);
+            this.guna2PictureBox1.Margin = new System.Windows.Forms.Padding(2);
+            this.guna2PictureBox1.Name = "guna2PictureBox1";
+            this.guna2PictureBox1.Size = new System.Drawing.Size(31, 29);
+            this.guna2PictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.guna2PictureBox1.TabIndex = 50;
+            this.guna2PictureBox1.TabStop = false;
+            // 
+            // textSearch
+            // 
+            this.textSearch.Cursor = System.Windows.Forms.Cursors.IBeam;
+            this.textSearch.DefaultText = "";
+            this.textSearch.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
+            this.textSearch.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
+            this.textSearch.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.textSearch.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.textSearch.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.textSearch.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.textSearch.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.textSearch.Location = new System.Drawing.Point(774, 56);
+            this.textSearch.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
+            this.textSearch.Name = "textSearch";
+            this.textSearch.PlaceholderText = "";
+            this.textSearch.SelectedText = "";
+            this.textSearch.Size = new System.Drawing.Size(232, 31);
+            this.textSearch.TabIndex = 49;
+            // 
             // assignedClassesUC
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.LightBlue;
+            this.Controls.Add(this.guna2PictureBox1);
+            this.Controls.Add(this.textSearch);
             this.Controls.Add(this.butViewScore);
             this.Controls.Add(this.dgvAssignedClasses);
             this.Controls.Add(this.labelHeader);
             this.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "assignedClassesUC";
-            this.Size = new System.Drawing.Size(823, 516);
+            this.Size = new System.Drawing.Size(1036, 749);
             ((System.ComponentModel.ISupportInitialize)(this.dgvAssignedClasses)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -271,6 +311,8 @@
 
         private Guna.UI2.WinForms.Guna2DataGridView dgvAssignedClasses;
         private System.Windows.Forms.Label labelHeader;
+        private System.Windows.Forms.DataGridViewImageColumn dataGridViewImageColumn1;
+        private Guna.UI2.WinForms.Guna2Button butViewScore;
         private System.Windows.Forms.DataGridViewTextBoxColumn No;
         private System.Windows.Forms.DataGridViewTextBoxColumn subOpenID;
         private System.Windows.Forms.DataGridViewTextBoxColumn classesID;
@@ -280,7 +322,7 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn practiceHours;
         private System.Windows.Forms.DataGridViewTextBoxColumn Semester;
         private System.Windows.Forms.DataGridViewTextBoxColumn Year;
-        private System.Windows.Forms.DataGridViewImageColumn dataGridViewImageColumn1;
-        private Guna.UI2.WinForms.Guna2Button butViewScore;
+        private Guna.UI2.WinForms.Guna2PictureBox guna2PictureBox1;
+        private Guna.UI2.WinForms.Guna2TextBox textSearch;
     }
 }

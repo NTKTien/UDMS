@@ -1,6 +1,6 @@
 ﻿namespace AdminApp.Forms.Internal.TRGĐV
 {
-    partial class TRGDT
+    partial class TRGDV
     {
         /// <summary>
         /// Required designer variable.
@@ -44,6 +44,8 @@
             this.panelHeader = new System.Windows.Forms.Panel();
             this.butExit = new Guna.UI2.WinForms.Guna2Button();
             this.logo = new Guna.UI2.WinForms.Guna2PictureBox();
+            this.butManageEmployee = new Guna.UI2.WinForms.Guna2Button();
+            this.butTechingSchedule = new Guna.UI2.WinForms.Guna2Button();
             this.panel2.SuspendLayout();
             this.menuContainer.SuspendLayout();
             this.sidebar.SuspendLayout();
@@ -58,7 +60,7 @@
             this.panelContent.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panelContent.Location = new System.Drawing.Point(143, 51);
             this.panelContent.Name = "panelContent";
-            this.panelContent.Size = new System.Drawing.Size(823, 516);
+            this.panelContent.Size = new System.Drawing.Size(1036, 749);
             this.panelContent.TabIndex = 40;
             // 
             // sidebarTransaction
@@ -160,9 +162,11 @@
             this.menuContainer.BackColor = System.Drawing.Color.LightSeaGreen;
             this.menuContainer.Controls.Add(this.menu);
             this.menuContainer.Controls.Add(this.butProfile);
+            this.menuContainer.Controls.Add(this.butManageEmployee);
+            this.menuContainer.Controls.Add(this.butTechingSchedule);
             this.menuContainer.Location = new System.Drawing.Point(3, 52);
             this.menuContainer.Name = "menuContainer";
-            this.menuContainer.Size = new System.Drawing.Size(140, 96);
+            this.menuContainer.Size = new System.Drawing.Size(140, 186);
             this.menuContainer.TabIndex = 16;
             // 
             // sidebar
@@ -175,14 +179,14 @@
             this.sidebar.Dock = System.Windows.Forms.DockStyle.Left;
             this.sidebar.Location = new System.Drawing.Point(0, 51);
             this.sidebar.Name = "sidebar";
-            this.sidebar.Size = new System.Drawing.Size(143, 516);
+            this.sidebar.Size = new System.Drawing.Size(143, 749);
             this.sidebar.TabIndex = 39;
             // 
             // panel1
             // 
             this.panel1.BackColor = System.Drawing.Color.LightSeaGreen;
             this.panel1.Controls.Add(this.butLogout);
-            this.panel1.Location = new System.Drawing.Point(3, 154);
+            this.panel1.Location = new System.Drawing.Point(3, 244);
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(140, 43);
             this.panel1.TabIndex = 17;
@@ -205,7 +209,7 @@
             this.panelHeader.Dock = System.Windows.Forms.DockStyle.Top;
             this.panelHeader.Location = new System.Drawing.Point(0, 0);
             this.panelHeader.Name = "panelHeader";
-            this.panelHeader.Size = new System.Drawing.Size(966, 51);
+            this.panelHeader.Size = new System.Drawing.Size(1179, 51);
             this.panelHeader.TabIndex = 38;
             // 
             // butExit
@@ -221,7 +225,7 @@
             this.butExit.ForeColor = System.Drawing.Color.White;
             this.butExit.Image = global::AdminApp.Properties.Resources.ButExit;
             this.butExit.ImageSize = new System.Drawing.Size(50, 50);
-            this.butExit.Location = new System.Drawing.Point(917, -5);
+            this.butExit.Location = new System.Drawing.Point(1130, -5);
             this.butExit.Name = "butExit";
             this.butExit.Size = new System.Drawing.Size(46, 47);
             this.butExit.TabIndex = 17;
@@ -241,19 +245,57 @@
             this.logo.TabStop = false;
             this.logo.Click += new System.EventHandler(this.logo_Click);
             // 
-            // TRGDT
+            // butManageEmployee
+            // 
+            this.butManageEmployee.BackColor = System.Drawing.Color.Transparent;
+            this.butManageEmployee.BorderThickness = 1;
+            this.butManageEmployee.CheckedState.FillColor = System.Drawing.Color.Gainsboro;
+            this.butManageEmployee.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butManageEmployee.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butManageEmployee.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butManageEmployee.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butManageEmployee.FillColor = System.Drawing.Color.LightSeaGreen;
+            this.butManageEmployee.Font = new System.Drawing.Font("Segoe UI", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.butManageEmployee.ForeColor = System.Drawing.Color.Black;
+            this.butManageEmployee.Location = new System.Drawing.Point(3, 95);
+            this.butManageEmployee.Name = "butManageEmployee";
+            this.butManageEmployee.Size = new System.Drawing.Size(134, 40);
+            this.butManageEmployee.TabIndex = 4;
+            this.butManageEmployee.Text = "Manage employee";
+            this.butManageEmployee.Click += new System.EventHandler(this.butManageEmployee_Click);
+            // 
+            // butTechingSchedule
+            // 
+            this.butTechingSchedule.BackColor = System.Drawing.Color.Transparent;
+            this.butTechingSchedule.BorderThickness = 1;
+            this.butTechingSchedule.CheckedState.FillColor = System.Drawing.Color.Gainsboro;
+            this.butTechingSchedule.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butTechingSchedule.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butTechingSchedule.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butTechingSchedule.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butTechingSchedule.FillColor = System.Drawing.Color.LightSeaGreen;
+            this.butTechingSchedule.Font = new System.Drawing.Font("Segoe UI", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.butTechingSchedule.ForeColor = System.Drawing.Color.Black;
+            this.butTechingSchedule.Location = new System.Drawing.Point(3, 141);
+            this.butTechingSchedule.Name = "butTechingSchedule";
+            this.butTechingSchedule.Size = new System.Drawing.Size(134, 40);
+            this.butTechingSchedule.TabIndex = 4;
+            this.butTechingSchedule.Text = "Teaching schedule";
+            this.butTechingSchedule.Click += new System.EventHandler(this.butTechingSchedule_Click);
+            // 
+            // TRGDV
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.LightBlue;
-            this.ClientSize = new System.Drawing.Size(966, 567);
+            this.ClientSize = new System.Drawing.Size(1179, 800);
             this.Controls.Add(this.panelContent);
             this.Controls.Add(this.sidebar);
             this.Controls.Add(this.panelHeader);
             this.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
-            this.Name = "TRGDT";
+            this.Margin = new System.Windows.Forms.Padding(4);
+            this.Name = "TRGDV";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "TRGDT";
             this.panel2.ResumeLayout(false);
@@ -283,5 +325,7 @@
         private System.Windows.Forms.Panel panelHeader;
         private Guna.UI2.WinForms.Guna2Button butExit;
         private Guna.UI2.WinForms.Guna2PictureBox logo;
+        private Guna.UI2.WinForms.Guna2Button butManageEmployee;
+        private Guna.UI2.WinForms.Guna2Button butTechingSchedule;
     }
 }

@@ -101,8 +101,10 @@ namespace AdminApp.Forms.Internal.NVPDT
 
         private void buSetStatus_Click(object sender, EventArgs e)
         {
-            this.buSetStatus.Click += new System.EventHandler(this.buSetStatus_Click);
-
+            panelContent.Controls.Clear();
+            updateStatus updateStatus = new updateStatus();
+            updateStatus.Dock = DockStyle.Fill;
+            panelContent.Controls.Add(updateStatus);
         }
 
         private void butManageCourses_Click(object sender, EventArgs e)

@@ -10,11 +10,16 @@ using System.Windows.Forms;
 
 namespace AdminApp.Forms.Internal.NVTCHC
 {
-    public partial class addEmployeeForm : Form
+    public partial class updateEmployeeForm : Form
     {
-        public addEmployeeForm()
+        public updateEmployeeForm()
         {
             InitializeComponent();
+        }
+
+        private void butCancel_Click(object sender, EventArgs e)
+        {
+            this.Close();
         }
     }
 }

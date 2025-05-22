@@ -311,6 +311,24 @@
     <Compile Include="Forms\Internal\NVPKT\updateScoreForm.Designer.cs">
       <DependentUpon>updateScoreForm.cs</DependentUpon>
     </Compile>
+    <Compile Include="Forms\Internal\NVTCHC\updateEmployeeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\NVTCHC\updateEmployeeForm.Designer.cs">
+      <DependentUpon>updateEmployeeForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Internal\NVTCHC\addEmployeeForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\NVTCHC\addEmployeeForm.Designer.cs">
+      <DependentUpon>addEmployeeForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Internal\NVTCHC\manageEmployeeUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\NVTCHC\manageEmployeeUC.Designer.cs">
+      <DependentUpon>manageEmployeeUC.cs</DependentUpon>
+    </Compile>
     <Compile Include="Forms\Internal\NVTCHC\NVTCHC.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -347,11 +365,23 @@
     <Compile Include="Forms\Internal\Student\Student.Designer.cs">
       <DependentUpon>Student.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\Internal\TRGĐV\TRGDT.cs">
+    <Compile Include="Forms\Internal\TRGĐV\manageEmployeeTRGDV.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\TRGĐV\manageEmployeeTRGDV.Designer.cs">
+      <DependentUpon>manageEmployeeTRGDV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Internal\TRGĐV\techingScheduleUC.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Forms\Internal\TRGĐV\techingScheduleUC.Designer.cs">
+      <DependentUpon>techingScheduleUC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\Internal\TRGĐV\TRGDV.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\Internal\TRGĐV\TRGDT.Designer.cs">
-      <DependentUpon>TRGDT.cs</DependentUpon>
+    <Compile Include="Forms\Internal\TRGĐV\TRGDV.Designer.cs">
+      <DependentUpon>TRGDV.cs</DependentUpon>
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
@@ -473,6 +503,15 @@
     <EmbeddedResource Include="Forms\Internal\NVPKT\updateScoreForm.resx">
       <DependentUpon>updateScoreForm.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\NVTCHC\updateEmployeeForm.resx">
+      <DependentUpon>updateEmployeeForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\NVTCHC\addEmployeeForm.resx">
+      <DependentUpon>addEmployeeForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\NVTCHC\manageEmployeeUC.resx">
+      <DependentUpon>manageEmployeeUC.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Forms\Internal\NVTCHC\NVTCHC.resx">
       <DependentUpon>NVTCHC.cs</DependentUpon>
     </EmbeddedResource>
@@ -491,8 +530,14 @@
     <EmbeddedResource Include="Forms\Internal\Student\Student.resx">
       <DependentUpon>Student.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\Internal\TRGĐV\TRGDT.resx">
-      <DependentUpon>TRGDT.cs</DependentUpon>
+    <EmbeddedResource Include="Forms\Internal\TRGĐV\manageEmployeeTRGDV.resx">
+      <DependentUpon>manageEmployeeTRGDV.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\TRGĐV\techingScheduleUC.resx">
+      <DependentUpon>techingScheduleUC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\Internal\TRGĐV\TRGDV.resx">
+      <DependentUpon>TRGDV.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>

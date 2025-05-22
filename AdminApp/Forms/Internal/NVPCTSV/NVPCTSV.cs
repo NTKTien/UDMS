@@ -98,5 +98,13 @@ namespace AdminApp.Forms.Internal.NVPCTSV
             home.Dock = DockStyle.Fill;
             panelContent.Controls.Add(home);
         }
+
+        private void butManageSV_Click(object sender, EventArgs e)
+        {
+            panelContent.Controls.Clear();
+            manageStudentSUC manageStudentSUC = new manageStudentSUC();
+            manageStudentSUC.Dock = DockStyle.Fill;
+            panelContent.Controls.Add(manageStudentSUC);
+        }
     }
 }
