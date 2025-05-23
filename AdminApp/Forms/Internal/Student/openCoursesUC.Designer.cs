@@ -31,7 +31,8 @@
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
-            this.labelHeader = new System.Windows.Forms.Label();
+            this.guna2PictureBox1 = new Guna.UI2.WinForms.Guna2PictureBox();
+            this.textSearch = new Guna.UI2.WinForms.Guna2TextBox();
             this.dgvOpenCourse = new Guna.UI2.WinForms.Guna2DataGridView();
             this.No = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.subOpenID = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -42,22 +43,43 @@
             this.practiceHours = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Semester = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Year = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.labelHeader = new System.Windows.Forms.Label();
             this.butAddUser = new Guna.UI2.WinForms.Guna2Button();
-            this.guna2PictureBox1 = new Guna.UI2.WinForms.Guna2PictureBox();
-            this.textSearch = new Guna.UI2.WinForms.Guna2TextBox();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvOpenCourse)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvOpenCourse)).BeginInit();
             this.SuspendLayout();
             // 
-            // labelHeader
+            // guna2PictureBox1
             // 
-            this.labelHeader.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelHeader.Location = new System.Drawing.Point(378, 18);
-            this.labelHeader.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.labelHeader.Name = "labelHeader";
-            this.labelHeader.Size = new System.Drawing.Size(257, 37);
-            this.labelHeader.TabIndex = 26;
-            this.labelHeader.Text = "LIST OF OPEN COURSES";
+            this.guna2PictureBox1.BackColor = System.Drawing.Color.White;
+            this.guna2PictureBox1.Image = global::AdminApp.Properties.Resources.search_icon;
+            this.guna2PictureBox1.ImageRotate = 0F;
+            this.guna2PictureBox1.Location = new System.Drawing.Point(834, 61);
+            this.guna2PictureBox1.Margin = new System.Windows.Forms.Padding(2);
+            this.guna2PictureBox1.Name = "guna2PictureBox1";
+            this.guna2PictureBox1.Size = new System.Drawing.Size(31, 29);
+            this.guna2PictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.guna2PictureBox1.TabIndex = 55;
+            this.guna2PictureBox1.TabStop = false;
+            // 
+            // textSearch
+            // 
+            this.textSearch.Cursor = System.Windows.Forms.Cursors.IBeam;
+            this.textSearch.DefaultText = "";
+            this.textSearch.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
+            this.textSearch.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
+            this.textSearch.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.textSearch.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.textSearch.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.textSearch.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.textSearch.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.textSearch.Location = new System.Drawing.Point(634, 59);
+            this.textSearch.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
+            this.textSearch.Name = "textSearch";
+            this.textSearch.PlaceholderText = "Search here";
+            this.textSearch.SelectedText = "";
+            this.textSearch.Size = new System.Drawing.Size(232, 31);
+            this.textSearch.TabIndex = 54;
             // 
             // dgvOpenCourse
             // 
@@ -98,7 +120,7 @@
             dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
             this.dgvOpenCourse.DefaultCellStyle = dataGridViewCellStyle3;
             this.dgvOpenCourse.GridColor = System.Drawing.Color.Black;
-            this.dgvOpenCourse.Location = new System.Drawing.Point(38, 83);
+            this.dgvOpenCourse.Location = new System.Drawing.Point(23, 98);
             this.dgvOpenCourse.Margin = new System.Windows.Forms.Padding(2);
             this.dgvOpenCourse.Name = "dgvOpenCourse";
             this.dgvOpenCourse.ReadOnly = true;
@@ -106,9 +128,8 @@
             this.dgvOpenCourse.RowHeadersVisible = false;
             this.dgvOpenCourse.RowHeadersWidth = 51;
             this.dgvOpenCourse.RowTemplate.Height = 24;
-            this.dgvOpenCourse.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
-            this.dgvOpenCourse.Size = new System.Drawing.Size(962, 570);
-            this.dgvOpenCourse.TabIndex = 27;
+            this.dgvOpenCourse.Size = new System.Drawing.Size(843, 384);
+            this.dgvOpenCourse.TabIndex = 52;
             this.dgvOpenCourse.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.White;
             this.dgvOpenCourse.ThemeStyle.AlternatingRowsStyle.Font = null;
             this.dgvOpenCourse.ThemeStyle.AlternatingRowsStyle.ForeColor = System.Drawing.Color.Empty;
@@ -219,6 +240,16 @@
             this.Year.ReadOnly = true;
             this.Year.Width = 90;
             // 
+            // labelHeader
+            // 
+            this.labelHeader.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelHeader.Location = new System.Drawing.Point(327, 11);
+            this.labelHeader.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.labelHeader.Name = "labelHeader";
+            this.labelHeader.Size = new System.Drawing.Size(257, 37);
+            this.labelHeader.TabIndex = 51;
+            this.labelHeader.Text = "LIST OF OPEN COURSES";
+            // 
             // butAddUser
             // 
             this.butAddUser.BorderColor = System.Drawing.Color.WhiteSmoke;
@@ -231,44 +262,13 @@
             this.butAddUser.FillColor = System.Drawing.Color.LimeGreen;
             this.butAddUser.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butAddUser.ForeColor = System.Drawing.Color.Black;
-            this.butAddUser.Location = new System.Drawing.Point(904, 669);
+            this.butAddUser.Location = new System.Drawing.Point(769, 496);
             this.butAddUser.Margin = new System.Windows.Forms.Padding(2);
             this.butAddUser.Name = "butAddUser";
             this.butAddUser.Size = new System.Drawing.Size(96, 32);
-            this.butAddUser.TabIndex = 28;
+            this.butAddUser.TabIndex = 53;
             this.butAddUser.Text = "Register";
-            // 
-            // guna2PictureBox1
-            // 
-            this.guna2PictureBox1.BackColor = System.Drawing.Color.White;
-            this.guna2PictureBox1.Image = global::AdminApp.Properties.Resources.search_icon;
-            this.guna2PictureBox1.ImageRotate = 0F;
-            this.guna2PictureBox1.Location = new System.Drawing.Point(968, 47);
-            this.guna2PictureBox1.Margin = new System.Windows.Forms.Padding(2);
-            this.guna2PictureBox1.Name = "guna2PictureBox1";
-            this.guna2PictureBox1.Size = new System.Drawing.Size(31, 29);
-            this.guna2PictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.guna2PictureBox1.TabIndex = 50;
-            this.guna2PictureBox1.TabStop = false;
-            // 
-            // textSearch
-            // 
-            this.textSearch.Cursor = System.Windows.Forms.Cursors.IBeam;
-            this.textSearch.DefaultText = "";
-            this.textSearch.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
-            this.textSearch.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
-            this.textSearch.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.textSearch.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.textSearch.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.textSearch.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.textSearch.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.textSearch.Location = new System.Drawing.Point(768, 45);
-            this.textSearch.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
-            this.textSearch.Name = "textSearch";
-            this.textSearch.PlaceholderText = "";
-            this.textSearch.SelectedText = "";
-            this.textSearch.Size = new System.Drawing.Size(232, 31);
-            this.textSearch.TabIndex = 49;
+            this.butAddUser.Click += new System.EventHandler(this.butAddUser_Click);
             // 
             // openCoursesUC
             // 
@@ -277,23 +277,23 @@
             this.BackColor = System.Drawing.Color.LightBlue;
             this.Controls.Add(this.guna2PictureBox1);
             this.Controls.Add(this.textSearch);
-            this.Controls.Add(this.butAddUser);
             this.Controls.Add(this.dgvOpenCourse);
             this.Controls.Add(this.labelHeader);
+            this.Controls.Add(this.butAddUser);
             this.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Name = "openCoursesUC";
-            this.Size = new System.Drawing.Size(1036, 749);
-            ((System.ComponentModel.ISupportInitialize)(this.dgvOpenCourse)).EndInit();
+            this.Size = new System.Drawing.Size(895, 544);
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvOpenCourse)).EndInit();
             this.ResumeLayout(false);
 
         }
 
         #endregion
 
-        private System.Windows.Forms.Label labelHeader;
+        private Guna.UI2.WinForms.Guna2PictureBox guna2PictureBox1;
+        private Guna.UI2.WinForms.Guna2TextBox textSearch;
         private Guna.UI2.WinForms.Guna2DataGridView dgvOpenCourse;
-        private Guna.UI2.WinForms.Guna2Button butAddUser;
         private System.Windows.Forms.DataGridViewTextBoxColumn No;
         private System.Windows.Forms.DataGridViewTextBoxColumn subOpenID;
         private System.Windows.Forms.DataGridViewTextBoxColumn courseID;
@@ -303,7 +303,7 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn practiceHours;
         private System.Windows.Forms.DataGridViewTextBoxColumn Semester;
         private System.Windows.Forms.DataGridViewTextBoxColumn Year;
-        private Guna.UI2.WinForms.Guna2PictureBox guna2PictureBox1;
-        private Guna.UI2.WinForms.Guna2TextBox textSearch;
+        private System.Windows.Forms.Label labelHeader;
+        private Guna.UI2.WinForms.Guna2Button butAddUser;
     }
 }

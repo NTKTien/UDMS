@@ -48,7 +48,7 @@ namespace AdminApp.Forms.Internal
             if (menuExpand == false)
             {
                 menuContainer.Height += 10;
-                if (menuContainer.Height >= 140)
+                if (menuContainer.Height >= 185)
                 {
                     menuTransaction.Stop();
                     menuExpand = true;
@@ -57,7 +57,7 @@ namespace AdminApp.Forms.Internal
             else
             {
                 menuContainer.Height -= 10;
-                if (menuContainer.Height <= 40)
+                if (menuContainer.Height <= 45)
                 {
                     menuTransaction.Stop();
                     menuExpand = false;

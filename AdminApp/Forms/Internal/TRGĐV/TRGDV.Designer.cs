@@ -38,14 +38,14 @@
             this.ButHome = new Guna.UI2.WinForms.Guna2Button();
             this.menuTransaction = new System.Windows.Forms.Timer(this.components);
             this.menuContainer = new System.Windows.Forms.FlowLayoutPanel();
+            this.butManageEmployee = new Guna.UI2.WinForms.Guna2Button();
+            this.butTechingSchedule = new Guna.UI2.WinForms.Guna2Button();
             this.sidebar = new System.Windows.Forms.FlowLayoutPanel();
             this.panel1 = new System.Windows.Forms.Panel();
             this.labelHeader = new System.Windows.Forms.Label();
             this.panelHeader = new System.Windows.Forms.Panel();
             this.butExit = new Guna.UI2.WinForms.Guna2Button();
             this.logo = new Guna.UI2.WinForms.Guna2PictureBox();
-            this.butManageEmployee = new Guna.UI2.WinForms.Guna2Button();
-            this.butTechingSchedule = new Guna.UI2.WinForms.Guna2Button();
             this.panel2.SuspendLayout();
             this.menuContainer.SuspendLayout();
             this.sidebar.SuspendLayout();
@@ -60,7 +60,7 @@
             this.panelContent.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panelContent.Location = new System.Drawing.Point(143, 51);
             this.panelContent.Name = "panelContent";
-            this.panelContent.Size = new System.Drawing.Size(1036, 749);
+            this.panelContent.Size = new System.Drawing.Size(895, 544);
             this.panelContent.TabIndex = 40;
             // 
             // sidebarTransaction
@@ -166,84 +166,8 @@
             this.menuContainer.Controls.Add(this.butTechingSchedule);
             this.menuContainer.Location = new System.Drawing.Point(3, 52);
             this.menuContainer.Name = "menuContainer";
-            this.menuContainer.Size = new System.Drawing.Size(140, 186);
+            this.menuContainer.Size = new System.Drawing.Size(140, 45);
             this.menuContainer.TabIndex = 16;
-            // 
-            // sidebar
-            // 
-            this.sidebar.BackColor = System.Drawing.Color.SteelBlue;
-            this.sidebar.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.sidebar.Controls.Add(this.panel2);
-            this.sidebar.Controls.Add(this.menuContainer);
-            this.sidebar.Controls.Add(this.panel1);
-            this.sidebar.Dock = System.Windows.Forms.DockStyle.Left;
-            this.sidebar.Location = new System.Drawing.Point(0, 51);
-            this.sidebar.Name = "sidebar";
-            this.sidebar.Size = new System.Drawing.Size(143, 749);
-            this.sidebar.TabIndex = 39;
-            // 
-            // panel1
-            // 
-            this.panel1.BackColor = System.Drawing.Color.LightSeaGreen;
-            this.panel1.Controls.Add(this.butLogout);
-            this.panel1.Location = new System.Drawing.Point(3, 244);
-            this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(140, 43);
-            this.panel1.TabIndex = 17;
-            // 
-            // labelHeader
-            // 
-            this.labelHeader.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelHeader.Location = new System.Drawing.Point(74, 9);
-            this.labelHeader.Name = "labelHeader";
-            this.labelHeader.Size = new System.Drawing.Size(365, 33);
-            this.labelHeader.TabIndex = 24;
-            this.labelHeader.Text = "INTERNAL DATA MANAGEMENT SYSTEM";
-            // 
-            // panelHeader
-            // 
-            this.panelHeader.BackColor = System.Drawing.Color.SteelBlue;
-            this.panelHeader.Controls.Add(this.labelHeader);
-            this.panelHeader.Controls.Add(this.butExit);
-            this.panelHeader.Controls.Add(this.logo);
-            this.panelHeader.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panelHeader.Location = new System.Drawing.Point(0, 0);
-            this.panelHeader.Name = "panelHeader";
-            this.panelHeader.Size = new System.Drawing.Size(1179, 51);
-            this.panelHeader.TabIndex = 38;
-            // 
-            // butExit
-            // 
-            this.butExit.Anchor = System.Windows.Forms.AnchorStyles.Right;
-            this.butExit.AutoRoundedCorners = true;
-            this.butExit.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.butExit.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.butExit.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.butExit.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.butExit.FillColor = System.Drawing.Color.Transparent;
-            this.butExit.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.butExit.ForeColor = System.Drawing.Color.White;
-            this.butExit.Image = global::AdminApp.Properties.Resources.ButExit;
-            this.butExit.ImageSize = new System.Drawing.Size(50, 50);
-            this.butExit.Location = new System.Drawing.Point(1130, -5);
-            this.butExit.Name = "butExit";
-            this.butExit.Size = new System.Drawing.Size(46, 47);
-            this.butExit.TabIndex = 17;
-            this.butExit.Click += new System.EventHandler(this.butExit_Click);
-            // 
-            // logo
-            // 
-            this.logo.Anchor = System.Windows.Forms.AnchorStyles.Left;
-            this.logo.FillColor = System.Drawing.Color.Transparent;
-            this.logo.Image = global::AdminApp.Properties.Resources.iconPH2;
-            this.logo.ImageRotate = 0F;
-            this.logo.Location = new System.Drawing.Point(3, 4);
-            this.logo.Name = "logo";
-            this.logo.Size = new System.Drawing.Size(65, 45);
-            this.logo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.logo.TabIndex = 16;
-            this.logo.TabStop = false;
-            this.logo.Click += new System.EventHandler(this.logo_Click);
             // 
             // butManageEmployee
             // 
@@ -283,12 +207,88 @@
             this.butTechingSchedule.Text = "Teaching schedule";
             this.butTechingSchedule.Click += new System.EventHandler(this.butTechingSchedule_Click);
             // 
+            // sidebar
+            // 
+            this.sidebar.BackColor = System.Drawing.Color.SteelBlue;
+            this.sidebar.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.sidebar.Controls.Add(this.panel2);
+            this.sidebar.Controls.Add(this.menuContainer);
+            this.sidebar.Controls.Add(this.panel1);
+            this.sidebar.Dock = System.Windows.Forms.DockStyle.Left;
+            this.sidebar.Location = new System.Drawing.Point(0, 51);
+            this.sidebar.Name = "sidebar";
+            this.sidebar.Size = new System.Drawing.Size(143, 544);
+            this.sidebar.TabIndex = 39;
+            // 
+            // panel1
+            // 
+            this.panel1.BackColor = System.Drawing.Color.LightSeaGreen;
+            this.panel1.Controls.Add(this.butLogout);
+            this.panel1.Location = new System.Drawing.Point(3, 103);
+            this.panel1.Name = "panel1";
+            this.panel1.Size = new System.Drawing.Size(140, 43);
+            this.panel1.TabIndex = 17;
+            // 
+            // labelHeader
+            // 
+            this.labelHeader.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelHeader.Location = new System.Drawing.Point(74, 9);
+            this.labelHeader.Name = "labelHeader";
+            this.labelHeader.Size = new System.Drawing.Size(365, 33);
+            this.labelHeader.TabIndex = 24;
+            this.labelHeader.Text = "INTERNAL DATA MANAGEMENT SYSTEM";
+            // 
+            // panelHeader
+            // 
+            this.panelHeader.BackColor = System.Drawing.Color.SteelBlue;
+            this.panelHeader.Controls.Add(this.labelHeader);
+            this.panelHeader.Controls.Add(this.butExit);
+            this.panelHeader.Controls.Add(this.logo);
+            this.panelHeader.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panelHeader.Location = new System.Drawing.Point(0, 0);
+            this.panelHeader.Name = "panelHeader";
+            this.panelHeader.Size = new System.Drawing.Size(1038, 51);
+            this.panelHeader.TabIndex = 38;
+            // 
+            // butExit
+            // 
+            this.butExit.Anchor = System.Windows.Forms.AnchorStyles.Right;
+            this.butExit.AutoRoundedCorners = true;
+            this.butExit.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butExit.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butExit.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butExit.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butExit.FillColor = System.Drawing.Color.Transparent;
+            this.butExit.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.butExit.ForeColor = System.Drawing.Color.White;
+            this.butExit.Image = global::AdminApp.Properties.Resources.ButExit;
+            this.butExit.ImageSize = new System.Drawing.Size(50, 50);
+            this.butExit.Location = new System.Drawing.Point(989, -5);
+            this.butExit.Name = "butExit";
+            this.butExit.Size = new System.Drawing.Size(46, 47);
+            this.butExit.TabIndex = 17;
+            this.butExit.Click += new System.EventHandler(this.butExit_Click);
+            // 
+            // logo
+            // 
+            this.logo.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.logo.FillColor = System.Drawing.Color.Transparent;
+            this.logo.Image = global::AdminApp.Properties.Resources.iconPH2;
+            this.logo.ImageRotate = 0F;
+            this.logo.Location = new System.Drawing.Point(3, 4);
+            this.logo.Name = "logo";
+            this.logo.Size = new System.Drawing.Size(65, 45);
+            this.logo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.logo.TabIndex = 16;
+            this.logo.TabStop = false;
+            this.logo.Click += new System.EventHandler(this.logo_Click);
+            // 
             // TRGDV
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.LightBlue;
-            this.ClientSize = new System.Drawing.Size(1179, 800);
+            this.ClientSize = new System.Drawing.Size(1038, 595);
             this.Controls.Add(this.panelContent);
             this.Controls.Add(this.sidebar);
             this.Controls.Add(this.panelHeader);

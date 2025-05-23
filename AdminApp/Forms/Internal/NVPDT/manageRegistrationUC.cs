@@ -18,16 +18,17 @@ namespace AdminApp.Forms.Internal.NVPDT
             InitializeComponent();
         }
 
-        private void butEdit_Click(object sender, EventArgs e)
-        {
-            updateRegistrationForm updateRegistrationForm = new updateRegistrationForm();
-            updateRegistrationForm.ShowDialog();
-        }
 
         private void butAddUser_Click(object sender, EventArgs e)
         {
             addRegistrationForm addRegistrationForm = new addRegistrationForm();
             addRegistrationForm.ShowDialog();
+        }
+
+        private void butEdit_Click(object sender, EventArgs e)
+        {
+            updateRegistrationForm updateRegistrationForm = new updateRegistrationForm();
+            updateRegistrationForm.ShowDialog();
         }
     }
 }

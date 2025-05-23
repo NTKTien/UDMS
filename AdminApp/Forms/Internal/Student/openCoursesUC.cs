@@ -17,5 +17,10 @@ namespace AdminApp.Forms.Internal
             InitializeComponent();
             
         }
+
+        private void butAddUser_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

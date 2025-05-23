@@ -17,15 +17,15 @@ namespace AdminApp.Forms.Internal.NVTCHC
             InitializeComponent();
         }
 
-        private void butAddUser_Click(object sender, EventArgs e)
+        private void butAddUser_Click_1(object sender, EventArgs e)
         {
             addEmployeeForm addEmployeeForm = new addEmployeeForm();
             addEmployeeForm.ShowDialog();
         }
 
-        private void butEdit_Click(object sender, EventArgs e)
+        private void butEdit_Click_1(object sender, EventArgs e)
         {
-            updateEmployeeForm  updateEmployeeForm = new updateEmployeeForm();
+            updateEmployeeForm updateEmployeeForm = new updateEmployeeForm();
             updateEmployeeForm.ShowDialog();
         }
     }

@@ -113,7 +113,7 @@ namespace AdminApp.Forms
                         NVTCHC nvtchc = new NVTCHC();
                         nvtchc.Show();
                     }
-                    else if (role.Equals("TRGDV", StringComparison.OrdinalIgnoreCase))
+                    else if (role.Equals("TRGĐV", StringComparison.OrdinalIgnoreCase))
                     {
                         TRGDV trdv = new TRGDV();
                         trdv.Show();

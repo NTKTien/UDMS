@@ -42,10 +42,10 @@
             this.avgScore = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Semester = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Year = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.labelHeader = new System.Windows.Forms.Label();
-            this.butDelete = new Guna.UI2.WinForms.Guna2Button();
             this.guna2PictureBox1 = new Guna.UI2.WinForms.Guna2PictureBox();
             this.textSearch = new Guna.UI2.WinForms.Guna2TextBox();
+            this.butDelete = new Guna.UI2.WinForms.Guna2Button();
+            this.labelHeader = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.dgvRegisteredCourses)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).BeginInit();
             this.SuspendLayout();
@@ -90,7 +90,7 @@
             dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
             this.dgvRegisteredCourses.DefaultCellStyle = dataGridViewCellStyle3;
             this.dgvRegisteredCourses.GridColor = System.Drawing.Color.Black;
-            this.dgvRegisteredCourses.Location = new System.Drawing.Point(45, 80);
+            this.dgvRegisteredCourses.Location = new System.Drawing.Point(23, 106);
             this.dgvRegisteredCourses.Margin = new System.Windows.Forms.Padding(2);
             this.dgvRegisteredCourses.Name = "dgvRegisteredCourses";
             this.dgvRegisteredCourses.ReadOnly = true;
@@ -98,9 +98,8 @@
             this.dgvRegisteredCourses.RowHeadersVisible = false;
             this.dgvRegisteredCourses.RowHeadersWidth = 51;
             this.dgvRegisteredCourses.RowTemplate.Height = 24;
-            this.dgvRegisteredCourses.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
-            this.dgvRegisteredCourses.Size = new System.Drawing.Size(948, 584);
-            this.dgvRegisteredCourses.TabIndex = 29;
+            this.dgvRegisteredCourses.Size = new System.Drawing.Size(847, 380);
+            this.dgvRegisteredCourses.TabIndex = 52;
             this.dgvRegisteredCourses.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.White;
             this.dgvRegisteredCourses.ThemeStyle.AlternatingRowsStyle.Font = null;
             this.dgvRegisteredCourses.ThemeStyle.AlternatingRowsStyle.ForeColor = System.Drawing.Color.Empty;
@@ -169,6 +168,7 @@
             this.pracScore.MinimumWidth = 100;
             this.pracScore.Name = "pracScore";
             this.pracScore.ReadOnly = true;
+            this.pracScore.Width = 125;
             // 
             // progScore
             // 
@@ -177,6 +177,7 @@
             this.progScore.MinimumWidth = 100;
             this.progScore.Name = "progScore";
             this.progScore.ReadOnly = true;
+            this.progScore.Width = 125;
             // 
             // finalScore
             // 
@@ -185,6 +186,7 @@
             this.finalScore.MinimumWidth = 100;
             this.finalScore.Name = "finalScore";
             this.finalScore.ReadOnly = true;
+            this.finalScore.Width = 125;
             // 
             // avgScore
             // 
@@ -193,6 +195,7 @@
             this.avgScore.MinimumWidth = 100;
             this.avgScore.Name = "avgScore";
             this.avgScore.ReadOnly = true;
+            this.avgScore.Width = 125;
             // 
             // Semester
             // 
@@ -214,46 +217,17 @@
             this.Year.ReadOnly = true;
             this.Year.Width = 70;
             // 
-            // labelHeader
-            // 
-            this.labelHeader.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelHeader.Location = new System.Drawing.Point(343, 15);
-            this.labelHeader.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.labelHeader.Name = "labelHeader";
-            this.labelHeader.Size = new System.Drawing.Size(331, 37);
-            this.labelHeader.TabIndex = 28;
-            this.labelHeader.Text = "LIST OF REGISTERED COURSES";
-            // 
-            // butDelete
-            // 
-            this.butDelete.BorderColor = System.Drawing.Color.WhiteSmoke;
-            this.butDelete.BorderRadius = 7;
-            this.butDelete.BorderThickness = 3;
-            this.butDelete.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.butDelete.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.butDelete.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.butDelete.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.butDelete.FillColor = System.Drawing.Color.Red;
-            this.butDelete.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.butDelete.ForeColor = System.Drawing.Color.Black;
-            this.butDelete.Location = new System.Drawing.Point(897, 687);
-            this.butDelete.Margin = new System.Windows.Forms.Padding(2);
-            this.butDelete.Name = "butDelete";
-            this.butDelete.Size = new System.Drawing.Size(96, 32);
-            this.butDelete.TabIndex = 30;
-            this.butDelete.Text = "Cancel";
-            // 
             // guna2PictureBox1
             // 
             this.guna2PictureBox1.BackColor = System.Drawing.Color.White;
             this.guna2PictureBox1.Image = global::AdminApp.Properties.Resources.search_icon;
             this.guna2PictureBox1.ImageRotate = 0F;
-            this.guna2PictureBox1.Location = new System.Drawing.Point(961, 45);
+            this.guna2PictureBox1.Location = new System.Drawing.Point(838, 64);
             this.guna2PictureBox1.Margin = new System.Windows.Forms.Padding(2);
             this.guna2PictureBox1.Name = "guna2PictureBox1";
             this.guna2PictureBox1.Size = new System.Drawing.Size(31, 29);
             this.guna2PictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.guna2PictureBox1.TabIndex = 50;
+            this.guna2PictureBox1.TabIndex = 55;
             this.guna2PictureBox1.TabStop = false;
             // 
             // textSearch
@@ -267,28 +241,57 @@
             this.textSearch.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.textSearch.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.textSearch.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.textSearch.Location = new System.Drawing.Point(761, 43);
+            this.textSearch.Location = new System.Drawing.Point(638, 62);
             this.textSearch.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
             this.textSearch.Name = "textSearch";
-            this.textSearch.PlaceholderText = "";
+            this.textSearch.PlaceholderText = "Search here";
             this.textSearch.SelectedText = "";
             this.textSearch.Size = new System.Drawing.Size(232, 31);
-            this.textSearch.TabIndex = 49;
+            this.textSearch.TabIndex = 54;
+            // 
+            // butDelete
+            // 
+            this.butDelete.BorderColor = System.Drawing.Color.WhiteSmoke;
+            this.butDelete.BorderRadius = 7;
+            this.butDelete.BorderThickness = 3;
+            this.butDelete.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butDelete.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butDelete.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butDelete.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butDelete.FillColor = System.Drawing.Color.Red;
+            this.butDelete.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.butDelete.ForeColor = System.Drawing.Color.Black;
+            this.butDelete.Location = new System.Drawing.Point(774, 498);
+            this.butDelete.Margin = new System.Windows.Forms.Padding(2);
+            this.butDelete.Name = "butDelete";
+            this.butDelete.Size = new System.Drawing.Size(96, 32);
+            this.butDelete.TabIndex = 53;
+            this.butDelete.Text = "Cancel";
+            // 
+            // labelHeader
+            // 
+            this.labelHeader.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelHeader.Location = new System.Drawing.Point(293, 9);
+            this.labelHeader.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.labelHeader.Name = "labelHeader";
+            this.labelHeader.Size = new System.Drawing.Size(331, 37);
+            this.labelHeader.TabIndex = 51;
+            this.labelHeader.Text = "LIST OF REGISTERED COURSES";
             // 
             // registeredCourseUC
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.LightBlue;
+            this.Controls.Add(this.dgvRegisteredCourses);
             this.Controls.Add(this.guna2PictureBox1);
             this.Controls.Add(this.textSearch);
             this.Controls.Add(this.butDelete);
-            this.Controls.Add(this.dgvRegisteredCourses);
             this.Controls.Add(this.labelHeader);
             this.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Margin = new System.Windows.Forms.Padding(4);
+            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "registeredCourseUC";
-            this.Size = new System.Drawing.Size(1036, 749);
+            this.Size = new System.Drawing.Size(895, 544);
             ((System.ComponentModel.ISupportInitialize)(this.dgvRegisteredCourses)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).EndInit();
             this.ResumeLayout(false);
@@ -298,8 +301,6 @@
         #endregion
 
         private Guna.UI2.WinForms.Guna2DataGridView dgvRegisteredCourses;
-        private System.Windows.Forms.Label labelHeader;
-        private Guna.UI2.WinForms.Guna2Button butDelete;
         private System.Windows.Forms.DataGridViewTextBoxColumn No;
         private System.Windows.Forms.DataGridViewTextBoxColumn subOpenID;
         private System.Windows.Forms.DataGridViewTextBoxColumn courseID;
@@ -312,5 +313,7 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn Year;
         private Guna.UI2.WinForms.Guna2PictureBox guna2PictureBox1;
         private Guna.UI2.WinForms.Guna2TextBox textSearch;
+        private Guna.UI2.WinForms.Guna2Button butDelete;
+        private System.Windows.Forms.Label labelHeader;
     }
 }

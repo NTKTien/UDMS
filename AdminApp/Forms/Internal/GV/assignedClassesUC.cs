@@ -17,7 +17,7 @@ namespace AdminApp.Forms.Internal.GV
             InitializeComponent();
         }
 
-        private void butViewScore_Click(object sender, EventArgs e)
+        private void butViewScore_Click_1(object sender, EventArgs e)
         {
             scoreForm scoreForm = new scoreForm();
             scoreForm.ShowDialog();

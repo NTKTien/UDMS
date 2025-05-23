@@ -59,7 +59,7 @@
             this.panelContent.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panelContent.Location = new System.Drawing.Point(143, 51);
             this.panelContent.Name = "panelContent";
-            this.panelContent.Size = new System.Drawing.Size(1036, 749);
+            this.panelContent.Size = new System.Drawing.Size(895, 544);
             this.panelContent.TabIndex = 40;
             // 
             // sidebarTransaction
@@ -164,7 +164,7 @@
             this.menuContainer.Controls.Add(this.butManageSV);
             this.menuContainer.Location = new System.Drawing.Point(3, 52);
             this.menuContainer.Name = "menuContainer";
-            this.menuContainer.Size = new System.Drawing.Size(140, 140);
+            this.menuContainer.Size = new System.Drawing.Size(140, 45);
             this.menuContainer.TabIndex = 16;
             // 
             // butManageSV
@@ -196,14 +196,14 @@
             this.sidebar.Dock = System.Windows.Forms.DockStyle.Left;
             this.sidebar.Location = new System.Drawing.Point(0, 51);
             this.sidebar.Name = "sidebar";
-            this.sidebar.Size = new System.Drawing.Size(143, 749);
+            this.sidebar.Size = new System.Drawing.Size(143, 544);
             this.sidebar.TabIndex = 39;
             // 
             // panel1
             // 
             this.panel1.BackColor = System.Drawing.Color.LightSeaGreen;
             this.panel1.Controls.Add(this.butLogout);
-            this.panel1.Location = new System.Drawing.Point(3, 198);
+            this.panel1.Location = new System.Drawing.Point(3, 103);
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(140, 43);
             this.panel1.TabIndex = 17;
@@ -226,7 +226,7 @@
             this.panelHeader.Dock = System.Windows.Forms.DockStyle.Top;
             this.panelHeader.Location = new System.Drawing.Point(0, 0);
             this.panelHeader.Name = "panelHeader";
-            this.panelHeader.Size = new System.Drawing.Size(1179, 51);
+            this.panelHeader.Size = new System.Drawing.Size(1038, 51);
             this.panelHeader.TabIndex = 38;
             // 
             // butExit
@@ -242,7 +242,7 @@
             this.butExit.ForeColor = System.Drawing.Color.White;
             this.butExit.Image = global::AdminApp.Properties.Resources.ButExit;
             this.butExit.ImageSize = new System.Drawing.Size(50, 50);
-            this.butExit.Location = new System.Drawing.Point(1130, -5);
+            this.butExit.Location = new System.Drawing.Point(989, -5);
             this.butExit.Name = "butExit";
             this.butExit.Size = new System.Drawing.Size(46, 47);
             this.butExit.TabIndex = 17;
@@ -267,7 +267,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.LightBlue;
-            this.ClientSize = new System.Drawing.Size(1179, 800);
+            this.ClientSize = new System.Drawing.Size(1038, 595);
             this.Controls.Add(this.panelContent);
             this.Controls.Add(this.sidebar);
             this.Controls.Add(this.panelHeader);

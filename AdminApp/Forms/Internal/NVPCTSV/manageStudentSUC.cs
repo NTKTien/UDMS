@@ -21,9 +21,7 @@ namespace AdminApp.Forms.Internal.NVPCTSV
         {
             addStudentForm addStudent = new addStudentForm();
             addStudent.ShowDialog();
-
         }
-
         private void butEdit_Click(object sender, EventArgs e)
         {
             updateStudentForm updateStudent = new updateStudentForm();

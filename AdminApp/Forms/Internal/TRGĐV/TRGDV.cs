@@ -34,7 +34,7 @@ namespace AdminApp.Forms.Internal.TRGĐV
             if (menuExpand == false)
             {
                 menuContainer.Height += 10;
-                if (menuContainer.Height >= 140)
+                if (menuContainer.Height >= 180)
                 {
                     menuTransaction.Stop();
                     menuExpand = true;
@@ -43,7 +43,7 @@ namespace AdminApp.Forms.Internal.TRGĐV
             else
             {
                 menuContainer.Height -= 10;
-                if (menuContainer.Height <= 40)
+                if (menuContainer.Height <= 45)
                 {
                     menuTransaction.Stop();
                     menuExpand = false;
