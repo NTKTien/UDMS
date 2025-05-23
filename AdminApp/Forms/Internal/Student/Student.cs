@@ -139,6 +139,24 @@ namespace AdminApp.Forms.Internal
             homeUC home = new homeUC();
             panelContent.Controls.Add(home);
         }
+
+        private void butLogout_Click(object sender, EventArgs e)
+        {
+
+            try
+            {
+                OracleHelper.CloseConnection();
+
+                this.Close();
+
+                Login loginForm = new Login();
+                loginForm.Show();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Logout error: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
     }
     
 }

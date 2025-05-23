@@ -64,16 +64,18 @@ namespace AdminApp.Forms.Internal
             this.panelHeader.Controls.Add(this.logo);
             this.panelHeader.Dock = System.Windows.Forms.DockStyle.Top;
             this.panelHeader.Location = new System.Drawing.Point(0, 0);
+            this.panelHeader.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.panelHeader.Name = "panelHeader";
-            this.panelHeader.Size = new System.Drawing.Size(1038, 51);
+            this.panelHeader.Size = new System.Drawing.Size(1298, 64);
             this.panelHeader.TabIndex = 32;
             // 
             // labelHeader
             // 
             this.labelHeader.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelHeader.Location = new System.Drawing.Point(74, 9);
+            this.labelHeader.Location = new System.Drawing.Point(92, 11);
+            this.labelHeader.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelHeader.Name = "labelHeader";
-            this.labelHeader.Size = new System.Drawing.Size(365, 33);
+            this.labelHeader.Size = new System.Drawing.Size(456, 41);
             this.labelHeader.TabIndex = 24;
             this.labelHeader.Text = "INTERNAL DATA MANAGEMENT SYSTEM";
             // 
@@ -90,9 +92,10 @@ namespace AdminApp.Forms.Internal
             this.butExit.ForeColor = System.Drawing.Color.White;
             this.butExit.Image = global::AdminApp.Properties.Resources.ButExit;
             this.butExit.ImageSize = new System.Drawing.Size(50, 50);
-            this.butExit.Location = new System.Drawing.Point(989, -5);
+            this.butExit.Location = new System.Drawing.Point(1236, -6);
+            this.butExit.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.butExit.Name = "butExit";
-            this.butExit.Size = new System.Drawing.Size(46, 47);
+            this.butExit.Size = new System.Drawing.Size(58, 59);
             this.butExit.TabIndex = 17;
             this.butExit.Click += new System.EventHandler(this.butExit_Click);
             // 
@@ -102,9 +105,10 @@ namespace AdminApp.Forms.Internal
             this.logo.FillColor = System.Drawing.Color.Transparent;
             this.logo.Image = global::AdminApp.Properties.Resources.iconPH2;
             this.logo.ImageRotate = 0F;
-            this.logo.Location = new System.Drawing.Point(3, 4);
+            this.logo.Location = new System.Drawing.Point(4, 5);
+            this.logo.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.logo.Name = "logo";
-            this.logo.Size = new System.Drawing.Size(65, 45);
+            this.logo.Size = new System.Drawing.Size(81, 56);
             this.logo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.logo.TabIndex = 16;
             this.logo.TabStop = false;
@@ -120,18 +124,20 @@ namespace AdminApp.Forms.Internal
             this.sidebar.Controls.Add(this.menuContainer);
             this.sidebar.Controls.Add(this.panel1);
             this.sidebar.Dock = System.Windows.Forms.DockStyle.Left;
-            this.sidebar.Location = new System.Drawing.Point(0, 51);
+            this.sidebar.Location = new System.Drawing.Point(0, 64);
+            this.sidebar.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.sidebar.Name = "sidebar";
-            this.sidebar.Size = new System.Drawing.Size(143, 544);
+            this.sidebar.Size = new System.Drawing.Size(178, 680);
             this.sidebar.TabIndex = 33;
             // 
             // panel2
             // 
             this.panel2.BackColor = System.Drawing.Color.LightSeaGreen;
             this.panel2.Controls.Add(this.ButHome);
-            this.panel2.Location = new System.Drawing.Point(3, 3);
+            this.panel2.Location = new System.Drawing.Point(4, 4);
+            this.panel2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(140, 43);
+            this.panel2.Size = new System.Drawing.Size(175, 54);
             this.panel2.TabIndex = 18;
             // 
             // ButHome
@@ -147,8 +153,9 @@ namespace AdminApp.Forms.Internal
             this.ButHome.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.ButHome.ForeColor = System.Drawing.Color.Black;
             this.ButHome.Location = new System.Drawing.Point(0, 1);
+            this.ButHome.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.ButHome.Name = "ButHome";
-            this.ButHome.Size = new System.Drawing.Size(137, 40);
+            this.ButHome.Size = new System.Drawing.Size(171, 50);
             this.ButHome.TabIndex = 6;
             this.ButHome.Text = "Home";
             this.ButHome.Click += new System.EventHandler(this.ButHome_Click);
@@ -160,9 +167,10 @@ namespace AdminApp.Forms.Internal
             this.menuContainer.Controls.Add(this.butProfile);
             this.menuContainer.Controls.Add(this.butOpenCourses);
             this.menuContainer.Controls.Add(this.butRegisteredCourse);
-            this.menuContainer.Location = new System.Drawing.Point(3, 52);
+            this.menuContainer.Location = new System.Drawing.Point(4, 66);
+            this.menuContainer.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.menuContainer.Name = "menuContainer";
-            this.menuContainer.Size = new System.Drawing.Size(140, 45);
+            this.menuContainer.Size = new System.Drawing.Size(175, 56);
             this.menuContainer.TabIndex = 16;
             // 
             // menu
@@ -177,9 +185,10 @@ namespace AdminApp.Forms.Internal
             this.menu.FillColor = System.Drawing.Color.LightSeaGreen;
             this.menu.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
             this.menu.ForeColor = System.Drawing.Color.Black;
-            this.menu.Location = new System.Drawing.Point(3, 3);
+            this.menu.Location = new System.Drawing.Point(4, 4);
+            this.menu.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.menu.Name = "menu";
-            this.menu.Size = new System.Drawing.Size(134, 40);
+            this.menu.Size = new System.Drawing.Size(168, 50);
             this.menu.TabIndex = 4;
             this.menu.Text = "Menu";
             this.menu.Click += new System.EventHandler(this.menu_Click);
@@ -196,9 +205,10 @@ namespace AdminApp.Forms.Internal
             this.butProfile.FillColor = System.Drawing.Color.LightSeaGreen;
             this.butProfile.Font = new System.Drawing.Font("Segoe UI", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butProfile.ForeColor = System.Drawing.Color.Black;
-            this.butProfile.Location = new System.Drawing.Point(3, 49);
+            this.butProfile.Location = new System.Drawing.Point(4, 62);
+            this.butProfile.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.butProfile.Name = "butProfile";
-            this.butProfile.Size = new System.Drawing.Size(134, 40);
+            this.butProfile.Size = new System.Drawing.Size(168, 50);
             this.butProfile.TabIndex = 4;
             this.butProfile.Text = "Profile";
             this.butProfile.Click += new System.EventHandler(this.butProfile_Click);
@@ -215,9 +225,10 @@ namespace AdminApp.Forms.Internal
             this.butOpenCourses.FillColor = System.Drawing.Color.LightSeaGreen;
             this.butOpenCourses.Font = new System.Drawing.Font("Segoe UI", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butOpenCourses.ForeColor = System.Drawing.Color.Black;
-            this.butOpenCourses.Location = new System.Drawing.Point(3, 95);
+            this.butOpenCourses.Location = new System.Drawing.Point(4, 120);
+            this.butOpenCourses.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.butOpenCourses.Name = "butOpenCourses";
-            this.butOpenCourses.Size = new System.Drawing.Size(134, 40);
+            this.butOpenCourses.Size = new System.Drawing.Size(168, 50);
             this.butOpenCourses.TabIndex = 4;
             this.butOpenCourses.Text = "Open courses";
             this.butOpenCourses.Click += new System.EventHandler(this.butOpenCourses_Click);
@@ -234,9 +245,10 @@ namespace AdminApp.Forms.Internal
             this.butRegisteredCourse.FillColor = System.Drawing.Color.LightSeaGreen;
             this.butRegisteredCourse.Font = new System.Drawing.Font("Segoe UI", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butRegisteredCourse.ForeColor = System.Drawing.Color.Black;
-            this.butRegisteredCourse.Location = new System.Drawing.Point(3, 141);
+            this.butRegisteredCourse.Location = new System.Drawing.Point(4, 178);
+            this.butRegisteredCourse.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.butRegisteredCourse.Name = "butRegisteredCourse";
-            this.butRegisteredCourse.Size = new System.Drawing.Size(134, 40);
+            this.butRegisteredCourse.Size = new System.Drawing.Size(168, 50);
             this.butRegisteredCourse.TabIndex = 4;
             this.butRegisteredCourse.Text = "Registered Course";
             this.butRegisteredCourse.Click += new System.EventHandler(this.butRegisteredCourse_Click);
@@ -245,9 +257,10 @@ namespace AdminApp.Forms.Internal
             // 
             this.panel1.BackColor = System.Drawing.Color.LightSeaGreen;
             this.panel1.Controls.Add(this.butLogout);
-            this.panel1.Location = new System.Drawing.Point(3, 103);
+            this.panel1.Location = new System.Drawing.Point(4, 130);
+            this.panel1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(140, 43);
+            this.panel1.Size = new System.Drawing.Size(175, 54);
             this.panel1.TabIndex = 17;
             // 
             // butLogout
@@ -262,19 +275,22 @@ namespace AdminApp.Forms.Internal
             this.butLogout.FillColor = System.Drawing.Color.LightSeaGreen;
             this.butLogout.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butLogout.ForeColor = System.Drawing.Color.Black;
-            this.butLogout.Location = new System.Drawing.Point(3, 1);
+            this.butLogout.Location = new System.Drawing.Point(4, 1);
+            this.butLogout.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.butLogout.Name = "butLogout";
-            this.butLogout.Size = new System.Drawing.Size(134, 40);
+            this.butLogout.Size = new System.Drawing.Size(168, 50);
             this.butLogout.TabIndex = 6;
             this.butLogout.Text = "Logout";
+            this.butLogout.Click += new System.EventHandler(this.butLogout_Click);
             // 
             // panelContent
             // 
             this.panelContent.BackColor = System.Drawing.Color.LightBlue;
             this.panelContent.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panelContent.Location = new System.Drawing.Point(143, 51);
+            this.panelContent.Location = new System.Drawing.Point(178, 64);
+            this.panelContent.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.panelContent.Name = "panelContent";
-            this.panelContent.Size = new System.Drawing.Size(895, 544);
+            this.panelContent.Size = new System.Drawing.Size(1120, 680);
             this.panelContent.TabIndex = 34;
             // 
             // menuTransaction
@@ -289,15 +305,16 @@ namespace AdminApp.Forms.Internal
             // 
             // Student
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(120F, 120F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(1038, 595);
+            this.ClientSize = new System.Drawing.Size(1298, 744);
             this.Controls.Add(this.panelContent);
             this.Controls.Add(this.sidebar);
             this.Controls.Add(this.panelHeader);
             this.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
+            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "Student";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Main";

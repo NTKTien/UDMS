@@ -49,7 +49,7 @@ namespace AdminApp.Forms
                 OracleHelper.ExecuteNonQuery("SELECT 1 FROM DUAL");
 
                 string role = "";
-                DataTable dt = OracleHelper.ExecuteQuery("SELECT ROLE FROM SESSION_ROLES");
+                DataTable dt = OracleHelper.ExecuteQuery("SELECT ROLE FROM SESSION_ROLES WHERE  ROLE NOT IN ('CONNECT', 'RESOURCE', 'SODA_APP')");
 
                 if (dt.Rows.Count > 0)
                 {
@@ -66,6 +66,7 @@ namespace AdminApp.Forms
                 GlobalInfo.LoginTime = DateTime.Now;
 
                 MessageBox.Show("Login successful!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                //MessageBox.Show("Role hiện tại là: " + role, "Thông báo");
 
 
                 this.Hide();

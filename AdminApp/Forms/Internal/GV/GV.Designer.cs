@@ -87,6 +87,7 @@
             this.butLogout.Size = new System.Drawing.Size(168, 50);
             this.butLogout.TabIndex = 6;
             this.butLogout.Text = "Logout";
+            this.butLogout.Click += new System.EventHandler(this.butLogout_Click);
             // 
             // menu
             // 

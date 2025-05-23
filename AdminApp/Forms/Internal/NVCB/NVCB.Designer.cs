@@ -74,6 +74,7 @@
             this.butLogout.Size = new System.Drawing.Size(134, 40);
             this.butLogout.TabIndex = 6;
             this.butLogout.Text = "Logout";
+            this.butLogout.Click += new System.EventHandler(this.butLogout_Click);
             // 
             // menu
             // 
@@ -243,7 +244,7 @@
             // 
             // NVCB
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 17F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 21F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.LightBlue;
             this.ClientSize = new System.Drawing.Size(1038, 595);

@@ -41,9 +41,9 @@ namespace AdminApp.Forms
         {
             try
             {
-                OracleHelper.CloseConnection(); 
+                OracleHelper.CloseConnection();
 
-                this.Hide();
+                this.Close();
 
                 Login loginForm = new Login();
                 loginForm.Show();
