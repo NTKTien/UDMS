@@ -49,11 +49,11 @@ namespace AdminApp.Forms
                 OracleHelper.ExecuteNonQuery("SELECT 1 FROM DUAL");
 
                 string role = "";
-                DataTable dt = OracleHelper.ExecuteQuery("SELECT ROLE FROM SESSION_ROLES WHERE  ROLE NOT IN ('CONNECT', 'RESOURCE', 'SODA_APP')");
+                DataTable dt = OracleHelper.ExecuteQuery("SELECT GRANTED_ROLE FROM USER_ROLE_PRIVS WHERE GRANTED_ROLE NOT IN ('CONNECT', 'RESOURCE', 'SODA_APP')");
 
                 if (dt.Rows.Count > 0)
                 {
-                    role = dt.Rows[0]["ROLE"].ToString();
+                    role = dt.Rows[0]["GRANTED_ROLE"].ToString();
                 }
                 else
                 {
