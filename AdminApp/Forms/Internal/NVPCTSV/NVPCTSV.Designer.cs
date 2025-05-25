@@ -58,7 +58,7 @@
             this.panelContent.BackColor = System.Drawing.Color.LightBlue;
             this.panelContent.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panelContent.Location = new System.Drawing.Point(178, 64);
-            this.panelContent.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.panelContent.Margin = new System.Windows.Forms.Padding(4);
             this.panelContent.Name = "panelContent";
             this.panelContent.Size = new System.Drawing.Size(1120, 680);
             this.panelContent.TabIndex = 40;
@@ -81,7 +81,7 @@
             this.butLogout.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butLogout.ForeColor = System.Drawing.Color.Black;
             this.butLogout.Location = new System.Drawing.Point(4, 1);
-            this.butLogout.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.butLogout.Margin = new System.Windows.Forms.Padding(4);
             this.butLogout.Name = "butLogout";
             this.butLogout.Size = new System.Drawing.Size(168, 50);
             this.butLogout.TabIndex = 6;
@@ -101,7 +101,7 @@
             this.menu.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold);
             this.menu.ForeColor = System.Drawing.Color.Black;
             this.menu.Location = new System.Drawing.Point(4, 4);
-            this.menu.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.menu.Margin = new System.Windows.Forms.Padding(4);
             this.menu.Name = "menu";
             this.menu.Size = new System.Drawing.Size(168, 50);
             this.menu.TabIndex = 4;
@@ -121,7 +121,7 @@
             this.butProfile.Font = new System.Drawing.Font("Segoe UI", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butProfile.ForeColor = System.Drawing.Color.Black;
             this.butProfile.Location = new System.Drawing.Point(4, 62);
-            this.butProfile.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.butProfile.Margin = new System.Windows.Forms.Padding(4);
             this.butProfile.Name = "butProfile";
             this.butProfile.Size = new System.Drawing.Size(168, 50);
             this.butProfile.TabIndex = 4;
@@ -133,7 +133,7 @@
             this.panel2.BackColor = System.Drawing.Color.LightSeaGreen;
             this.panel2.Controls.Add(this.ButHome);
             this.panel2.Location = new System.Drawing.Point(4, 4);
-            this.panel2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.panel2.Margin = new System.Windows.Forms.Padding(4);
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(175, 54);
             this.panel2.TabIndex = 18;
@@ -151,7 +151,7 @@
             this.ButHome.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.ButHome.ForeColor = System.Drawing.Color.Black;
             this.ButHome.Location = new System.Drawing.Point(0, 1);
-            this.ButHome.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.ButHome.Margin = new System.Windows.Forms.Padding(4);
             this.ButHome.Name = "ButHome";
             this.ButHome.Size = new System.Drawing.Size(171, 50);
             this.ButHome.TabIndex = 6;
@@ -170,7 +170,7 @@
             this.menuContainer.Controls.Add(this.butProfile);
             this.menuContainer.Controls.Add(this.butManageSV);
             this.menuContainer.Location = new System.Drawing.Point(4, 66);
-            this.menuContainer.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.menuContainer.Margin = new System.Windows.Forms.Padding(4);
             this.menuContainer.Name = "menuContainer";
             this.menuContainer.Size = new System.Drawing.Size(175, 56);
             this.menuContainer.TabIndex = 16;
@@ -188,7 +188,7 @@
             this.butManageSV.Font = new System.Drawing.Font("Segoe UI", 7.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butManageSV.ForeColor = System.Drawing.Color.Black;
             this.butManageSV.Location = new System.Drawing.Point(4, 120);
-            this.butManageSV.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.butManageSV.Margin = new System.Windows.Forms.Padding(4);
             this.butManageSV.Name = "butManageSV";
             this.butManageSV.Size = new System.Drawing.Size(168, 50);
             this.butManageSV.TabIndex = 4;
@@ -204,7 +204,7 @@
             this.sidebar.Controls.Add(this.panel1);
             this.sidebar.Dock = System.Windows.Forms.DockStyle.Left;
             this.sidebar.Location = new System.Drawing.Point(0, 64);
-            this.sidebar.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.sidebar.Margin = new System.Windows.Forms.Padding(4);
             this.sidebar.Name = "sidebar";
             this.sidebar.Size = new System.Drawing.Size(178, 680);
             this.sidebar.TabIndex = 39;
@@ -214,7 +214,7 @@
             this.panel1.BackColor = System.Drawing.Color.LightSeaGreen;
             this.panel1.Controls.Add(this.butLogout);
             this.panel1.Location = new System.Drawing.Point(4, 130);
-            this.panel1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.panel1.Margin = new System.Windows.Forms.Padding(4);
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(175, 54);
             this.panel1.TabIndex = 17;
@@ -237,7 +237,7 @@
             this.panelHeader.Controls.Add(this.logo);
             this.panelHeader.Dock = System.Windows.Forms.DockStyle.Top;
             this.panelHeader.Location = new System.Drawing.Point(0, 0);
-            this.panelHeader.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.panelHeader.Margin = new System.Windows.Forms.Padding(4);
             this.panelHeader.Name = "panelHeader";
             this.panelHeader.Size = new System.Drawing.Size(1298, 64);
             this.panelHeader.TabIndex = 38;
@@ -256,7 +256,7 @@
             this.butExit.Image = global::AdminApp.Properties.Resources.ButExit;
             this.butExit.ImageSize = new System.Drawing.Size(50, 50);
             this.butExit.Location = new System.Drawing.Point(1236, -6);
-            this.butExit.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.butExit.Margin = new System.Windows.Forms.Padding(4);
             this.butExit.Name = "butExit";
             this.butExit.Size = new System.Drawing.Size(58, 59);
             this.butExit.TabIndex = 17;
@@ -269,7 +269,7 @@
             this.logo.Image = global::AdminApp.Properties.Resources.iconPH2;
             this.logo.ImageRotate = 0F;
             this.logo.Location = new System.Drawing.Point(4, 5);
-            this.logo.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.logo.Margin = new System.Windows.Forms.Padding(4);
             this.logo.Name = "logo";
             this.logo.Size = new System.Drawing.Size(81, 56);
             this.logo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -288,7 +288,7 @@
             this.Controls.Add(this.panelHeader);
             this.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
-            this.Margin = new System.Windows.Forms.Padding(5, 5, 5, 5);
+            this.Margin = new System.Windows.Forms.Padding(5);
             this.Name = "NVPCTSV";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "NVPCTSV";
