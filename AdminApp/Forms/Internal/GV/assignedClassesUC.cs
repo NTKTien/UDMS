@@ -74,7 +74,7 @@ namespace AdminApp.Forms.Internal.GV
             }
             else
             {
-                MessageBox.Show("Please select a user to grant!");
+                MessageBox.Show("Please select a class to view score!");
             }
 
         }
