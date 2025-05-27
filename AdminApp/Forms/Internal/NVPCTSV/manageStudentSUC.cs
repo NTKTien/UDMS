@@ -53,12 +53,12 @@ namespace AdminApp.Forms.Internal.NVPCTSV
                     {
                         using (OracleDataReader reader = cmd.ExecuteReader())
                         {
-                            guna2DataGridView1.Rows.Clear();
+                            dgvStudent.Rows.Clear();
                             int rowNumber = 1;
 
                             while (reader.Read())
                             {
-                                guna2DataGridView1.Rows.Add(
+                                dgvStudent.Rows.Add(
                                     rowNumber++,
                                     reader["MASV"].ToString(),
                                     reader["HOTEN"].ToString(),
@@ -95,9 +95,9 @@ namespace AdminApp.Forms.Internal.NVPCTSV
 
         private void butEdit_Click(object sender, EventArgs e)
         {
-            if (guna2DataGridView1.CurrentRow != null)
+            if (dgvStudent.CurrentRow != null)
             {
-                string SID = guna2DataGridView1.SelectedRows[0].Cells["SID"].Value.ToString();
+                string SID = dgvStudent.SelectedRows[0].Cells["SID"].Value.ToString();
                 updateStudentForm updateStudent = new updateStudentForm(SID);
                 updateStudent.ShowDialog();
                 ReloadStudent();
@@ -110,7 +110,7 @@ namespace AdminApp.Forms.Internal.NVPCTSV
 
         private void butDelete_Click(object sender, EventArgs e)
         {
-            if (guna2DataGridView1.SelectedRows.Count == 0)
+            if (dgvStudent.SelectedRows.Count == 0)
             {
                 MessageBox.Show("Please select a student to delete!");
                 return;
@@ -118,7 +118,7 @@ namespace AdminApp.Forms.Internal.NVPCTSV
 
             try
             {
-                string SID = guna2DataGridView1.SelectedRows[0].Cells["SID"].Value.ToString();
+                string SID = dgvStudent.SelectedRows[0].Cells["SID"].Value.ToString();
 
                 DialogResult result = MessageBox.Show(
                     $"Are you sure you want to delete student '{SID}'?",

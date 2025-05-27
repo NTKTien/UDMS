@@ -43,7 +43,7 @@ namespace AdminApp.Forms.Internal.NVCB
                     tbBirth.Text = row["NGSINH"].ToString();
                     tbSalary.Text = row["LUONG"].ToString();
                     tbAllowance.Text = row["PHUCAP"].ToString();
-                    tbUnit.Text = row["MADV"].ToString();
+                    tbDepartment.Text = row["MADV"].ToString();
                     tbPhoneNumber.Text = row["DT"].ToString();
                 }
                 else
