@@ -79,14 +79,13 @@ namespace AdminApp.Forms.Internal.NVPCTSV
 
                     string query = @"SELECT NVL(MAX(TO_NUMBER(SUBSTR(masv, 3))), 0) + 1 as next_id 
                                    FROM admin.SINHVIEN
-                                   WHERE masv LIKE 'SV%' AND LENGTH(masv) = 7";
+                                   WHERE REGEXP_LIKE(masv, '^SV[0-9]{8}$')";
 
                     using (OracleCommand cmd = new OracleCommand(query, conn))
                     {
                         var result = cmd.ExecuteScalar();
                         int nextId = Convert.ToInt32(result);
-
-                        tbStudentID.Text = $"SV{nextId:D5}";
+                        tbStudentID.Text = $"SV{nextId:D8}";
                     }
                 }
             }
@@ -232,10 +231,7 @@ namespace AdminApp.Forms.Internal.NVPCTSV
                         else
                             cmd.Parameters.Add(":dt", OracleDbType.Varchar2).Value = tbPhoneNumber.Text.Trim();
 
-                        // Use SelectedValue to get the faculty code (MADV), not the display name
                         cmd.Parameters.Add(":khoa", OracleDbType.Varchar2).Value = cmbFaculty.SelectedValue.ToString();
-
-                        // Set tinhtrang to NULL
                         cmd.Parameters.Add(":tinhtrang", OracleDbType.Varchar2).Value = DBNull.Value;
 
                         int result = cmd.ExecuteNonQuery();

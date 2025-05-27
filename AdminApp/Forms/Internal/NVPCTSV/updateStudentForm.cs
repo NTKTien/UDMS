@@ -30,7 +30,6 @@ namespace AdminApp.Forms.Internal.NVPCTSV
         {
             tbStudentID.Text = selectedStudentID;
             tbStudentID.Enabled = false;
-            labelHeader.Text = "UPDATE STUDENT";
             butSave.Click += butSave_Click;
         }
 
@@ -83,7 +82,7 @@ namespace AdminApp.Forms.Internal.NVPCTSV
                         }
                         else
                         {
-                            MessageBox.Show("Can not found student!", "Message",
+                            MessageBox.Show("Can not found student!", "Warning",
                                           MessageBoxButtons.OK, MessageBoxIcon.Warning);
                             this.Close();
                         }
@@ -91,7 +90,7 @@ namespace AdminApp.Forms.Internal.NVPCTSV
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show("Failed to load student data: " + ex.Message, "Error",
+                    MessageBox.Show("Update student error: " + ex.Message, "Error",
                                   MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
@@ -167,27 +166,11 @@ namespace AdminApp.Forms.Internal.NVPCTSV
                 return false;
             }
 
-            if (cmbGender.SelectedIndex == -1)
+            if (DateTimePickerBirth.Value > DateTime.Now.AddYears(-18))
             {
-                MessageBox.Show("Student gender cannot be empty!", "Warning",
-                              MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                cmbGender.Focus();
-                return false;
-            }
-
-            if (cmbFaculty.SelectedIndex == -1)
-            {
-                MessageBox.Show("Student faculty cannot be empty!", "Warning",
-                              MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                cmbFaculty.Focus();
-                return false;
-            }
-
-            if (cmbStatus.SelectedIndex == -1)
-            {
-                MessageBox.Show("Student status cannot be empty!", "Warning",
-                              MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                cmbStatus.Focus();
+                MessageBox.Show("Student must be at least 18 years old!", "Input Error",
+                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                DateTimePickerBirth.Focus();
                 return false;
             }
 
@@ -256,7 +239,7 @@ namespace AdminApp.Forms.Internal.NVPCTSV
 
                     if (rowsAffected > 0)
                     {
-                        MessageBox.Show("Update student successfully!", "Message",
+                        MessageBox.Show("Update student successfully!", "Information",
                                       MessageBoxButtons.OK, MessageBoxIcon.Information);
                         this.DialogResult = DialogResult.OK;
                         this.Close();
@@ -269,7 +252,7 @@ namespace AdminApp.Forms.Internal.NVPCTSV
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show("Failed to update student information: " + ex.Message, "Error",
+                    MessageBox.Show("Update student error: " + ex.Message, "Error",
                                   MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
