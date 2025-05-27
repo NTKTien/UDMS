@@ -33,7 +33,7 @@
             this.lbGender = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.lbBirth = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.lbFaculty = new Guna.UI2.WinForms.Guna2HtmlLabel();
-            this.tbStatus = new Guna.UI2.WinForms.Guna2HtmlLabel();
+            this.lbStatus = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.lbAddress = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.lbPhone = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.tbStudentID = new Guna.UI2.WinForms.Guna2TextBox();
@@ -41,7 +41,7 @@
             this.tbGender = new Guna.UI2.WinForms.Guna2TextBox();
             this.tbBirth = new Guna.UI2.WinForms.Guna2TextBox();
             this.tbFaculty = new Guna.UI2.WinForms.Guna2TextBox();
-            this.guna2TextBox6 = new Guna.UI2.WinForms.Guna2TextBox();
+            this.tbStatus = new Guna.UI2.WinForms.Guna2TextBox();
             this.tbAddress = new Guna.UI2.WinForms.Guna2TextBox();
             this.tbPhoneNumber = new Guna.UI2.WinForms.Guna2TextBox();
             this.butSave = new Guna.UI2.WinForms.Guna2Button();
@@ -109,17 +109,17 @@
             this.lbFaculty.TabIndex = 0;
             this.lbFaculty.Text = "Faculty";
             // 
-            // tbStatus
+            // lbStatus
             // 
-            this.tbStatus.AutoSize = false;
-            this.tbStatus.BackColor = System.Drawing.Color.Transparent;
-            this.tbStatus.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.tbStatus.Location = new System.Drawing.Point(465, 184);
-            this.tbStatus.Margin = new System.Windows.Forms.Padding(2);
-            this.tbStatus.Name = "tbStatus";
-            this.tbStatus.Size = new System.Drawing.Size(50, 24);
-            this.tbStatus.TabIndex = 0;
-            this.tbStatus.Text = "Status";
+            this.lbStatus.AutoSize = false;
+            this.lbStatus.BackColor = System.Drawing.Color.Transparent;
+            this.lbStatus.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbStatus.Location = new System.Drawing.Point(465, 184);
+            this.lbStatus.Margin = new System.Windows.Forms.Padding(2);
+            this.lbStatus.Name = "lbStatus";
+            this.lbStatus.Size = new System.Drawing.Size(50, 24);
+            this.lbStatus.TabIndex = 0;
+            this.lbStatus.Text = "Status";
             // 
             // lbAddress
             // 
@@ -245,25 +245,25 @@
             this.tbFaculty.Size = new System.Drawing.Size(198, 30);
             this.tbFaculty.TabIndex = 2;
             // 
-            // guna2TextBox6
+            // tbStatus
             // 
-            this.guna2TextBox6.Cursor = System.Windows.Forms.Cursors.IBeam;
-            this.guna2TextBox6.DefaultText = "";
-            this.guna2TextBox6.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
-            this.guna2TextBox6.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
-            this.guna2TextBox6.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.guna2TextBox6.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.guna2TextBox6.Enabled = false;
-            this.guna2TextBox6.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.guna2TextBox6.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.guna2TextBox6.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.guna2TextBox6.Location = new System.Drawing.Point(592, 182);
-            this.guna2TextBox6.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
-            this.guna2TextBox6.Name = "guna2TextBox6";
-            this.guna2TextBox6.PlaceholderText = "";
-            this.guna2TextBox6.SelectedText = "";
-            this.guna2TextBox6.Size = new System.Drawing.Size(198, 30);
-            this.guna2TextBox6.TabIndex = 2;
+            this.tbStatus.Cursor = System.Windows.Forms.Cursors.IBeam;
+            this.tbStatus.DefaultText = "";
+            this.tbStatus.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
+            this.tbStatus.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
+            this.tbStatus.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.tbStatus.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.tbStatus.Enabled = false;
+            this.tbStatus.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.tbStatus.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.tbStatus.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.tbStatus.Location = new System.Drawing.Point(592, 182);
+            this.tbStatus.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
+            this.tbStatus.Name = "tbStatus";
+            this.tbStatus.PlaceholderText = "";
+            this.tbStatus.SelectedText = "";
+            this.tbStatus.Size = new System.Drawing.Size(198, 30);
+            this.tbStatus.TabIndex = 2;
             // 
             // tbAddress
             // 
@@ -321,6 +321,7 @@
             this.butSave.Size = new System.Drawing.Size(96, 32);
             this.butSave.TabIndex = 3;
             this.butSave.Text = "Save";
+            this.butSave.Click += new System.EventHandler(this.butSave_Click);
             // 
             // butCancel
             // 
@@ -362,7 +363,7 @@
             this.Controls.Add(this.butSave);
             this.Controls.Add(this.tbPhoneNumber);
             this.Controls.Add(this.tbAddress);
-            this.Controls.Add(this.guna2TextBox6);
+            this.Controls.Add(this.tbStatus);
             this.Controls.Add(this.tbFaculty);
             this.Controls.Add(this.tbBirth);
             this.Controls.Add(this.tbGender);
@@ -370,7 +371,7 @@
             this.Controls.Add(this.tbStudentID);
             this.Controls.Add(this.lbPhone);
             this.Controls.Add(this.lbAddress);
-            this.Controls.Add(this.tbStatus);
+            this.Controls.Add(this.lbStatus);
             this.Controls.Add(this.lbFaculty);
             this.Controls.Add(this.lbBirth);
             this.Controls.Add(this.lbGender);
@@ -391,7 +392,7 @@
         private Guna.UI2.WinForms.Guna2HtmlLabel lbGender;
         private Guna.UI2.WinForms.Guna2HtmlLabel lbBirth;
         private Guna.UI2.WinForms.Guna2HtmlLabel lbFaculty;
-        private Guna.UI2.WinForms.Guna2HtmlLabel tbStatus;
+        private Guna.UI2.WinForms.Guna2HtmlLabel lbStatus;
         private Guna.UI2.WinForms.Guna2HtmlLabel lbAddress;
         private Guna.UI2.WinForms.Guna2HtmlLabel lbPhone;
         private Guna.UI2.WinForms.Guna2TextBox tbStudentID;
@@ -399,7 +400,7 @@
         private Guna.UI2.WinForms.Guna2TextBox tbGender;
         private Guna.UI2.WinForms.Guna2TextBox tbBirth;
         private Guna.UI2.WinForms.Guna2TextBox tbFaculty;
-        private Guna.UI2.WinForms.Guna2TextBox guna2TextBox6;
+        private Guna.UI2.WinForms.Guna2TextBox tbStatus;
         private Guna.UI2.WinForms.Guna2TextBox tbAddress;
         private Guna.UI2.WinForms.Guna2TextBox tbPhoneNumber;
         private Guna.UI2.WinForms.Guna2Button butSave;

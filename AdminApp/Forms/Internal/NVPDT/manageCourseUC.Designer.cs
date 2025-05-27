@@ -28,22 +28,22 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle7 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle8 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle9 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle13 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle14 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle15 = new System.Windows.Forms.DataGridViewCellStyle();
             this.dgvAssignedClasses = new Guna.UI2.WinForms.Guna2DataGridView();
-            this.guna2PictureBox1 = new Guna.UI2.WinForms.Guna2PictureBox();
-            this.textSearch = new Guna.UI2.WinForms.Guna2TextBox();
-            this.labelHeader = new System.Windows.Forms.Label();
-            this.butDelete = new Guna.UI2.WinForms.Guna2Button();
-            this.butEdit = new Guna.UI2.WinForms.Guna2Button();
-            this.butAddUser = new Guna.UI2.WinForms.Guna2Button();
             this.No = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.courseOpenID = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.courseID = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.lecturerID = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Semester = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Year = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.guna2PictureBox1 = new Guna.UI2.WinForms.Guna2PictureBox();
+            this.textSearch = new Guna.UI2.WinForms.Guna2TextBox();
+            this.labelHeader = new System.Windows.Forms.Label();
+            this.butDelete = new Guna.UI2.WinForms.Guna2Button();
+            this.butEdit = new Guna.UI2.WinForms.Guna2Button();
+            this.butAddUser = new Guna.UI2.WinForms.Guna2Button();
             ((System.ComponentModel.ISupportInitialize)(this.dgvAssignedClasses)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).BeginInit();
             this.SuspendLayout();
@@ -54,18 +54,18 @@
             this.dgvAssignedClasses.AllowUserToDeleteRows = false;
             this.dgvAssignedClasses.AllowUserToResizeColumns = false;
             this.dgvAssignedClasses.AllowUserToResizeRows = false;
-            dataGridViewCellStyle7.BackColor = System.Drawing.Color.White;
-            this.dgvAssignedClasses.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle7;
+            dataGridViewCellStyle13.BackColor = System.Drawing.Color.White;
+            this.dgvAssignedClasses.AlternatingRowsDefaultCellStyle = dataGridViewCellStyle13;
             this.dgvAssignedClasses.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.dgvAssignedClasses.ColumnHeadersBorderStyle = System.Windows.Forms.DataGridViewHeaderBorderStyle.Single;
-            dataGridViewCellStyle8.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle8.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(88)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle8.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle8.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle8.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle8.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle8.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvAssignedClasses.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle8;
+            dataGridViewCellStyle14.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle14.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(88)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle14.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle14.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle14.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle14.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle14.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvAssignedClasses.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle14;
             this.dgvAssignedClasses.ColumnHeadersHeight = 50;
             this.dgvAssignedClasses.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.EnableResizing;
             this.dgvAssignedClasses.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
@@ -75,14 +75,14 @@
             this.lecturerID,
             this.Semester,
             this.Year});
-            dataGridViewCellStyle9.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle9.BackColor = System.Drawing.Color.White;
-            dataGridViewCellStyle9.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            dataGridViewCellStyle9.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
-            dataGridViewCellStyle9.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
-            dataGridViewCellStyle9.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
-            dataGridViewCellStyle9.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvAssignedClasses.DefaultCellStyle = dataGridViewCellStyle9;
+            dataGridViewCellStyle15.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle15.BackColor = System.Drawing.Color.White;
+            dataGridViewCellStyle15.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            dataGridViewCellStyle15.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
+            dataGridViewCellStyle15.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
+            dataGridViewCellStyle15.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
+            dataGridViewCellStyle15.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvAssignedClasses.DefaultCellStyle = dataGridViewCellStyle15;
             this.dgvAssignedClasses.GridColor = System.Drawing.Color.Black;
             this.dgvAssignedClasses.Location = new System.Drawing.Point(57, 99);
             this.dgvAssignedClasses.Margin = new System.Windows.Forms.Padding(2);
@@ -115,107 +115,6 @@
             this.dgvAssignedClasses.ThemeStyle.RowsStyle.Height = 24;
             this.dgvAssignedClasses.ThemeStyle.RowsStyle.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
             this.dgvAssignedClasses.ThemeStyle.RowsStyle.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
-            // 
-            // guna2PictureBox1
-            // 
-            this.guna2PictureBox1.BackColor = System.Drawing.Color.White;
-            this.guna2PictureBox1.Image = global::AdminApp.Properties.Resources.search_icon;
-            this.guna2PictureBox1.ImageRotate = 0F;
-            this.guna2PictureBox1.Location = new System.Drawing.Point(805, 57);
-            this.guna2PictureBox1.Margin = new System.Windows.Forms.Padding(2);
-            this.guna2PictureBox1.Name = "guna2PictureBox1";
-            this.guna2PictureBox1.Size = new System.Drawing.Size(31, 29);
-            this.guna2PictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.guna2PictureBox1.TabIndex = 57;
-            this.guna2PictureBox1.TabStop = false;
-            // 
-            // textSearch
-            // 
-            this.textSearch.Cursor = System.Windows.Forms.Cursors.IBeam;
-            this.textSearch.DefaultText = "";
-            this.textSearch.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
-            this.textSearch.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
-            this.textSearch.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.textSearch.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.textSearch.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.textSearch.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.textSearch.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.textSearch.Location = new System.Drawing.Point(605, 55);
-            this.textSearch.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
-            this.textSearch.Name = "textSearch";
-            this.textSearch.PlaceholderText = "Search here";
-            this.textSearch.SelectedText = "";
-            this.textSearch.Size = new System.Drawing.Size(232, 31);
-            this.textSearch.TabIndex = 56;
-            // 
-            // labelHeader
-            // 
-            this.labelHeader.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelHeader.Location = new System.Drawing.Point(315, 7);
-            this.labelHeader.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.labelHeader.Name = "labelHeader";
-            this.labelHeader.Size = new System.Drawing.Size(273, 41);
-            this.labelHeader.TabIndex = 55;
-            this.labelHeader.Text = "MANAGE OPEN COURSES";
-            // 
-            // butDelete
-            // 
-            this.butDelete.BorderColor = System.Drawing.Color.WhiteSmoke;
-            this.butDelete.BorderRadius = 7;
-            this.butDelete.BorderThickness = 3;
-            this.butDelete.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.butDelete.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.butDelete.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.butDelete.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.butDelete.FillColor = System.Drawing.Color.Red;
-            this.butDelete.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.butDelete.ForeColor = System.Drawing.Color.Black;
-            this.butDelete.Location = new System.Drawing.Point(741, 495);
-            this.butDelete.Margin = new System.Windows.Forms.Padding(2);
-            this.butDelete.Name = "butDelete";
-            this.butDelete.Size = new System.Drawing.Size(96, 32);
-            this.butDelete.TabIndex = 52;
-            this.butDelete.Text = "Delete";
-            // 
-            // butEdit
-            // 
-            this.butEdit.BorderColor = System.Drawing.Color.WhiteSmoke;
-            this.butEdit.BorderRadius = 7;
-            this.butEdit.BorderThickness = 3;
-            this.butEdit.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.butEdit.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.butEdit.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.butEdit.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.butEdit.FillColor = System.Drawing.Color.LimeGreen;
-            this.butEdit.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.butEdit.ForeColor = System.Drawing.Color.Black;
-            this.butEdit.Location = new System.Drawing.Point(626, 495);
-            this.butEdit.Margin = new System.Windows.Forms.Padding(2);
-            this.butEdit.Name = "butEdit";
-            this.butEdit.Size = new System.Drawing.Size(96, 32);
-            this.butEdit.TabIndex = 53;
-            this.butEdit.Text = "Edit";
-            this.butEdit.Click += new System.EventHandler(this.butEdit_Click);
-            // 
-            // butAddUser
-            // 
-            this.butAddUser.BorderColor = System.Drawing.Color.WhiteSmoke;
-            this.butAddUser.BorderRadius = 7;
-            this.butAddUser.BorderThickness = 3;
-            this.butAddUser.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.butAddUser.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.butAddUser.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.butAddUser.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.butAddUser.FillColor = System.Drawing.Color.LimeGreen;
-            this.butAddUser.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.butAddUser.ForeColor = System.Drawing.Color.Black;
-            this.butAddUser.Location = new System.Drawing.Point(513, 495);
-            this.butAddUser.Margin = new System.Windows.Forms.Padding(2);
-            this.butAddUser.Name = "butAddUser";
-            this.butAddUser.Size = new System.Drawing.Size(96, 32);
-            this.butAddUser.TabIndex = 54;
-            this.butAddUser.Text = "Add";
-            this.butAddUser.Click += new System.EventHandler(this.butAddUser_Click);
             // 
             // No
             // 
@@ -277,6 +176,109 @@
             this.Year.ReadOnly = true;
             this.Year.Width = 120;
             // 
+            // guna2PictureBox1
+            // 
+            this.guna2PictureBox1.BackColor = System.Drawing.Color.White;
+            this.guna2PictureBox1.Image = global::AdminApp.Properties.Resources.search_icon;
+            this.guna2PictureBox1.ImageRotate = 0F;
+            this.guna2PictureBox1.Location = new System.Drawing.Point(805, 57);
+            this.guna2PictureBox1.Margin = new System.Windows.Forms.Padding(2);
+            this.guna2PictureBox1.Name = "guna2PictureBox1";
+            this.guna2PictureBox1.Size = new System.Drawing.Size(31, 29);
+            this.guna2PictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.guna2PictureBox1.TabIndex = 57;
+            this.guna2PictureBox1.TabStop = false;
+            // 
+            // textSearch
+            // 
+            this.textSearch.Cursor = System.Windows.Forms.Cursors.IBeam;
+            this.textSearch.DefaultText = "";
+            this.textSearch.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
+            this.textSearch.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
+            this.textSearch.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.textSearch.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.textSearch.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.textSearch.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.textSearch.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.textSearch.Location = new System.Drawing.Point(605, 55);
+            this.textSearch.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
+            this.textSearch.Name = "textSearch";
+            this.textSearch.PlaceholderText = "Search here";
+            this.textSearch.SelectedText = "";
+            this.textSearch.Size = new System.Drawing.Size(232, 31);
+            this.textSearch.TabIndex = 56;
+            this.textSearch.TextChanged += new System.EventHandler(this.textSearch_TextChanged);
+            // 
+            // labelHeader
+            // 
+            this.labelHeader.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelHeader.Location = new System.Drawing.Point(315, 7);
+            this.labelHeader.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.labelHeader.Name = "labelHeader";
+            this.labelHeader.Size = new System.Drawing.Size(273, 41);
+            this.labelHeader.TabIndex = 55;
+            this.labelHeader.Text = "MANAGE OPEN COURSES";
+            // 
+            // butDelete
+            // 
+            this.butDelete.BorderColor = System.Drawing.Color.WhiteSmoke;
+            this.butDelete.BorderRadius = 7;
+            this.butDelete.BorderThickness = 3;
+            this.butDelete.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butDelete.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butDelete.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butDelete.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butDelete.FillColor = System.Drawing.Color.Red;
+            this.butDelete.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.butDelete.ForeColor = System.Drawing.Color.Black;
+            this.butDelete.Location = new System.Drawing.Point(741, 495);
+            this.butDelete.Margin = new System.Windows.Forms.Padding(2);
+            this.butDelete.Name = "butDelete";
+            this.butDelete.Size = new System.Drawing.Size(96, 32);
+            this.butDelete.TabIndex = 52;
+            this.butDelete.Text = "Delete";
+            this.butDelete.Click += new System.EventHandler(this.butDelete_Click);
+            // 
+            // butEdit
+            // 
+            this.butEdit.BorderColor = System.Drawing.Color.WhiteSmoke;
+            this.butEdit.BorderRadius = 7;
+            this.butEdit.BorderThickness = 3;
+            this.butEdit.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butEdit.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butEdit.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butEdit.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butEdit.FillColor = System.Drawing.Color.LimeGreen;
+            this.butEdit.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.butEdit.ForeColor = System.Drawing.Color.Black;
+            this.butEdit.Location = new System.Drawing.Point(626, 495);
+            this.butEdit.Margin = new System.Windows.Forms.Padding(2);
+            this.butEdit.Name = "butEdit";
+            this.butEdit.Size = new System.Drawing.Size(96, 32);
+            this.butEdit.TabIndex = 53;
+            this.butEdit.Text = "Edit";
+            this.butEdit.Click += new System.EventHandler(this.butEdit_Click);
+            // 
+            // butAddUser
+            // 
+            this.butAddUser.BorderColor = System.Drawing.Color.WhiteSmoke;
+            this.butAddUser.BorderRadius = 7;
+            this.butAddUser.BorderThickness = 3;
+            this.butAddUser.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butAddUser.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butAddUser.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butAddUser.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butAddUser.FillColor = System.Drawing.Color.LimeGreen;
+            this.butAddUser.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.butAddUser.ForeColor = System.Drawing.Color.Black;
+            this.butAddUser.Location = new System.Drawing.Point(513, 495);
+            this.butAddUser.Margin = new System.Windows.Forms.Padding(2);
+            this.butAddUser.Name = "butAddUser";
+            this.butAddUser.Size = new System.Drawing.Size(96, 32);
+            this.butAddUser.TabIndex = 54;
+            this.butAddUser.Text = "Add";
+            this.butAddUser.Click += new System.EventHandler(this.butAddUser_Click);
+            // 
             // manageCourseUC
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
@@ -293,6 +295,7 @@
             this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "manageCourseUC";
             this.Size = new System.Drawing.Size(895, 544);
+            this.Load += new System.EventHandler(this.manageCourseUC_Load_1);
             ((System.ComponentModel.ISupportInitialize)(this.dgvAssignedClasses)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).EndInit();
             this.ResumeLayout(false);

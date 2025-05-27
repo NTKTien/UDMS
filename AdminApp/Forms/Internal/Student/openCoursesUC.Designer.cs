@@ -34,8 +34,10 @@
             this.guna2PictureBox1 = new Guna.UI2.WinForms.Guna2PictureBox();
             this.textSearch = new Guna.UI2.WinForms.Guna2TextBox();
             this.dgvOpenCourse = new Guna.UI2.WinForms.Guna2DataGridView();
+            this.labelHeader = new System.Windows.Forms.Label();
+            this.butAddUser = new Guna.UI2.WinForms.Guna2Button();
             this.No = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.subOpenID = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.classID = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.courseID = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.CourseName = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.credits = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -43,8 +45,6 @@
             this.practiceHours = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Semester = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Year = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.labelHeader = new System.Windows.Forms.Label();
-            this.butAddUser = new Guna.UI2.WinForms.Guna2Button();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvOpenCourse)).BeginInit();
             this.SuspendLayout();
@@ -103,7 +103,7 @@
             this.dgvOpenCourse.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.EnableResizing;
             this.dgvOpenCourse.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.No,
-            this.subOpenID,
+            this.classID,
             this.courseID,
             this.CourseName,
             this.credits,
@@ -152,6 +152,36 @@
             this.dgvOpenCourse.ThemeStyle.RowsStyle.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
             this.dgvOpenCourse.ThemeStyle.RowsStyle.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
             // 
+            // labelHeader
+            // 
+            this.labelHeader.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelHeader.Location = new System.Drawing.Point(327, 11);
+            this.labelHeader.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.labelHeader.Name = "labelHeader";
+            this.labelHeader.Size = new System.Drawing.Size(257, 37);
+            this.labelHeader.TabIndex = 51;
+            this.labelHeader.Text = "LIST OF OPEN COURSES";
+            // 
+            // butAddUser
+            // 
+            this.butAddUser.BorderColor = System.Drawing.Color.WhiteSmoke;
+            this.butAddUser.BorderRadius = 7;
+            this.butAddUser.BorderThickness = 3;
+            this.butAddUser.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.butAddUser.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.butAddUser.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.butAddUser.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.butAddUser.FillColor = System.Drawing.Color.LimeGreen;
+            this.butAddUser.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.butAddUser.ForeColor = System.Drawing.Color.Black;
+            this.butAddUser.Location = new System.Drawing.Point(769, 496);
+            this.butAddUser.Margin = new System.Windows.Forms.Padding(2);
+            this.butAddUser.Name = "butAddUser";
+            this.butAddUser.Size = new System.Drawing.Size(96, 32);
+            this.butAddUser.TabIndex = 53;
+            this.butAddUser.Text = "Register";
+            this.butAddUser.Click += new System.EventHandler(this.butAddUser_Click);
+            // 
             // No
             // 
             this.No.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
@@ -162,16 +192,16 @@
             this.No.ReadOnly = true;
             this.No.Width = 70;
             // 
-            // subOpenID
+            // classID
             // 
-            this.subOpenID.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
-            this.subOpenID.FillWeight = 70F;
-            this.subOpenID.HeaderText = "subOpen ID";
-            this.subOpenID.MinimumWidth = 70;
-            this.subOpenID.Name = "subOpenID";
-            this.subOpenID.ReadOnly = true;
-            this.subOpenID.Visible = false;
-            this.subOpenID.Width = 70;
+            this.classID.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
+            this.classID.FillWeight = 70F;
+            this.classID.HeaderText = "Class ID";
+            this.classID.MinimumWidth = 70;
+            this.classID.Name = "classID";
+            this.classID.ReadOnly = true;
+            this.classID.Visible = false;
+            this.classID.Width = 70;
             // 
             // courseID
             // 
@@ -240,36 +270,6 @@
             this.Year.ReadOnly = true;
             this.Year.Width = 90;
             // 
-            // labelHeader
-            // 
-            this.labelHeader.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelHeader.Location = new System.Drawing.Point(327, 11);
-            this.labelHeader.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.labelHeader.Name = "labelHeader";
-            this.labelHeader.Size = new System.Drawing.Size(257, 37);
-            this.labelHeader.TabIndex = 51;
-            this.labelHeader.Text = "LIST OF OPEN COURSES";
-            // 
-            // butAddUser
-            // 
-            this.butAddUser.BorderColor = System.Drawing.Color.WhiteSmoke;
-            this.butAddUser.BorderRadius = 7;
-            this.butAddUser.BorderThickness = 3;
-            this.butAddUser.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.butAddUser.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.butAddUser.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.butAddUser.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.butAddUser.FillColor = System.Drawing.Color.LimeGreen;
-            this.butAddUser.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.butAddUser.ForeColor = System.Drawing.Color.Black;
-            this.butAddUser.Location = new System.Drawing.Point(769, 496);
-            this.butAddUser.Margin = new System.Windows.Forms.Padding(2);
-            this.butAddUser.Name = "butAddUser";
-            this.butAddUser.Size = new System.Drawing.Size(96, 32);
-            this.butAddUser.TabIndex = 53;
-            this.butAddUser.Text = "Register";
-            this.butAddUser.Click += new System.EventHandler(this.butAddUser_Click);
-            // 
             // openCoursesUC
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
@@ -294,8 +294,10 @@
         private Guna.UI2.WinForms.Guna2PictureBox guna2PictureBox1;
         private Guna.UI2.WinForms.Guna2TextBox textSearch;
         private Guna.UI2.WinForms.Guna2DataGridView dgvOpenCourse;
+        private System.Windows.Forms.Label labelHeader;
+        private Guna.UI2.WinForms.Guna2Button butAddUser;
         private System.Windows.Forms.DataGridViewTextBoxColumn No;
-        private System.Windows.Forms.DataGridViewTextBoxColumn subOpenID;
+        private System.Windows.Forms.DataGridViewTextBoxColumn classID;
         private System.Windows.Forms.DataGridViewTextBoxColumn courseID;
         private System.Windows.Forms.DataGridViewTextBoxColumn CourseName;
         private System.Windows.Forms.DataGridViewTextBoxColumn credits;
@@ -303,7 +305,5 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn practiceHours;
         private System.Windows.Forms.DataGridViewTextBoxColumn Semester;
         private System.Windows.Forms.DataGridViewTextBoxColumn Year;
-        private System.Windows.Forms.Label labelHeader;
-        private Guna.UI2.WinForms.Guna2Button butAddUser;
     }
 }

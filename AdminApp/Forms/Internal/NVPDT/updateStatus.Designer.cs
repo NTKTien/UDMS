@@ -44,10 +44,9 @@
             // labelHeader
             // 
             this.labelHeader.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelHeader.Location = new System.Drawing.Point(282, 22);
-            this.labelHeader.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.labelHeader.Location = new System.Drawing.Point(423, 33);
             this.labelHeader.Name = "labelHeader";
-            this.labelHeader.Size = new System.Drawing.Size(282, 43);
+            this.labelHeader.Size = new System.Drawing.Size(423, 64);
             this.labelHeader.TabIndex = 36;
             this.labelHeader.Text = "UPDATE STUDENT STATUS";
             // 
@@ -59,16 +58,15 @@
             this.tbStudentID.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
             this.tbStudentID.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
             this.tbStudentID.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.tbStudentID.Enabled = false;
             this.tbStudentID.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.tbStudentID.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.tbStudentID.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.tbStudentID.Location = new System.Drawing.Point(382, 122);
-            this.tbStudentID.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
+            this.tbStudentID.Location = new System.Drawing.Point(573, 183);
+            this.tbStudentID.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.tbStudentID.Name = "tbStudentID";
             this.tbStudentID.PlaceholderText = "";
             this.tbStudentID.SelectedText = "";
-            this.tbStudentID.Size = new System.Drawing.Size(198, 36);
+            this.tbStudentID.Size = new System.Drawing.Size(297, 54);
             this.tbStudentID.TabIndex = 56;
             // 
             // lbStudentID
@@ -76,10 +74,9 @@
             this.lbStudentID.AutoSize = false;
             this.lbStudentID.BackColor = System.Drawing.Color.Transparent;
             this.lbStudentID.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbStudentID.Location = new System.Drawing.Point(254, 130);
-            this.lbStudentID.Margin = new System.Windows.Forms.Padding(2);
+            this.lbStudentID.Location = new System.Drawing.Point(381, 195);
             this.lbStudentID.Name = "lbStudentID";
-            this.lbStudentID.Size = new System.Drawing.Size(102, 24);
+            this.lbStudentID.Size = new System.Drawing.Size(153, 36);
             this.lbStudentID.TabIndex = 55;
             this.lbStudentID.Text = "Student ID";
             // 
@@ -88,23 +85,22 @@
             this.guna2PictureBox1.BackColor = System.Drawing.Color.Transparent;
             this.guna2PictureBox1.Image = global::AdminApp.Properties.Resources.search_icon;
             this.guna2PictureBox1.ImageRotate = 0F;
-            this.guna2PictureBox1.Location = new System.Drawing.Point(584, 122);
-            this.guna2PictureBox1.Margin = new System.Windows.Forms.Padding(2);
+            this.guna2PictureBox1.Location = new System.Drawing.Point(876, 183);
             this.guna2PictureBox1.Name = "guna2PictureBox1";
-            this.guna2PictureBox1.Size = new System.Drawing.Size(38, 36);
+            this.guna2PictureBox1.Size = new System.Drawing.Size(57, 54);
             this.guna2PictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.guna2PictureBox1.TabIndex = 57;
             this.guna2PictureBox1.TabStop = false;
+            this.guna2PictureBox1.Click += new System.EventHandler(this.guna2PictureBox1_Click);
             // 
             // butCurrentStatus
             // 
             this.butCurrentStatus.AutoSize = false;
             this.butCurrentStatus.BackColor = System.Drawing.Color.Transparent;
             this.butCurrentStatus.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.butCurrentStatus.Location = new System.Drawing.Point(254, 204);
-            this.butCurrentStatus.Margin = new System.Windows.Forms.Padding(2);
+            this.butCurrentStatus.Location = new System.Drawing.Point(381, 306);
             this.butCurrentStatus.Name = "butCurrentStatus";
-            this.butCurrentStatus.Size = new System.Drawing.Size(115, 24);
+            this.butCurrentStatus.Size = new System.Drawing.Size(172, 36);
             this.butCurrentStatus.TabIndex = 55;
             this.butCurrentStatus.Text = "Current status";
             // 
@@ -119,12 +115,12 @@
             this.tbCurrentStatus.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.tbCurrentStatus.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.tbCurrentStatus.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.tbCurrentStatus.Location = new System.Drawing.Point(382, 197);
-            this.tbCurrentStatus.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
+            this.tbCurrentStatus.Location = new System.Drawing.Point(573, 296);
+            this.tbCurrentStatus.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.tbCurrentStatus.Name = "tbCurrentStatus";
             this.tbCurrentStatus.PlaceholderText = "";
             this.tbCurrentStatus.SelectedText = "";
-            this.tbCurrentStatus.Size = new System.Drawing.Size(198, 36);
+            this.tbCurrentStatus.Size = new System.Drawing.Size(297, 54);
             this.tbCurrentStatus.TabIndex = 56;
             // 
             // butNewStatus
@@ -132,10 +128,9 @@
             this.butNewStatus.AutoSize = false;
             this.butNewStatus.BackColor = System.Drawing.Color.Transparent;
             this.butNewStatus.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.butNewStatus.Location = new System.Drawing.Point(254, 279);
-            this.butNewStatus.Margin = new System.Windows.Forms.Padding(2);
+            this.butNewStatus.Location = new System.Drawing.Point(381, 418);
             this.butNewStatus.Name = "butNewStatus";
-            this.butNewStatus.Size = new System.Drawing.Size(115, 24);
+            this.butNewStatus.Size = new System.Drawing.Size(172, 36);
             this.butNewStatus.TabIndex = 55;
             this.butNewStatus.Text = "New status";
             // 
@@ -149,9 +144,10 @@
             this.cmbNewStatus.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.cmbNewStatus.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(88)))), ((int)(((byte)(112)))));
             this.cmbNewStatus.ItemHeight = 30;
-            this.cmbNewStatus.Location = new System.Drawing.Point(382, 271);
+            this.cmbNewStatus.Location = new System.Drawing.Point(573, 406);
+            this.cmbNewStatus.Margin = new System.Windows.Forms.Padding(4);
             this.cmbNewStatus.Name = "cmbNewStatus";
-            this.cmbNewStatus.Size = new System.Drawing.Size(198, 36);
+            this.cmbNewStatus.Size = new System.Drawing.Size(295, 36);
             this.cmbNewStatus.TabIndex = 65;
             // 
             // butSave
@@ -166,12 +162,12 @@
             this.butSave.FillColor = System.Drawing.Color.LimeGreen;
             this.butSave.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butSave.ForeColor = System.Drawing.Color.Black;
-            this.butSave.Location = new System.Drawing.Point(382, 354);
-            this.butSave.Margin = new System.Windows.Forms.Padding(2);
+            this.butSave.Location = new System.Drawing.Point(573, 531);
             this.butSave.Name = "butSave";
-            this.butSave.Size = new System.Drawing.Size(92, 32);
+            this.butSave.Size = new System.Drawing.Size(138, 48);
             this.butSave.TabIndex = 66;
             this.butSave.Text = "Save";
+            this.butSave.Click += new System.EventHandler(this.butSave_Click_1);
             // 
             // butCancel
             // 
@@ -185,16 +181,16 @@
             this.butCancel.FillColor = System.Drawing.Color.Red;
             this.butCancel.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butCancel.ForeColor = System.Drawing.Color.Black;
-            this.butCancel.Location = new System.Drawing.Point(492, 354);
-            this.butCancel.Margin = new System.Windows.Forms.Padding(2);
+            this.butCancel.Location = new System.Drawing.Point(738, 531);
             this.butCancel.Name = "butCancel";
-            this.butCancel.Size = new System.Drawing.Size(88, 32);
+            this.butCancel.Size = new System.Drawing.Size(132, 48);
             this.butCancel.TabIndex = 67;
             this.butCancel.Text = "Cancel";
+            this.butCancel.Click += new System.EventHandler(this.butCancel_Click_1);
             // 
             // updateStatus
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(144F, 144F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.LightBlue;
             this.Controls.Add(this.butCancel);
@@ -208,9 +204,9 @@
             this.Controls.Add(this.lbStudentID);
             this.Controls.Add(this.labelHeader);
             this.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Margin = new System.Windows.Forms.Padding(4);
+            this.Margin = new System.Windows.Forms.Padding(6);
             this.Name = "updateStatus";
-            this.Size = new System.Drawing.Size(895, 544);
+            this.Size = new System.Drawing.Size(1342, 816);
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).EndInit();
             this.ResumeLayout(false);
 

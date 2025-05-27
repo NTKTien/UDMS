@@ -118,7 +118,7 @@ namespace AdminApp.Forms.Internal.NVPDT
         private void butManageRegisment_Click(object sender, EventArgs e)
         {
             panelContent.Controls.Clear();
-            manageRegistrationUC manageRegistration = new manageRegistrationUC();
+            manageRegisterUC manageRegistration = new manageRegisterUC();
             manageRegistration.Dock = DockStyle.Fill;
             panelContent.Controls.Add(manageRegistration);
         }

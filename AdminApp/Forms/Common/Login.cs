@@ -94,7 +94,7 @@ namespace AdminApp.Forms
                         GV gV = new GV();
                         gV.Show();
                     }
-                    else if (role.Equals("NV PDT", StringComparison.OrdinalIgnoreCase))
+                    else if (role.Equals("NV PĐT", StringComparison.OrdinalIgnoreCase))
                     {
                         NVPDT nvpdt = new NVPDT();
                         nvpdt.Show();

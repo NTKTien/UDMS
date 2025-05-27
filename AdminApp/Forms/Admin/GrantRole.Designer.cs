@@ -122,7 +122,7 @@
             this.labelColumnsGrantRole.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelColumnsGrantRole.Location = new System.Drawing.Point(20, 280);
             this.labelColumnsGrantRole.Name = "labelColumnsGrantRole";
-            this.labelColumnsGrantRole.Size = new System.Drawing.Size(109, 28);
+            this.labelColumnsGrantRole.Size = new System.Drawing.Size(89, 21);
             this.labelColumnsGrantRole.TabIndex = 36;
             this.labelColumnsGrantRole.Text = "COLUMNS";
             // 
@@ -147,7 +147,7 @@
             this.labelPrivilegesGrantRole.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelPrivilegesGrantRole.Location = new System.Drawing.Point(20, 220);
             this.labelPrivilegesGrantRole.Name = "labelPrivilegesGrantRole";
-            this.labelPrivilegesGrantRole.Size = new System.Drawing.Size(119, 28);
+            this.labelPrivilegesGrantRole.Size = new System.Drawing.Size(97, 21);
             this.labelPrivilegesGrantRole.TabIndex = 34;
             this.labelPrivilegesGrantRole.Text = "PRIVILEGES";
             // 
@@ -174,7 +174,7 @@
             this.labelObjectGrantRole.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelObjectGrantRole.Location = new System.Drawing.Point(20, 160);
             this.labelObjectGrantRole.Name = "labelObjectGrantRole";
-            this.labelObjectGrantRole.Size = new System.Drawing.Size(84, 28);
+            this.labelObjectGrantRole.Size = new System.Drawing.Size(67, 21);
             this.labelObjectGrantRole.TabIndex = 32;
             this.labelObjectGrantRole.Text = "OBJECT";
             // 
@@ -201,7 +201,7 @@
             this.labelObjectTypeGrantRole.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelObjectTypeGrantRole.Location = new System.Drawing.Point(20, 100);
             this.labelObjectTypeGrantRole.Name = "labelObjectTypeGrantRole";
-            this.labelObjectTypeGrantRole.Size = new System.Drawing.Size(137, 28);
+            this.labelObjectTypeGrantRole.Size = new System.Drawing.Size(109, 21);
             this.labelObjectTypeGrantRole.TabIndex = 30;
             this.labelObjectTypeGrantRole.Text = "OBJECT TYPE";
             // 
@@ -211,7 +211,7 @@
             this.lableRolenameGrant.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lableRolenameGrant.Location = new System.Drawing.Point(20, 40);
             this.lableRolenameGrant.Name = "lableRolenameGrant";
-            this.lableRolenameGrant.Size = new System.Drawing.Size(121, 28);
+            this.lableRolenameGrant.Size = new System.Drawing.Size(97, 21);
             this.lableRolenameGrant.TabIndex = 29;
             this.lableRolenameGrant.Text = "ROLENAME";
             // 
@@ -236,7 +236,7 @@
             // 
             // GrantRole
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 23F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 19F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.LightBlue;
             this.ClientSize = new System.Drawing.Size(800, 400);

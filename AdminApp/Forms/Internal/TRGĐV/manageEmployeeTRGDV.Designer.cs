@@ -34,15 +34,16 @@
             this.guna2PictureBox1 = new Guna.UI2.WinForms.Guna2PictureBox();
             this.textSearch = new Guna.UI2.WinForms.Guna2TextBox();
             this.dgvAssignedClasses = new Guna.UI2.WinForms.Guna2DataGridView();
+            this.labelHeader = new System.Windows.Forms.Label();
+            this.tbDepartmentName = new Guna.UI2.WinForms.Guna2TextBox();
+            this.lbDepartmentName = new System.Windows.Forms.Label();
             this.No = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.employeeID = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.fullName = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.sex = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.birth = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.phone = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dateOfBirth = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.phoneNumber = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.role = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.unitID = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.labelHeader = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvAssignedClasses)).BeginInit();
             this.SuspendLayout();
@@ -78,6 +79,7 @@
             this.textSearch.SelectedText = "";
             this.textSearch.Size = new System.Drawing.Size(232, 31);
             this.textSearch.TabIndex = 51;
+            this.textSearch.TextChanged += new System.EventHandler(this.textSearch_TextChanged);
             // 
             // dgvAssignedClasses
             // 
@@ -104,10 +106,9 @@
             this.employeeID,
             this.fullName,
             this.sex,
-            this.birth,
-            this.phone,
-            this.role,
-            this.unitID});
+            this.dateOfBirth,
+            this.phoneNumber,
+            this.role});
             dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle3.BackColor = System.Drawing.Color.White;
             dataGridViewCellStyle3.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -149,6 +150,47 @@
             this.dgvAssignedClasses.ThemeStyle.RowsStyle.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(231)))), ((int)(((byte)(229)))), ((int)(((byte)(255)))));
             this.dgvAssignedClasses.ThemeStyle.RowsStyle.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(71)))), ((int)(((byte)(69)))), ((int)(((byte)(94)))));
             // 
+            // labelHeader
+            // 
+            this.labelHeader.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.labelHeader.Location = new System.Drawing.Point(343, 6);
+            this.labelHeader.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.labelHeader.Name = "labelHeader";
+            this.labelHeader.Size = new System.Drawing.Size(220, 41);
+            this.labelHeader.TabIndex = 50;
+            this.labelHeader.Text = "MANAGE EMPLOYEE";
+            // 
+            // tbDepartmentName
+            // 
+            this.tbDepartmentName.Cursor = System.Windows.Forms.Cursors.IBeam;
+            this.tbDepartmentName.DefaultText = "";
+            this.tbDepartmentName.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
+            this.tbDepartmentName.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
+            this.tbDepartmentName.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.tbDepartmentName.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.tbDepartmentName.Enabled = false;
+            this.tbDepartmentName.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.tbDepartmentName.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.tbDepartmentName.ForeColor = System.Drawing.Color.Black;
+            this.tbDepartmentName.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.tbDepartmentName.Location = new System.Drawing.Point(128, 57);
+            this.tbDepartmentName.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
+            this.tbDepartmentName.Name = "tbDepartmentName";
+            this.tbDepartmentName.PlaceholderText = "";
+            this.tbDepartmentName.SelectedText = "";
+            this.tbDepartmentName.Size = new System.Drawing.Size(183, 31);
+            this.tbDepartmentName.TabIndex = 54;
+            // 
+            // lbDepartmentName
+            // 
+            this.lbDepartmentName.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbDepartmentName.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+            this.lbDepartmentName.Location = new System.Drawing.Point(18, 61);
+            this.lbDepartmentName.Name = "lbDepartmentName";
+            this.lbDepartmentName.Size = new System.Drawing.Size(152, 27);
+            this.lbDepartmentName.TabIndex = 53;
+            this.lbDepartmentName.Text = "Department:";
+            // 
             // No
             // 
             this.No.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
@@ -171,13 +213,12 @@
             // 
             // fullName
             // 
-            this.fullName.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
+            this.fullName.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
             this.fullName.FillWeight = 180F;
             this.fullName.HeaderText = "Full Name";
             this.fullName.MinimumWidth = 180;
             this.fullName.Name = "fullName";
             this.fullName.ReadOnly = true;
-            this.fullName.Width = 180;
             // 
             // sex
             // 
@@ -189,25 +230,25 @@
             this.sex.ReadOnly = true;
             this.sex.Width = 90;
             // 
-            // birth
+            // dateOfBirth
             // 
-            this.birth.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
-            this.birth.FillWeight = 140F;
-            this.birth.HeaderText = "Date of birth";
-            this.birth.MinimumWidth = 140;
-            this.birth.Name = "birth";
-            this.birth.ReadOnly = true;
-            this.birth.Width = 140;
+            this.dateOfBirth.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
+            this.dateOfBirth.FillWeight = 140F;
+            this.dateOfBirth.HeaderText = "Date of birth";
+            this.dateOfBirth.MinimumWidth = 140;
+            this.dateOfBirth.Name = "dateOfBirth";
+            this.dateOfBirth.ReadOnly = true;
+            this.dateOfBirth.Width = 140;
             // 
-            // phone
+            // phoneNumber
             // 
-            this.phone.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
-            this.phone.FillWeight = 140F;
-            this.phone.HeaderText = "Phone number";
-            this.phone.MinimumWidth = 140;
-            this.phone.Name = "phone";
-            this.phone.ReadOnly = true;
-            this.phone.Width = 140;
+            this.phoneNumber.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
+            this.phoneNumber.FillWeight = 140F;
+            this.phoneNumber.HeaderText = "Phone number";
+            this.phoneNumber.MinimumWidth = 140;
+            this.phoneNumber.Name = "phoneNumber";
+            this.phoneNumber.ReadOnly = true;
+            this.phoneNumber.Width = 140;
             // 
             // role
             // 
@@ -219,30 +260,12 @@
             this.role.ReadOnly = true;
             this.role.Width = 90;
             // 
-            // unitID
-            // 
-            this.unitID.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
-            this.unitID.FillWeight = 90F;
-            this.unitID.HeaderText = "Unit ID";
-            this.unitID.MinimumWidth = 90;
-            this.unitID.Name = "unitID";
-            this.unitID.ReadOnly = true;
-            this.unitID.Width = 90;
-            // 
-            // labelHeader
-            // 
-            this.labelHeader.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelHeader.Location = new System.Drawing.Point(343, 6);
-            this.labelHeader.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.labelHeader.Name = "labelHeader";
-            this.labelHeader.Size = new System.Drawing.Size(220, 41);
-            this.labelHeader.TabIndex = 50;
-            this.labelHeader.Text = "MANAGE EMPLOYEE";
-            // 
             // manageEmployeeTRGDV
             // 
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
             this.BackColor = System.Drawing.Color.LightBlue;
+            this.Controls.Add(this.tbDepartmentName);
+            this.Controls.Add(this.lbDepartmentName);
             this.Controls.Add(this.guna2PictureBox1);
             this.Controls.Add(this.textSearch);
             this.Controls.Add(this.dgvAssignedClasses);
@@ -262,14 +285,15 @@
         private Guna.UI2.WinForms.Guna2PictureBox guna2PictureBox1;
         private Guna.UI2.WinForms.Guna2TextBox textSearch;
         private Guna.UI2.WinForms.Guna2DataGridView dgvAssignedClasses;
+        private System.Windows.Forms.Label labelHeader;
+        private Guna.UI2.WinForms.Guna2TextBox tbDepartmentName;
+        private System.Windows.Forms.Label lbDepartmentName;
         private System.Windows.Forms.DataGridViewTextBoxColumn No;
         private System.Windows.Forms.DataGridViewTextBoxColumn employeeID;
         private System.Windows.Forms.DataGridViewTextBoxColumn fullName;
         private System.Windows.Forms.DataGridViewTextBoxColumn sex;
-        private System.Windows.Forms.DataGridViewTextBoxColumn birth;
-        private System.Windows.Forms.DataGridViewTextBoxColumn phone;
+        private System.Windows.Forms.DataGridViewTextBoxColumn dateOfBirth;
+        private System.Windows.Forms.DataGridViewTextBoxColumn phoneNumber;
         private System.Windows.Forms.DataGridViewTextBoxColumn role;
-        private System.Windows.Forms.DataGridViewTextBoxColumn unitID;
-        private System.Windows.Forms.Label labelHeader;
     }
 }

@@ -36,9 +36,9 @@
             this.dgvAssignedClasses = new Guna.UI2.WinForms.Guna2DataGridView();
             this.labelHeader = new System.Windows.Forms.Label();
             this.No = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.courseOpenID = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.classID = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.courseID = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.lecturerID = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.teacherID = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Semester = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Year = new System.Windows.Forms.DataGridViewTextBoxColumn();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).BeginInit();
@@ -76,6 +76,7 @@
             this.textSearch.SelectedText = "";
             this.textSearch.Size = new System.Drawing.Size(243, 31);
             this.textSearch.TabIndex = 49;
+            this.textSearch.TextChanged += new System.EventHandler(this.textSearch_TextChanged);
             // 
             // dgvAssignedClasses
             // 
@@ -99,9 +100,9 @@
             this.dgvAssignedClasses.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.EnableResizing;
             this.dgvAssignedClasses.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.No,
-            this.courseOpenID,
+            this.classID,
             this.courseID,
-            this.lecturerID,
+            this.teacherID,
             this.Semester,
             this.Year});
             dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
@@ -148,12 +149,12 @@
             // labelHeader
             // 
             this.labelHeader.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelHeader.Location = new System.Drawing.Point(349, 9);
+            this.labelHeader.Location = new System.Drawing.Point(333, 9);
             this.labelHeader.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.labelHeader.Name = "labelHeader";
-            this.labelHeader.Size = new System.Drawing.Size(220, 41);
+            this.labelHeader.Size = new System.Drawing.Size(251, 41);
             this.labelHeader.TabIndex = 48;
-            this.labelHeader.Text = "TECHING SCHEDULE";
+            this.labelHeader.Text = "TEACHING SCHEDULE";
             // 
             // No
             // 
@@ -165,15 +166,15 @@
             this.No.ReadOnly = true;
             this.No.Width = 70;
             // 
-            // courseOpenID
+            // classID
             // 
-            this.courseOpenID.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
-            this.courseOpenID.FillWeight = 180F;
-            this.courseOpenID.HeaderText = "Open Course ID";
-            this.courseOpenID.MinimumWidth = 180;
-            this.courseOpenID.Name = "courseOpenID";
-            this.courseOpenID.ReadOnly = true;
-            this.courseOpenID.Width = 180;
+            this.classID.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
+            this.classID.FillWeight = 180F;
+            this.classID.HeaderText = "Class ID";
+            this.classID.MinimumWidth = 180;
+            this.classID.Name = "classID";
+            this.classID.ReadOnly = true;
+            this.classID.Width = 180;
             // 
             // courseID
             // 
@@ -185,15 +186,15 @@
             this.courseID.ReadOnly = true;
             this.courseID.Width = 160;
             // 
-            // lecturerID
+            // teacherID
             // 
-            this.lecturerID.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
-            this.lecturerID.FillWeight = 160F;
-            this.lecturerID.HeaderText = "Lecturer ID";
-            this.lecturerID.MinimumWidth = 160;
-            this.lecturerID.Name = "lecturerID";
-            this.lecturerID.ReadOnly = true;
-            this.lecturerID.Width = 160;
+            this.teacherID.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
+            this.teacherID.FillWeight = 160F;
+            this.teacherID.HeaderText = "Teacher ID";
+            this.teacherID.MinimumWidth = 160;
+            this.teacherID.Name = "teacherID";
+            this.teacherID.ReadOnly = true;
+            this.teacherID.Width = 160;
             // 
             // Semester
             // 
@@ -241,9 +242,9 @@
         private Guna.UI2.WinForms.Guna2DataGridView dgvAssignedClasses;
         private System.Windows.Forms.Label labelHeader;
         private System.Windows.Forms.DataGridViewTextBoxColumn No;
-        private System.Windows.Forms.DataGridViewTextBoxColumn courseOpenID;
+        private System.Windows.Forms.DataGridViewTextBoxColumn classID;
         private System.Windows.Forms.DataGridViewTextBoxColumn courseID;
-        private System.Windows.Forms.DataGridViewTextBoxColumn lecturerID;
+        private System.Windows.Forms.DataGridViewTextBoxColumn teacherID;
         private System.Windows.Forms.DataGridViewTextBoxColumn Semester;
         private System.Windows.Forms.DataGridViewTextBoxColumn Year;
     }

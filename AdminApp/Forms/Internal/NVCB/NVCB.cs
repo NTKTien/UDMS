@@ -15,6 +15,7 @@ namespace AdminApp.Forms.Internal.NVCB
         public NVCB()
         {
             InitializeComponent();
+            ButHome_Click(ButHome, EventArgs.Empty);
 
         }
 

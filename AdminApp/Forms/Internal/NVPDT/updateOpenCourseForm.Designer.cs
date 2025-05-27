@@ -1,4 +1,4 @@
-﻿namespace AdminApp.Forms.Internal.NVPCTSV
+﻿namespace AdminApp.Forms.Internal.NVPDT
 {
     partial class updateOpenCourseForm
     {
@@ -30,6 +30,7 @@
         {
             this.panelHeader = new System.Windows.Forms.Panel();
             this.labelHeader = new System.Windows.Forms.Label();
+            this.logo = new Guna.UI2.WinForms.Guna2PictureBox();
             this.butCancel = new Guna.UI2.WinForms.Guna2Button();
             this.butUpdate = new Guna.UI2.WinForms.Guna2Button();
             this.cmbSemester = new Guna.UI2.WinForms.Guna2ComboBox();
@@ -42,7 +43,6 @@
             this.lbLecturerID = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.lbCourseID = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.lbOpenCourseID = new Guna.UI2.WinForms.Guna2HtmlLabel();
-            this.logo = new Guna.UI2.WinForms.Guna2PictureBox();
             this.panelHeader.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.logo)).BeginInit();
             this.SuspendLayout();
@@ -56,18 +56,32 @@
             this.panelHeader.Location = new System.Drawing.Point(0, 0);
             this.panelHeader.Margin = new System.Windows.Forms.Padding(4);
             this.panelHeader.Name = "panelHeader";
-            this.panelHeader.Size = new System.Drawing.Size(590, 64);
+            this.panelHeader.Size = new System.Drawing.Size(708, 76);
             this.panelHeader.TabIndex = 58;
             // 
             // labelHeader
             // 
             this.labelHeader.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelHeader.Location = new System.Drawing.Point(66, 17);
+            this.labelHeader.Location = new System.Drawing.Point(80, 21);
             this.labelHeader.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.labelHeader.Name = "labelHeader";
-            this.labelHeader.Size = new System.Drawing.Size(304, 34);
+            this.labelHeader.Size = new System.Drawing.Size(364, 40);
             this.labelHeader.TabIndex = 24;
             this.labelHeader.Text = "UPDATE COURSE OFFERING";
+            // 
+            // logo
+            // 
+            this.logo.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.logo.FillColor = System.Drawing.Color.Transparent;
+            this.logo.Image = global::AdminApp.Properties.Resources.icon_upadteRegistration;
+            this.logo.ImageRotate = 0F;
+            this.logo.Location = new System.Drawing.Point(3, 3);
+            this.logo.Margin = new System.Windows.Forms.Padding(4);
+            this.logo.Name = "logo";
+            this.logo.Size = new System.Drawing.Size(63, 68);
+            this.logo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.logo.TabIndex = 16;
+            this.logo.TabStop = false;
             // 
             // butCancel
             // 
@@ -81,10 +95,9 @@
             this.butCancel.FillColor = System.Drawing.Color.Red;
             this.butCancel.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butCancel.ForeColor = System.Drawing.Color.Black;
-            this.butCancel.Location = new System.Drawing.Point(310, 510);
-            this.butCancel.Margin = new System.Windows.Forms.Padding(2);
+            this.butCancel.Location = new System.Drawing.Point(372, 612);
             this.butCancel.Name = "butCancel";
-            this.butCancel.Size = new System.Drawing.Size(120, 40);
+            this.butCancel.Size = new System.Drawing.Size(144, 48);
             this.butCancel.TabIndex = 79;
             this.butCancel.Text = "Cancel";
             this.butCancel.Click += new System.EventHandler(this.butCancel_Click);
@@ -101,12 +114,12 @@
             this.butUpdate.FillColor = System.Drawing.Color.LimeGreen;
             this.butUpdate.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butUpdate.ForeColor = System.Drawing.Color.Black;
-            this.butUpdate.Location = new System.Drawing.Point(170, 510);
-            this.butUpdate.Margin = new System.Windows.Forms.Padding(2);
+            this.butUpdate.Location = new System.Drawing.Point(204, 612);
             this.butUpdate.Name = "butUpdate";
-            this.butUpdate.Size = new System.Drawing.Size(120, 40);
+            this.butUpdate.Size = new System.Drawing.Size(144, 48);
             this.butUpdate.TabIndex = 78;
             this.butUpdate.Text = "Update";
+            this.butUpdate.Click += new System.EventHandler(this.butUpdate_Click_1);
             // 
             // cmbSemester
             // 
@@ -118,10 +131,10 @@
             this.cmbSemester.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.cmbSemester.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(88)))), ((int)(((byte)(112)))));
             this.cmbSemester.ItemHeight = 30;
-            this.cmbSemester.Location = new System.Drawing.Point(253, 329);
+            this.cmbSemester.Location = new System.Drawing.Point(303, 394);
             this.cmbSemester.Margin = new System.Windows.Forms.Padding(4);
             this.cmbSemester.Name = "cmbSemester";
-            this.cmbSemester.Size = new System.Drawing.Size(246, 36);
+            this.cmbSemester.Size = new System.Drawing.Size(295, 36);
             this.cmbSemester.TabIndex = 77;
             // 
             // lbYear
@@ -129,10 +142,9 @@
             this.lbYear.AutoSize = false;
             this.lbYear.BackColor = System.Drawing.Color.Transparent;
             this.lbYear.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbYear.Location = new System.Drawing.Point(89, 409);
-            this.lbYear.Margin = new System.Windows.Forms.Padding(2);
+            this.lbYear.Location = new System.Drawing.Point(106, 490);
             this.lbYear.Name = "lbYear";
-            this.lbYear.Size = new System.Drawing.Size(125, 30);
+            this.lbYear.Size = new System.Drawing.Size(150, 36);
             this.lbYear.TabIndex = 68;
             this.lbYear.Text = "Year";
             // 
@@ -147,12 +159,12 @@
             this.tbYear.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.tbYear.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.tbYear.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.tbYear.Location = new System.Drawing.Point(251, 403);
-            this.tbYear.Margin = new System.Windows.Forms.Padding(2, 4, 2, 4);
+            this.tbYear.Location = new System.Drawing.Point(302, 483);
+            this.tbYear.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.tbYear.Name = "tbYear";
             this.tbYear.PlaceholderText = "";
             this.tbYear.SelectedText = "";
-            this.tbYear.Size = new System.Drawing.Size(248, 36);
+            this.tbYear.Size = new System.Drawing.Size(297, 44);
             this.tbYear.TabIndex = 73;
             // 
             // tbLetureID
@@ -166,12 +178,12 @@
             this.tbLetureID.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.tbLetureID.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.tbLetureID.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.tbLetureID.Location = new System.Drawing.Point(253, 256);
-            this.tbLetureID.Margin = new System.Windows.Forms.Padding(2, 4, 2, 4);
+            this.tbLetureID.Location = new System.Drawing.Point(303, 308);
+            this.tbLetureID.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.tbLetureID.Name = "tbLetureID";
             this.tbLetureID.PlaceholderText = "";
             this.tbLetureID.SelectedText = "";
-            this.tbLetureID.Size = new System.Drawing.Size(248, 36);
+            this.tbLetureID.Size = new System.Drawing.Size(297, 44);
             this.tbLetureID.TabIndex = 74;
             // 
             // tbCourseID
@@ -186,12 +198,12 @@
             this.tbCourseID.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.tbCourseID.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.tbCourseID.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.tbCourseID.Location = new System.Drawing.Point(251, 179);
-            this.tbCourseID.Margin = new System.Windows.Forms.Padding(2, 4, 2, 4);
+            this.tbCourseID.Location = new System.Drawing.Point(302, 214);
+            this.tbCourseID.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.tbCourseID.Name = "tbCourseID";
             this.tbCourseID.PlaceholderText = "";
             this.tbCourseID.SelectedText = "";
-            this.tbCourseID.Size = new System.Drawing.Size(248, 36);
+            this.tbCourseID.Size = new System.Drawing.Size(297, 44);
             this.tbCourseID.TabIndex = 75;
             // 
             // tbOpenCourseID
@@ -206,12 +218,12 @@
             this.tbOpenCourseID.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.tbOpenCourseID.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.tbOpenCourseID.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.tbOpenCourseID.Location = new System.Drawing.Point(253, 97);
-            this.tbOpenCourseID.Margin = new System.Windows.Forms.Padding(2, 4, 2, 4);
+            this.tbOpenCourseID.Location = new System.Drawing.Point(303, 117);
+            this.tbOpenCourseID.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.tbOpenCourseID.Name = "tbOpenCourseID";
             this.tbOpenCourseID.PlaceholderText = "";
             this.tbOpenCourseID.SelectedText = "";
-            this.tbOpenCourseID.Size = new System.Drawing.Size(248, 36);
+            this.tbOpenCourseID.Size = new System.Drawing.Size(297, 44);
             this.tbOpenCourseID.TabIndex = 76;
             // 
             // lbSemester
@@ -219,10 +231,9 @@
             this.lbSemester.AutoSize = false;
             this.lbSemester.BackColor = System.Drawing.Color.Transparent;
             this.lbSemester.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbSemester.Location = new System.Drawing.Point(89, 335);
-            this.lbSemester.Margin = new System.Windows.Forms.Padding(2);
+            this.lbSemester.Location = new System.Drawing.Point(106, 402);
             this.lbSemester.Name = "lbSemester";
-            this.lbSemester.Size = new System.Drawing.Size(125, 30);
+            this.lbSemester.Size = new System.Drawing.Size(150, 36);
             this.lbSemester.TabIndex = 69;
             this.lbSemester.Text = "Semester";
             // 
@@ -231,10 +242,9 @@
             this.lbLecturerID.AutoSize = false;
             this.lbLecturerID.BackColor = System.Drawing.Color.Transparent;
             this.lbLecturerID.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbLecturerID.Location = new System.Drawing.Point(89, 262);
-            this.lbLecturerID.Margin = new System.Windows.Forms.Padding(2);
+            this.lbLecturerID.Location = new System.Drawing.Point(106, 315);
             this.lbLecturerID.Name = "lbLecturerID";
-            this.lbLecturerID.Size = new System.Drawing.Size(125, 30);
+            this.lbLecturerID.Size = new System.Drawing.Size(150, 36);
             this.lbLecturerID.TabIndex = 70;
             this.lbLecturerID.Text = "Leturer ID";
             // 
@@ -243,10 +253,9 @@
             this.lbCourseID.AutoSize = false;
             this.lbCourseID.BackColor = System.Drawing.Color.Transparent;
             this.lbCourseID.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbCourseID.Location = new System.Drawing.Point(89, 185);
-            this.lbCourseID.Margin = new System.Windows.Forms.Padding(2);
+            this.lbCourseID.Location = new System.Drawing.Point(106, 222);
             this.lbCourseID.Name = "lbCourseID";
-            this.lbCourseID.Size = new System.Drawing.Size(129, 30);
+            this.lbCourseID.Size = new System.Drawing.Size(154, 36);
             this.lbCourseID.TabIndex = 71;
             this.lbCourseID.Text = "Course ID";
             // 
@@ -255,33 +264,18 @@
             this.lbOpenCourseID.AutoSize = false;
             this.lbOpenCourseID.BackColor = System.Drawing.Color.Transparent;
             this.lbOpenCourseID.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbOpenCourseID.Location = new System.Drawing.Point(89, 99);
-            this.lbOpenCourseID.Margin = new System.Windows.Forms.Padding(2);
+            this.lbOpenCourseID.Location = new System.Drawing.Point(106, 118);
             this.lbOpenCourseID.Name = "lbOpenCourseID";
-            this.lbOpenCourseID.Size = new System.Drawing.Size(160, 30);
+            this.lbOpenCourseID.Size = new System.Drawing.Size(192, 36);
             this.lbOpenCourseID.TabIndex = 72;
             this.lbOpenCourseID.Text = "Open Course ID";
             // 
-            // logo
-            // 
-            this.logo.Anchor = System.Windows.Forms.AnchorStyles.Left;
-            this.logo.FillColor = System.Drawing.Color.Transparent;
-            this.logo.Image = global::AdminApp.Properties.Resources.icon_upadteRegistration;
-            this.logo.ImageRotate = 0F;
-            this.logo.Location = new System.Drawing.Point(3, 3);
-            this.logo.Margin = new System.Windows.Forms.Padding(4);
-            this.logo.Name = "logo";
-            this.logo.Size = new System.Drawing.Size(52, 56);
-            this.logo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.logo.TabIndex = 16;
-            this.logo.TabStop = false;
-            // 
             // updateOpenCourseForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(120F, 120F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(144F, 144F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.LightBlue;
-            this.ClientSize = new System.Drawing.Size(590, 581);
+            this.ClientSize = new System.Drawing.Size(708, 698);
             this.Controls.Add(this.butCancel);
             this.Controls.Add(this.butUpdate);
             this.Controls.Add(this.cmbSemester);

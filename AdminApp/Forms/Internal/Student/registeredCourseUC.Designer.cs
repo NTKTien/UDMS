@@ -33,7 +33,7 @@
             System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
             this.dgvRegisteredCourses = new Guna.UI2.WinForms.Guna2DataGridView();
             this.No = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.subOpenID = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.classID = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.courseID = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.CourseName = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.pracScore = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -72,7 +72,7 @@
             this.dgvRegisteredCourses.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.EnableResizing;
             this.dgvRegisteredCourses.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.No,
-            this.subOpenID,
+            this.classID,
             this.courseID,
             this.CourseName,
             this.pracScore,
@@ -132,16 +132,16 @@
             this.No.ReadOnly = true;
             this.No.Width = 40;
             // 
-            // subOpenID
+            // classID
             // 
-            this.subOpenID.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
-            this.subOpenID.FillWeight = 70F;
-            this.subOpenID.HeaderText = "subOpen ID";
-            this.subOpenID.MinimumWidth = 70;
-            this.subOpenID.Name = "subOpenID";
-            this.subOpenID.ReadOnly = true;
-            this.subOpenID.Visible = false;
-            this.subOpenID.Width = 70;
+            this.classID.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
+            this.classID.FillWeight = 70F;
+            this.classID.HeaderText = "Class ID";
+            this.classID.MinimumWidth = 70;
+            this.classID.Name = "classID";
+            this.classID.ReadOnly = true;
+            this.classID.Visible = false;
+            this.classID.Width = 70;
             // 
             // courseID
             // 
@@ -246,8 +246,9 @@
             this.textSearch.Name = "textSearch";
             this.textSearch.PlaceholderText = "Search here";
             this.textSearch.SelectedText = "";
-            this.textSearch.Size = new System.Drawing.Size(232, 31);
+            this.textSearch.Size = new System.Drawing.Size(232, 39);
             this.textSearch.TabIndex = 54;
+            this.textSearch.TextChanged += new System.EventHandler(this.textSearch_TextChanged);
             // 
             // butDelete
             // 
@@ -267,6 +268,7 @@
             this.butDelete.Size = new System.Drawing.Size(96, 32);
             this.butDelete.TabIndex = 53;
             this.butDelete.Text = "Cancel";
+            this.butDelete.Click += new System.EventHandler(this.butDelete_Click);
             // 
             // labelHeader
             // 
@@ -289,7 +291,7 @@
             this.Controls.Add(this.butDelete);
             this.Controls.Add(this.labelHeader);
             this.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "registeredCourseUC";
             this.Size = new System.Drawing.Size(895, 544);
             ((System.ComponentModel.ISupportInitialize)(this.dgvRegisteredCourses)).EndInit();
@@ -301,8 +303,12 @@
         #endregion
 
         private Guna.UI2.WinForms.Guna2DataGridView dgvRegisteredCourses;
+        private Guna.UI2.WinForms.Guna2PictureBox guna2PictureBox1;
+        private Guna.UI2.WinForms.Guna2TextBox textSearch;
+        private Guna.UI2.WinForms.Guna2Button butDelete;
+        private System.Windows.Forms.Label labelHeader;
         private System.Windows.Forms.DataGridViewTextBoxColumn No;
-        private System.Windows.Forms.DataGridViewTextBoxColumn subOpenID;
+        private System.Windows.Forms.DataGridViewTextBoxColumn classID;
         private System.Windows.Forms.DataGridViewTextBoxColumn courseID;
         private System.Windows.Forms.DataGridViewTextBoxColumn CourseName;
         private System.Windows.Forms.DataGridViewTextBoxColumn pracScore;
@@ -311,9 +317,5 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn avgScore;
         private System.Windows.Forms.DataGridViewTextBoxColumn Semester;
         private System.Windows.Forms.DataGridViewTextBoxColumn Year;
-        private Guna.UI2.WinForms.Guna2PictureBox guna2PictureBox1;
-        private Guna.UI2.WinForms.Guna2TextBox textSearch;
-        private Guna.UI2.WinForms.Guna2Button butDelete;
-        private System.Windows.Forms.Label labelHeader;
     }
 }
