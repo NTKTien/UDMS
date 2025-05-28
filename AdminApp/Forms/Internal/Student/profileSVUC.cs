@@ -42,7 +42,7 @@ namespace AdminApp.Forms.Internal
                                 this.tbStudentID.Text = row["MASV"].ToString();
                                 this.tbFullName.Text = row["HOTEN"].ToString();
                                 this.tbGender.Text = row["PHAi"].ToString();
-                                this.tbBirth.Text = row["NGSINH"].ToString();
+                                this.tbBirth.Text = Convert.ToDateTime(row["NGSINH"]).ToString("dd/MM/yyyy");
                                 this.tbAddress.Text = row["DCHI"].ToString();
                                 this.tbPhoneNumber.Text = row["DT"].ToString();
                                 this.tbFaculty.Text = row["KHOA"].ToString();

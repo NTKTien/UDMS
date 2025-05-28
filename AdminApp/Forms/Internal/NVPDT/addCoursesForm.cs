@@ -16,10 +16,23 @@ namespace AdminApp.Forms.Internal.NVPDT
 
         private void addCoursesForm_Load(object sender, EventArgs e)
         {
-            cmbSemester.Items.Clear();
-            cmbSemester.Items.AddRange(new object[] { "1", "2", "3" });
-            cmbSemester.SelectedIndex = 0;
+            // Xác định tháng hiện tại
+            int month = DateTime.Now.Month;
+            int year = DateTime.Now.Year;
+            string semester = "";
+
+            if (month >= 9 && month <= 12)
+                semester = "3";
+            else if (month >= 1 && month <= 4)
+                semester = "1";
+            else if (month >= 5 && month <= 8)
+                semester = "2";
+
+            tbSemester.Text = semester;
+            tbSemester.Enabled = false; // Không cho chọn
             tbOpenCourseID.ReadOnly = false;
+            tbYear.Text = year.ToString();
+            lbYear.Enabled = false;
 
             try
             {
@@ -51,22 +64,12 @@ namespace AdminApp.Forms.Internal.NVPDT
             string mamm = tbOpenCourseID.Text.Trim();
             string mahp = tbCourseID.Text.Trim();
             string magv = tbLetureID.Text.Trim();
-            string yearText = guna2TextBox1.Text.Trim();
 
             if (string.IsNullOrWhiteSpace(mamm) ||
                 string.IsNullOrWhiteSpace(mahp) ||
-                string.IsNullOrWhiteSpace(magv) ||
-                cmbSemester.SelectedItem == null ||
-                string.IsNullOrWhiteSpace(yearText))
+                string.IsNullOrWhiteSpace(magv))
             {
                 MessageBox.Show("Vui lòng nhập đầy đủ thông tin.", "Thiếu thông tin", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                return;
-            }
-
-            if (!int.TryParse(cmbSemester.SelectedItem.ToString(), out int hk) ||
-                !int.TryParse(yearText, out int nam))
-            {
-                MessageBox.Show("Học kỳ và năm phải là số nguyên.", "Dữ liệu không hợp lệ", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
@@ -93,8 +96,8 @@ namespace AdminApp.Forms.Internal.NVPDT
                     string checkSemesterYear = "SELECT COUNT(*) FROM admin.v_momon_pdt WHERE HK = :hk AND NAM = :nam";
                     using (OracleCommand checkCmd = new OracleCommand(checkSemesterYear, conn))
                     {
-                        checkCmd.Parameters.Add(new OracleParameter("hk", hk));
-                        checkCmd.Parameters.Add(new OracleParameter("nam", nam));
+                        checkCmd.Parameters.Add(new OracleParameter("hk", tbSemester.Text));
+                        checkCmd.Parameters.Add(new OracleParameter("nam", tbYear.Text));
                         int count = Convert.ToInt32(checkCmd.ExecuteScalar());
                         if (count == 0)
                         {
@@ -112,8 +115,8 @@ namespace AdminApp.Forms.Internal.NVPDT
                         cmd.Parameters.Add(new OracleParameter("mamm", mamm));
                         cmd.Parameters.Add(new OracleParameter("mahp", mahp));
                         cmd.Parameters.Add(new OracleParameter("magv", magv));
-                        cmd.Parameters.Add(new OracleParameter("hk", hk));
-                        cmd.Parameters.Add(new OracleParameter("nam", nam));
+                        cmd.Parameters.Add(new OracleParameter("hk", tbSemester.Text));
+                        cmd.Parameters.Add(new OracleParameter("nam", tbYear.Text));
 
                         cmd.ExecuteNonQuery();
                         MessageBox.Show("Thêm môn học mở thành công!", "Thành công", MessageBoxButtons.OK, MessageBoxIcon.Information);

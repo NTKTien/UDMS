@@ -47,7 +47,7 @@ namespace AdminApp.Forms.Internal.GV
                             dgvfacultyStudent.Rows[rowIndex].Cells["studentID"].Value = row["MASV"];
                             dgvfacultyStudent.Rows[rowIndex].Cells["fullName"].Value = row["HOTEN"];
                             dgvfacultyStudent.Rows[rowIndex].Cells["sex"].Value = row["PHAi"];
-                            dgvfacultyStudent.Rows[rowIndex].Cells["dateOfBirth"].Value = row["NGSINH"];
+                            dgvfacultyStudent.Rows[rowIndex].Cells["dateOfBirth"].Value = Convert.ToDateTime(row["NGSINH"]).ToString("dd/MM/yyyy");
                             dgvfacultyStudent.Rows[rowIndex].Cells["address"].Value = row["DCHI"];
                             dgvfacultyStudent.Rows[rowIndex].Cells["phoneNumber"].Value = row["DT"];
                             dgvfacultyStudent.Rows[rowIndex].Cells["faculty"].Value = row["KHOA"];

@@ -36,13 +36,13 @@
             this.lbCourseID = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.lbLecturerID = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.lbSemester = new Guna.UI2.WinForms.Guna2HtmlLabel();
-            this.cmbSemester = new Guna.UI2.WinForms.Guna2ComboBox();
             this.lbYear = new Guna.UI2.WinForms.Guna2HtmlLabel();
-            this.guna2TextBox1 = new Guna.UI2.WinForms.Guna2TextBox();
+            this.tbYear = new Guna.UI2.WinForms.Guna2TextBox();
             this.butCancel = new Guna.UI2.WinForms.Guna2Button();
             this.butSave = new Guna.UI2.WinForms.Guna2Button();
             this.tbCourseID = new Guna.UI2.WinForms.Guna2TextBox();
             this.tbLetureID = new Guna.UI2.WinForms.Guna2TextBox();
+            this.tbSemester = new Guna.UI2.WinForms.Guna2TextBox();
             this.panelHeader.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.logo)).BeginInit();
             this.SuspendLayout();
@@ -147,21 +147,6 @@
             this.lbSemester.TabIndex = 55;
             this.lbSemester.Text = "Semester";
             // 
-            // cmbSemester
-            // 
-            this.cmbSemester.BackColor = System.Drawing.Color.Transparent;
-            this.cmbSemester.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
-            this.cmbSemester.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmbSemester.FocusedColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.cmbSemester.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.cmbSemester.Font = new System.Drawing.Font("Segoe UI", 10F);
-            this.cmbSemester.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(88)))), ((int)(((byte)(112)))));
-            this.cmbSemester.ItemHeight = 30;
-            this.cmbSemester.Location = new System.Drawing.Point(195, 263);
-            this.cmbSemester.Name = "cmbSemester";
-            this.cmbSemester.Size = new System.Drawing.Size(198, 36);
-            this.cmbSemester.TabIndex = 65;
-            // 
             // lbYear
             // 
             this.lbYear.AutoSize = false;
@@ -174,24 +159,24 @@
             this.lbYear.TabIndex = 55;
             this.lbYear.Text = "Year";
             // 
-            // guna2TextBox1
+            // tbYear
             // 
-            this.guna2TextBox1.Cursor = System.Windows.Forms.Cursors.IBeam;
-            this.guna2TextBox1.DefaultText = "";
-            this.guna2TextBox1.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
-            this.guna2TextBox1.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
-            this.guna2TextBox1.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.guna2TextBox1.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
-            this.guna2TextBox1.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.guna2TextBox1.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.guna2TextBox1.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.guna2TextBox1.Location = new System.Drawing.Point(194, 322);
-            this.guna2TextBox1.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
-            this.guna2TextBox1.Name = "guna2TextBox1";
-            this.guna2TextBox1.PlaceholderText = "";
-            this.guna2TextBox1.SelectedText = "";
-            this.guna2TextBox1.Size = new System.Drawing.Size(198, 29);
-            this.guna2TextBox1.TabIndex = 56;
+            this.tbYear.Cursor = System.Windows.Forms.Cursors.IBeam;
+            this.tbYear.DefaultText = "";
+            this.tbYear.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
+            this.tbYear.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
+            this.tbYear.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.tbYear.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.tbYear.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.tbYear.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.tbYear.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.tbYear.Location = new System.Drawing.Point(194, 322);
+            this.tbYear.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
+            this.tbYear.Name = "tbYear";
+            this.tbYear.PlaceholderText = "";
+            this.tbYear.SelectedText = "";
+            this.tbYear.Size = new System.Drawing.Size(198, 29);
+            this.tbYear.TabIndex = 56;
             // 
             // butCancel
             // 
@@ -271,18 +256,37 @@
             this.tbLetureID.Size = new System.Drawing.Size(198, 29);
             this.tbLetureID.TabIndex = 56;
             // 
+            // tbSemester
+            // 
+            this.tbSemester.Cursor = System.Windows.Forms.Cursors.IBeam;
+            this.tbSemester.DefaultText = "";
+            this.tbSemester.DisabledState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(208)))), ((int)(((byte)(208)))), ((int)(((byte)(208)))));
+            this.tbSemester.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(226)))), ((int)(((byte)(226)))), ((int)(((byte)(226)))));
+            this.tbSemester.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.tbSemester.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
+            this.tbSemester.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.tbSemester.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.tbSemester.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
+            this.tbSemester.Location = new System.Drawing.Point(194, 268);
+            this.tbSemester.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
+            this.tbSemester.Name = "tbSemester";
+            this.tbSemester.PlaceholderText = "";
+            this.tbSemester.SelectedText = "";
+            this.tbSemester.Size = new System.Drawing.Size(198, 29);
+            this.tbSemester.TabIndex = 68;
+            // 
             // addCoursesForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.LightBlue;
             this.ClientSize = new System.Drawing.Size(467, 478);
+            this.Controls.Add(this.tbSemester);
             this.Controls.Add(this.butCancel);
             this.Controls.Add(this.butSave);
-            this.Controls.Add(this.cmbSemester);
             this.Controls.Add(this.panelHeader);
             this.Controls.Add(this.lbYear);
-            this.Controls.Add(this.guna2TextBox1);
+            this.Controls.Add(this.tbYear);
             this.Controls.Add(this.tbLetureID);
             this.Controls.Add(this.tbCourseID);
             this.Controls.Add(this.tbOpenCourseID);
@@ -312,12 +316,12 @@
         private Guna.UI2.WinForms.Guna2HtmlLabel lbCourseID;
         private Guna.UI2.WinForms.Guna2HtmlLabel lbLecturerID;
         private Guna.UI2.WinForms.Guna2HtmlLabel lbSemester;
-        private Guna.UI2.WinForms.Guna2ComboBox cmbSemester;
         private Guna.UI2.WinForms.Guna2HtmlLabel lbYear;
-        private Guna.UI2.WinForms.Guna2TextBox guna2TextBox1;
+        private Guna.UI2.WinForms.Guna2TextBox tbYear;
         private Guna.UI2.WinForms.Guna2Button butCancel;
         private Guna.UI2.WinForms.Guna2Button butSave;
         private Guna.UI2.WinForms.Guna2TextBox tbCourseID;
         private Guna.UI2.WinForms.Guna2TextBox tbLetureID;
+        private Guna.UI2.WinForms.Guna2TextBox tbSemester;
     }
 }

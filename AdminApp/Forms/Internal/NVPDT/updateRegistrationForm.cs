@@ -70,6 +70,19 @@ namespace AdminApp.Forms.Internal.NVPDT
                         }
                     }
 
+                    checkQuery = "SELECT COUNT(*) FROM ADMIN.DANGKY WHERE MAMM = :newMamm";
+                    using (OracleCommand checkCmd = new OracleCommand(checkQuery, conn))
+                    {
+                        checkCmd.Parameters.Add(new OracleParameter("newMamm", newMamm));
+                        int exists = Convert.ToInt32(checkCmd.ExecuteScalar());
+
+                        if (exists != 1)
+                        {
+                            MessageBox.Show("Môn này không được mở ở học kỳ hiện tại", "Môn chưa mở", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                            return;
+                        }
+                    }
+
                     // Cập nhật MAMM
                     string updateQuery = @"
                         UPDATE ADMIN.DANGKY 

@@ -43,7 +43,9 @@ namespace AdminApp.Forms.Internal.NVPDT
                                 tbCourseID.Text = reader["MAHP"].ToString();
                                 tbLetureID.Text = reader["MAGV"].ToString();
                                 cmbSemester.SelectedItem = reader["HK"].ToString();
+                                cmbSemester.Enabled = false;
                                 tbYear.Text = reader["NAM"].ToString();
+                                tbYear.Enabled = false;
                             }
                         }
                     }

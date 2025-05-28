@@ -45,7 +45,6 @@
             this.tbAddress = new Guna.UI2.WinForms.Guna2TextBox();
             this.tbPhoneNumber = new Guna.UI2.WinForms.Guna2TextBox();
             this.butSave = new Guna.UI2.WinForms.Guna2Button();
-            this.butCancel = new Guna.UI2.WinForms.Guna2Button();
             this.labelProfile = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
@@ -315,32 +314,13 @@
             this.butSave.FillColor = System.Drawing.Color.LimeGreen;
             this.butSave.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butSave.ForeColor = System.Drawing.Color.Black;
-            this.butSave.Location = new System.Drawing.Point(348, 460);
+            this.butSave.Location = new System.Drawing.Point(694, 442);
             this.butSave.Margin = new System.Windows.Forms.Padding(2);
             this.butSave.Name = "butSave";
             this.butSave.Size = new System.Drawing.Size(96, 32);
             this.butSave.TabIndex = 3;
             this.butSave.Text = "Save";
             this.butSave.Click += new System.EventHandler(this.butSave_Click);
-            // 
-            // butCancel
-            // 
-            this.butCancel.BorderColor = System.Drawing.Color.WhiteSmoke;
-            this.butCancel.BorderRadius = 7;
-            this.butCancel.BorderThickness = 3;
-            this.butCancel.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.butCancel.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.butCancel.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.butCancel.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.butCancel.FillColor = System.Drawing.Color.Red;
-            this.butCancel.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.butCancel.ForeColor = System.Drawing.Color.Black;
-            this.butCancel.Location = new System.Drawing.Point(482, 460);
-            this.butCancel.Margin = new System.Windows.Forms.Padding(2);
-            this.butCancel.Name = "butCancel";
-            this.butCancel.Size = new System.Drawing.Size(96, 32);
-            this.butCancel.TabIndex = 4;
-            this.butCancel.Text = "Cancel";
             // 
             // labelProfile
             // 
@@ -359,7 +339,6 @@
             this.BackColor = System.Drawing.Color.LightBlue;
             this.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.Controls.Add(this.labelProfile);
-            this.Controls.Add(this.butCancel);
             this.Controls.Add(this.butSave);
             this.Controls.Add(this.tbPhoneNumber);
             this.Controls.Add(this.tbAddress);
@@ -404,7 +383,6 @@
         private Guna.UI2.WinForms.Guna2TextBox tbAddress;
         private Guna.UI2.WinForms.Guna2TextBox tbPhoneNumber;
         private Guna.UI2.WinForms.Guna2Button butSave;
-        private Guna.UI2.WinForms.Guna2Button butCancel;
         private System.Windows.Forms.Label labelProfile;
     }
 }

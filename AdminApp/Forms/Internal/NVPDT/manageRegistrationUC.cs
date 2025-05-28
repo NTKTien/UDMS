@@ -23,16 +23,7 @@ namespace AdminApp.Forms.Internal.NVPDT
 
         private void LoadRegisterData()
         {
-            string query = @"
-                SELECT 
-                    MASV AS StudentID,
-                    MAMM AS CourseID,
-                    diemth AS PracScore,
-                    diemqt AS ProgScore,
-                    diemck AS FinalScore,
-                    ROUND((diemth + diemqt * 2 + diemck * 7) / 10, 2) AS AvgScore
-                FROM admin.DANGKY
-                ORDER BY MASV, MAMM";
+            string query = @"SELECT MASV, MAMM from admin.DANGKY";
 
             try
             {
@@ -53,12 +44,8 @@ namespace AdminApp.Forms.Internal.NVPDT
                             int rowIndex = dgvAssignedClasses.Rows.Add();
 
                             dgvAssignedClasses.Rows[rowIndex].Cells["No"].Value = stt++;
-                            dgvAssignedClasses.Rows[rowIndex].Cells["studentID"].Value = row["StudentID"];
-                            dgvAssignedClasses.Rows[rowIndex].Cells["courseID"].Value = row["CourseID"];
-                            dgvAssignedClasses.Rows[rowIndex].Cells["pracScore"].Value = row["PracScore"];
-                            dgvAssignedClasses.Rows[rowIndex].Cells["progScore"].Value = row["ProgScore"];
-                            dgvAssignedClasses.Rows[rowIndex].Cells["finalScore"].Value = row["FinalScore"];
-                            dgvAssignedClasses.Rows[rowIndex].Cells["avgScore"].Value = row["AvgScore"];
+                            dgvAssignedClasses.Rows[rowIndex].Cells["studentID"].Value = row["MASV"];
+                            dgvAssignedClasses.Rows[rowIndex].Cells["courseID"].Value = row["MAMM"];
                         }
 
                         // Format hiển thị đẹp
