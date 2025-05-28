@@ -13,7 +13,7 @@ namespace AdminApp.Forms.Internal.NVPDT
             InitializeComponent();
             tbStudentID.ReadOnly = false; // Cho phép nhập
             cmbNewStatus.Items.Clear();
-            cmbNewStatus.Items.AddRange(new string[] { "Đang học", "Tạm dừng", "Thôi học", "Tốt nghiệp" }); // hoặc danh sách tùy ý
+            cmbNewStatus.Items.AddRange(new string[] { "Đang học", "Bảo lưu", "Thôi học", "Tốt nghiệp" }); // hoặc danh sách tùy ý
             cmbNewStatus.SelectedIndex = -1;
         }
 
@@ -23,7 +23,7 @@ namespace AdminApp.Forms.Internal.NVPDT
 
             if (string.IsNullOrWhiteSpace(masv))
             {
-                MessageBox.Show("Vui lòng nhập mã sinh viên.", "Thiếu thông tin", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Please enter the student ID.", "Missing Information", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
@@ -40,17 +40,17 @@ namespace AdminApp.Forms.Internal.NVPDT
 
                         if (result == null)
                         {
-                            MessageBox.Show("Không tìm thấy sinh viên.", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                            MessageBox.Show("Student not found.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                             return;
                         }
 
-                        tbCurrentStatus.Text = result == DBNull.Value ? "(Chưa có)" : result.ToString();
+                        tbCurrentStatus.Text = result == DBNull.Value ? "(Not set)" : result.ToString();
                     }
                 }
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Lỗi khi truy vấn tình trạng sinh viên: " + ex.Message, "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("An error occurred while retrieving the student status: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
@@ -61,7 +61,7 @@ namespace AdminApp.Forms.Internal.NVPDT
 
             if (string.IsNullOrWhiteSpace(masv) || string.IsNullOrWhiteSpace(newStatus))
             {
-                MessageBox.Show("Vui lòng nhập đầy đủ mã sinh viên và tình trạng mới.", "Thiếu thông tin", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Please enter both student ID and new status.", "Missing Information", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
@@ -82,19 +82,19 @@ namespace AdminApp.Forms.Internal.NVPDT
 
                         if (rows > 0)
                         {
-                            MessageBox.Show("Cập nhật tình trạng học tập thành công!", "Thành công", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                            MessageBox.Show("Student status updated successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
                             tbCurrentStatus.Text = newStatus;
                         }
                         else
                         {
-                            MessageBox.Show("Không tìm thấy sinh viên để cập nhật.", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                            MessageBox.Show("No matching student found to update.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                         }
                     }
                 }
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Lỗi khi cập nhật tình trạng: " + ex.Message, "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("An error occurred while updating the status: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 

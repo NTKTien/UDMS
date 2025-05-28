@@ -42,7 +42,7 @@
             this.lbPhone = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.butStatus = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.lbFaculty = new Guna.UI2.WinForms.Guna2HtmlLabel();
-            this.lbBirth = new Guna.UI2.WinForms.Guna2HtmlLabel();
+            this.lbBirthdate = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.lbGender = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.lbFullName = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.lbStudentID = new Guna.UI2.WinForms.Guna2HtmlLabel();
@@ -61,7 +61,7 @@
             this.DateTimePickerBirth.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.DateTimePickerBirth.Format = System.Windows.Forms.DateTimePickerFormat.Long;
             this.DateTimePickerBirth.Location = new System.Drawing.Point(212, 324);
-            this.DateTimePickerBirth.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.DateTimePickerBirth.Margin = new System.Windows.Forms.Padding(4);
             this.DateTimePickerBirth.MaxDate = new System.DateTime(9998, 12, 31, 0, 0, 0, 0);
             this.DateTimePickerBirth.MinDate = new System.DateTime(1753, 1, 1, 0, 0, 0, 0);
             this.DateTimePickerBirth.Name = "DateTimePickerBirth";
@@ -80,7 +80,7 @@
             this.cmbStatus.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(88)))), ((int)(((byte)(112)))));
             this.cmbStatus.ItemHeight = 30;
             this.cmbStatus.Location = new System.Drawing.Point(674, 164);
-            this.cmbStatus.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.cmbStatus.Margin = new System.Windows.Forms.Padding(4);
             this.cmbStatus.Name = "cmbStatus";
             this.cmbStatus.Size = new System.Drawing.Size(246, 36);
             this.cmbStatus.TabIndex = 64;
@@ -96,7 +96,7 @@
             this.cmbFaculty.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(88)))), ((int)(((byte)(112)))));
             this.cmbFaculty.ItemHeight = 30;
             this.cmbFaculty.Location = new System.Drawing.Point(674, 90);
-            this.cmbFaculty.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.cmbFaculty.Margin = new System.Windows.Forms.Padding(4);
             this.cmbFaculty.Name = "cmbFaculty";
             this.cmbFaculty.Size = new System.Drawing.Size(246, 36);
             this.cmbFaculty.TabIndex = 64;
@@ -112,7 +112,7 @@
             this.cmbGender.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(88)))), ((int)(((byte)(112)))));
             this.cmbGender.ItemHeight = 30;
             this.cmbGender.Location = new System.Drawing.Point(212, 244);
-            this.cmbGender.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.cmbGender.Margin = new System.Windows.Forms.Padding(4);
             this.cmbGender.Name = "cmbGender";
             this.cmbGender.Size = new System.Drawing.Size(246, 36);
             this.cmbGender.TabIndex = 64;
@@ -279,17 +279,17 @@
             this.lbFaculty.TabIndex = 49;
             this.lbFaculty.Text = "Faculty";
             // 
-            // lbBirth
+            // lbBirthdate
             // 
-            this.lbBirth.AutoSize = false;
-            this.lbBirth.BackColor = System.Drawing.Color.Transparent;
-            this.lbBirth.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbBirth.Location = new System.Drawing.Point(46, 328);
-            this.lbBirth.Margin = new System.Windows.Forms.Padding(2);
-            this.lbBirth.Name = "lbBirth";
-            this.lbBirth.Size = new System.Drawing.Size(128, 30);
-            this.lbBirth.TabIndex = 48;
-            this.lbBirth.Text = "Date of Birth";
+            this.lbBirthdate.AutoSize = false;
+            this.lbBirthdate.BackColor = System.Drawing.Color.Transparent;
+            this.lbBirthdate.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbBirthdate.Location = new System.Drawing.Point(46, 328);
+            this.lbBirthdate.Margin = new System.Windows.Forms.Padding(2);
+            this.lbBirthdate.Name = "lbBirthdate";
+            this.lbBirthdate.Size = new System.Drawing.Size(128, 30);
+            this.lbBirthdate.TabIndex = 48;
+            this.lbBirthdate.Text = "Birthdate";
             // 
             // lbGender
             // 
@@ -334,7 +334,7 @@
             this.panelHeader.Controls.Add(this.logo);
             this.panelHeader.Dock = System.Windows.Forms.DockStyle.Top;
             this.panelHeader.Location = new System.Drawing.Point(0, 0);
-            this.panelHeader.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.panelHeader.Margin = new System.Windows.Forms.Padding(4);
             this.panelHeader.Name = "panelHeader";
             this.panelHeader.Size = new System.Drawing.Size(962, 64);
             this.panelHeader.TabIndex = 45;
@@ -346,7 +346,7 @@
             this.logo.Image = global::AdminApp.Properties.Resources.icon_addStudent;
             this.logo.ImageRotate = 0F;
             this.logo.Location = new System.Drawing.Point(0, 0);
-            this.logo.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.logo.Margin = new System.Windows.Forms.Padding(4);
             this.logo.Name = "logo";
             this.logo.Size = new System.Drawing.Size(81, 60);
             this.logo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -382,14 +382,14 @@
             this.panelMain.Controls.Add(this.lbAddress);
             this.panelMain.Controls.Add(this.butStatus);
             this.panelMain.Controls.Add(this.lbFaculty);
-            this.panelMain.Controls.Add(this.lbBirth);
+            this.panelMain.Controls.Add(this.lbBirthdate);
             this.panelMain.Controls.Add(this.lbGender);
             this.panelMain.Controls.Add(this.lbFullName);
             this.panelMain.Controls.Add(this.lbStudentID);
             this.panelMain.Controls.Add(this.panelHeader);
             this.panelMain.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panelMain.Location = new System.Drawing.Point(0, 0);
-            this.panelMain.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.panelMain.Margin = new System.Windows.Forms.Padding(4);
             this.panelMain.Name = "panelMain";
             this.panelMain.Size = new System.Drawing.Size(964, 494);
             this.panelMain.TabIndex = 1;
@@ -403,7 +403,7 @@
             this.Controls.Add(this.panelMain);
             this.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
-            this.Margin = new System.Windows.Forms.Padding(5, 5, 5, 5);
+            this.Margin = new System.Windows.Forms.Padding(5);
             this.Name = "updateStudentForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "updateStudentForm";
@@ -431,7 +431,7 @@
         private Guna.UI2.WinForms.Guna2HtmlLabel lbPhone;
         private Guna.UI2.WinForms.Guna2HtmlLabel butStatus;
         private Guna.UI2.WinForms.Guna2HtmlLabel lbFaculty;
-        private Guna.UI2.WinForms.Guna2HtmlLabel lbBirth;
+        private Guna.UI2.WinForms.Guna2HtmlLabel lbBirthdate;
         private Guna.UI2.WinForms.Guna2HtmlLabel lbGender;
         private Guna.UI2.WinForms.Guna2HtmlLabel lbFullName;
         private Guna.UI2.WinForms.Guna2HtmlLabel lbStudentID;

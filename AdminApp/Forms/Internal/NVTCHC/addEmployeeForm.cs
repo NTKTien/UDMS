@@ -52,6 +52,7 @@ namespace AdminApp.Forms.Internal.NVTCHC
             cmbRole.DisplayMember = "Value";
             cmbRole.ValueMember = "Key";
         }
+
         private void LoadDepartmentData()
         {
             using (OracleConnection conn = new OracleConnection(GlobalInfo.ConnectionString))
@@ -113,18 +114,12 @@ namespace AdminApp.Forms.Internal.NVTCHC
 
         private bool IsValidPhoneNumber(string phone)
         {
-            if (phone.Length != 10)
-                return false;
-
-            if (!phone.StartsWith("0"))
-                return false;
-
+            if (phone.Length != 10) return false;
+            if (!phone.StartsWith("0")) return false;
             foreach (char c in phone)
             {
-                if (!char.IsDigit(c))
-                    return false;
+                if (!char.IsDigit(c)) return false;
             }
-
             return true;
         }
 
@@ -178,15 +173,12 @@ namespace AdminApp.Forms.Internal.NVTCHC
                 return false;
             }
 
-            if (!string.IsNullOrWhiteSpace(tbSalary.Text))
+            if (!decimal.TryParse(tbSalary.Text, out decimal salary) || salary < 0)
             {
-                if (!decimal.TryParse(tbSalary.Text, out decimal salary) || salary < 0)
-                {
-                    MessageBox.Show("Employee salary cannot be negative!", "Warning",
-                                  MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                    tbSalary.Focus();
-                    return false;
-                }
+                MessageBox.Show("Employee salary cannot be negative!", "Warning",
+                              MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                tbSalary.Focus();
+                return false;
             }
 
             if (string.IsNullOrWhiteSpace(tbAllowance.Text))
@@ -197,15 +189,12 @@ namespace AdminApp.Forms.Internal.NVTCHC
                 return false;
             }
 
-            if (!string.IsNullOrWhiteSpace(tbAllowance.Text))
+            if (!decimal.TryParse(tbAllowance.Text, out decimal allowance) || allowance < 0)
             {
-                if (!decimal.TryParse(tbAllowance.Text, out decimal allowance) || allowance < 0)
-                {
-                    MessageBox.Show("Employee allowance cannot be negative!", "Warning",
-                                  MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                    tbAllowance.Focus();
-                    return false;
-                }
+                MessageBox.Show("Employee allowance cannot be negative!", "Warning",
+                              MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                tbAllowance.Focus();
+                return false;
             }
 
             if (!string.IsNullOrWhiteSpace(tbPhoneNumber.Text))
@@ -300,7 +289,6 @@ namespace AdminApp.Forms.Internal.NVTCHC
             }
             catch (OracleException ex)
             {
-
                 MessageBox.Show($"Insert data error from Oracle DB: {ex.Message}", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return false;
             }

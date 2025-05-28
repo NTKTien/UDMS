@@ -39,7 +39,7 @@ namespace AdminApp.Forms.Internal.NVPDT
                         {
                             if (reader.Read())
                             {
-                                tbOpenCourseID.Text = reader["MAMM"].ToString();
+                                tbCourseOfferingID.Text = reader["MAMM"].ToString();
                                 tbCourseID.Text = reader["MAHP"].ToString();
                                 tbLetureID.Text = reader["MAGV"].ToString();
                                 cmbSemester.SelectedItem = reader["HK"].ToString();
@@ -53,7 +53,7 @@ namespace AdminApp.Forms.Internal.NVPDT
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Lỗi khi tải dữ liệu: " + ex.Message, "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Failed to load course data: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 this.Close();
             }
         }
@@ -75,13 +75,13 @@ namespace AdminApp.Forms.Internal.NVPDT
                 string.IsNullOrWhiteSpace(semesterText) ||
                 string.IsNullOrWhiteSpace(yearText))
             {
-                MessageBox.Show("Vui lòng nhập đầy đủ thông tin.", "Thiếu thông tin", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Please fill in all required fields.", "Missing Information", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
             if (!int.TryParse(semesterText, out int hk) || !int.TryParse(yearText, out int nam))
             {
-                MessageBox.Show("Học kỳ và năm học phải là số nguyên.", "Dữ liệu không hợp lệ", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Semester and year must be integers.", "Invalid Input", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
@@ -99,7 +99,7 @@ namespace AdminApp.Forms.Internal.NVPDT
                         int count = Convert.ToInt32(checkCmd.ExecuteScalar());
                         if (count == 0)
                         {
-                            MessageBox.Show("Học kỳ hoặc năm học không hợp lệ. Vui lòng nhập đúng học kỳ và năm có thể mở môn học!", "Sai học kỳ hoặc năm", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                            MessageBox.Show("Invalid semester or year. Please enter a valid combination that allows course offering.", "Invalid Semester or Year", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                             return;
                         }
                     }
@@ -120,20 +120,20 @@ namespace AdminApp.Forms.Internal.NVPDT
                         int rows = cmd.ExecuteNonQuery();
                         if (rows > 0)
                         {
-                            MessageBox.Show("Cập nhật môn học mở thành công!", "Thành công", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                            MessageBox.Show("Course offering updated successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
                             this.DialogResult = DialogResult.OK;
                             this.Close();
                         }
                         else
                         {
-                            MessageBox.Show("Không thể cập nhật môn học.", "Thất bại", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                            MessageBox.Show("Unable to update course offering.", "Update Failed", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                         }
                     }
                 }
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Lỗi khi cập nhật: " + ex.Message, "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("An error occurred while updating: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
     }

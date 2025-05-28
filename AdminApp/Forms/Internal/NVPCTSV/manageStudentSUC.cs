@@ -35,16 +35,16 @@ namespace AdminApp.Forms.Internal.NVPCTSV
                     if (string.IsNullOrEmpty(searchText))
                     {
                         query = @"SELECT MASV, HOTEN, PHAI, NGSINH, DCHI, DT, KHOA, TINHTRANG 
-                                FROM admin.SINHVIEN 
-                                ORDER BY MASV";
+                                  FROM admin.SINHVIEN 
+                                  ORDER BY MASV";
                         cmd = new OracleCommand(query, conn);
                     }
                     else
                     {
                         query = @"SELECT MASV, HOTEN, PHAI, NGSINH, DCHI, DT, KHOA, TINHTRANG 
-                                FROM admin.SINHVIEN
-                                WHERE UPPER(HOTEN) LIKE :searchText
-                                ORDER BY MASV";
+                                  FROM admin.SINHVIEN
+                                  WHERE UPPER(HOTEN) LIKE :searchText
+                                  ORDER BY MASV";
                         cmd = new OracleCommand(query, conn);
                         cmd.Parameters.Add(":searchText", OracleDbType.Varchar2).Value = $"%{searchText.ToUpper()}%";
                     }
@@ -76,8 +76,8 @@ namespace AdminApp.Forms.Internal.NVPCTSV
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Load student error: {ex.Message}", "Error",
-                              MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show($"An error occurred while loading student data:\n{ex.Message}",
+                                "Loading Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
@@ -104,7 +104,8 @@ namespace AdminApp.Forms.Internal.NVPCTSV
             }
             else
             {
-                MessageBox.Show("Please select a student to edit!");
+                MessageBox.Show("Please select a student to edit.", "Selection Required",
+                                MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
 
@@ -112,7 +113,8 @@ namespace AdminApp.Forms.Internal.NVPCTSV
         {
             if (dgvStudent.SelectedRows.Count == 0)
             {
-                MessageBox.Show("Please select a student to delete!");
+                MessageBox.Show("Please select a student to delete.", "Selection Required",
+                                MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
@@ -121,11 +123,10 @@ namespace AdminApp.Forms.Internal.NVPCTSV
                 string SID = dgvStudent.SelectedRows[0].Cells["SID"].Value.ToString();
 
                 DialogResult result = MessageBox.Show(
-                    $"Are you sure you want to delete student '{SID}'?",
-                    "Confirm",
+                    $"Are you sure you want to permanently delete student '{SID}'?",
+                    "Confirm Deletion",
                     MessageBoxButtons.YesNo,
-                    MessageBoxIcon.Question
-                );
+                    MessageBoxIcon.Question);
 
                 if (result == DialogResult.Yes)
                 {
@@ -138,16 +139,17 @@ namespace AdminApp.Forms.Internal.NVPCTSV
                         {
                             cmd.Parameters.Add(new OracleParameter(":MASV", SID));
                             int rowsAffected = cmd.ExecuteNonQuery();
+
                             if (rowsAffected > 0)
                             {
-                                MessageBox.Show("Student deleted successfully!", "Information",
-                                              MessageBoxButtons.OK, MessageBoxIcon.Information);
+                                MessageBox.Show("Student deleted successfully.",
+                                                "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
                                 ReloadStudent();
                             }
                             else
                             {
-                                MessageBox.Show("Cannot found student!", "Warning",
-                                              MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                                MessageBox.Show("Student not found or already deleted.",
+                                                "Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                             }
                         }
                     }
@@ -157,15 +159,16 @@ namespace AdminApp.Forms.Internal.NVPCTSV
             {
                 if (ex.Message.Contains("FOREIGN KEY constraint") || ex.Message.Contains("ORA-02292"))
                 {
-                    MessageBox.Show("Cannot delete the student because the data is being referenced elsewhere.", "Warning",
-                                   MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                    ReloadStudent();
+                    MessageBox.Show("Unable to delete student because the record is referenced in other data.",
+                                    "Deletion Conflict", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 }
                 else
                 {
-                    MessageBox.Show($"Delete student error: {ex.Message}", "Error",
-                        MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show($"An error occurred while deleting the student:\n{ex.Message}",
+                                    "Deletion Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
+
+                ReloadStudent();
             }
         }
 

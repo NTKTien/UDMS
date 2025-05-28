@@ -10,7 +10,6 @@ using System.Windows.Forms;
 using AdminApp.Utils;
 using Oracle.ManagedDataAccess.Client;
 
-
 namespace AdminApp.Forms.Internal.NVPCTSV
 {
     public partial class updateStudentForm : Form
@@ -41,7 +40,7 @@ namespace AdminApp.Forms.Internal.NVPCTSV
                 {
                     conn.Open();
                     string query = @"SELECT MASV, HOTEN, PHAI, NGSINH, DCHI, DT, KHOA, TINHTRANG 
-                                   FROM admin.SINHVIEN WHERE MASV = :studentId";
+                                     FROM admin.SINHVIEN WHERE MASV = :studentId";
 
                     OracleCommand cmd = new OracleCommand(query, conn);
                     cmd.Parameters.Add(":studentId", OracleDbType.Varchar2).Value = selectedStudentID;
@@ -64,7 +63,6 @@ namespace AdminApp.Forms.Internal.NVPCTSV
                             }
 
                             tbAddress.Text = reader["DCHI"]?.ToString() ?? "";
-
                             tbPhoneNumber.Text = reader["DT"]?.ToString() ?? "";
 
                             string khoa = reader["KHOA"]?.ToString();
@@ -82,16 +80,16 @@ namespace AdminApp.Forms.Internal.NVPCTSV
                         }
                         else
                         {
-                            MessageBox.Show("Can not found student!", "Warning",
-                                          MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                            MessageBox.Show("Student not found in the system.", "Warning",
+                                            MessageBoxButtons.OK, MessageBoxIcon.Warning);
                             this.Close();
                         }
                     }
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show("Update student error: " + ex.Message, "Error",
-                                  MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show("An error occurred while loading student data: " + ex.Message, "Error",
+                                    MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
         }
@@ -133,8 +131,8 @@ namespace AdminApp.Forms.Internal.NVPCTSV
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show("Failed to load faculty: " + ex.Message, "Error",
-                                  MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show("Failed to load faculty data: " + ex.Message, "Error",
+                                    MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
         }
@@ -160,16 +158,16 @@ namespace AdminApp.Forms.Internal.NVPCTSV
         {
             if (string.IsNullOrWhiteSpace(tbFullName.Text))
             {
-                MessageBox.Show("Student name cannot be empty!", "Warning",
-                              MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Full name must not be empty.", "Validation Error",
+                                MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 tbFullName.Focus();
                 return false;
             }
 
             if (DateTimePickerBirth.Value > DateTime.Now.AddYears(-18))
             {
-                MessageBox.Show("Student must be at least 18 years old!", "Input Error",
-                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("The student must be at least 18 years old.", "Validation Error",
+                                MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 DateTimePickerBirth.Focus();
                 return false;
             }
@@ -179,8 +177,8 @@ namespace AdminApp.Forms.Internal.NVPCTSV
                 string phone = tbPhoneNumber.Text.Trim();
                 if (!IsValidPhoneNumber(phone))
                 {
-                    MessageBox.Show("Invalid phone number!", "Warning",
-                                  MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    MessageBox.Show("Please enter a valid phone number (10–11 digits, starting with 0).", "Validation Error",
+                                    MessageBoxButtons.OK, MessageBoxIcon.Warning);
                     tbPhoneNumber.Focus();
                     return false;
                 }
@@ -197,13 +195,7 @@ namespace AdminApp.Forms.Internal.NVPCTSV
             if (!phone.StartsWith("0"))
                 return false;
 
-            foreach (char c in phone)
-            {
-                if (!char.IsDigit(c))
-                    return false;
-            }
-
-            return true;
+            return phone.All(char.IsDigit);
         }
 
         private void UpdateStudentData()
@@ -215,13 +207,13 @@ namespace AdminApp.Forms.Internal.NVPCTSV
                     conn.Open();
 
                     string query = @"UPDATE admin.SINHVIEN SET 
-                                   HOTEN = :hoTen,
-                                   PHAI = :phai,
-                                   NGSINH = :ngaySinh,
-                                   DCHI = :diaChi,
-                                   DT = :dienThoai,
-                                   KHOA = :khoa
-                                   WHERE MASV = :maSV";
+                                     HOTEN = :hoTen,
+                                     PHAI = :phai,
+                                     NGSINH = :ngaySinh,
+                                     DCHI = :diaChi,
+                                     DT = :dienThoai,
+                                     KHOA = :khoa
+                                     WHERE MASV = :maSV";
 
                     OracleCommand cmd = new OracleCommand(query, conn);
 
@@ -239,29 +231,30 @@ namespace AdminApp.Forms.Internal.NVPCTSV
 
                     if (rowsAffected > 0)
                     {
-                        MessageBox.Show("Update student successfully!", "Information",
-                                      MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        MessageBox.Show("Student information updated successfully.", "Success",
+                                        MessageBoxButtons.OK, MessageBoxIcon.Information);
                         this.DialogResult = DialogResult.OK;
                         this.Close();
                     }
                     else
                     {
-                        MessageBox.Show("No data update!", "Warning",
-                                      MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                        MessageBox.Show("No changes were made to the student data.", "Information",
+                                        MessageBoxButtons.OK, MessageBoxIcon.Warning);
                     }
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show("Update student error: " + ex.Message, "Error",
-                                  MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show("An error occurred while updating student data: " + ex.Message, "Error",
+                                    MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
         }
 
         private void butCancel_Click(object sender, EventArgs e)
         {
-            DialogResult result = MessageBox.Show("Are you sure to cancel? Changed information will not be saved.",
-                                                "Confirm", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+            DialogResult result = MessageBox.Show(
+                "Are you sure you want to cancel? All unsaved changes will be lost.",
+                "Confirmation", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
 
             if (result == DialogResult.Yes)
             {

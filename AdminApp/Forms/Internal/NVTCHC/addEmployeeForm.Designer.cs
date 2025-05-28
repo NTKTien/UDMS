@@ -46,7 +46,7 @@
             this.lbGender = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.lbFullName = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.lbRole = new Guna.UI2.WinForms.Guna2HtmlLabel();
-            this.lbBirth = new Guna.UI2.WinForms.Guna2HtmlLabel();
+            this.lbBirthdate = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.panelHeader = new System.Windows.Forms.Panel();
             this.labelHeader = new System.Windows.Forms.Label();
             this.logo = new Guna.UI2.WinForms.Guna2PictureBox();
@@ -76,7 +76,7 @@
             this.panelMain.Controls.Add(this.lbGender);
             this.panelMain.Controls.Add(this.lbFullName);
             this.panelMain.Controls.Add(this.lbRole);
-            this.panelMain.Controls.Add(this.lbBirth);
+            this.panelMain.Controls.Add(this.lbBirthdate);
             this.panelMain.Controls.Add(this.panelHeader);
             this.panelMain.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panelMain.Location = new System.Drawing.Point(0, 0);
@@ -347,17 +347,17 @@
             this.lbRole.TabIndex = 100;
             this.lbRole.Text = "Role";
             // 
-            // lbBirth
+            // lbBirthdate
             // 
-            this.lbBirth.AutoSize = false;
-            this.lbBirth.BackColor = System.Drawing.Color.Transparent;
-            this.lbBirth.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbBirth.Location = new System.Drawing.Point(44, 338);
-            this.lbBirth.Margin = new System.Windows.Forms.Padding(2);
-            this.lbBirth.Name = "lbBirth";
-            this.lbBirth.Size = new System.Drawing.Size(128, 30);
-            this.lbBirth.TabIndex = 102;
-            this.lbBirth.Text = "Date of Birth";
+            this.lbBirthdate.AutoSize = false;
+            this.lbBirthdate.BackColor = System.Drawing.Color.Transparent;
+            this.lbBirthdate.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbBirthdate.Location = new System.Drawing.Point(44, 338);
+            this.lbBirthdate.Margin = new System.Windows.Forms.Padding(2);
+            this.lbBirthdate.Name = "lbBirthdate";
+            this.lbBirthdate.Size = new System.Drawing.Size(128, 30);
+            this.lbBirthdate.TabIndex = 102;
+            this.lbBirthdate.Text = "Birthdate";
             // 
             // panelHeader
             // 
@@ -455,7 +455,7 @@
         private Guna.UI2.WinForms.Guna2HtmlLabel lbGender;
         private Guna.UI2.WinForms.Guna2HtmlLabel lbFullName;
         private Guna.UI2.WinForms.Guna2HtmlLabel lbRole;
-        private Guna.UI2.WinForms.Guna2HtmlLabel lbBirth;
+        private Guna.UI2.WinForms.Guna2HtmlLabel lbBirthdate;
         private System.Windows.Forms.Panel panelHeader;
         private System.Windows.Forms.Label labelHeader;
         private Guna.UI2.WinForms.Guna2PictureBox logo;

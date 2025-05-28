@@ -44,8 +44,8 @@
             this.SID = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.pracScore = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.progScore = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.finalExam = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.finalScore = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.totalScore = new System.Windows.Forms.DataGridViewTextBoxColumn();
             ((System.ComponentModel.ISupportInitialize)(this.dgvfacultyStudent)).BeginInit();
             this.SuspendLayout();
             // 
@@ -97,8 +97,8 @@
             this.SID,
             this.pracScore,
             this.progScore,
-            this.finalExam,
-            this.finalScore});
+            this.finalScore,
+            this.totalScore});
             dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle3.BackColor = System.Drawing.Color.White;
             dataGridViewCellStyle3.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -285,15 +285,6 @@
             this.progScore.Name = "progScore";
             this.progScore.ReadOnly = true;
             // 
-            // finalExam
-            // 
-            this.finalExam.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
-            this.finalExam.FillWeight = 80F;
-            this.finalExam.HeaderText = "Final Exam";
-            this.finalExam.MinimumWidth = 80;
-            this.finalExam.Name = "finalExam";
-            this.finalExam.ReadOnly = true;
-            // 
             // finalScore
             // 
             this.finalScore.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
@@ -302,6 +293,15 @@
             this.finalScore.MinimumWidth = 80;
             this.finalScore.Name = "finalScore";
             this.finalScore.ReadOnly = true;
+            // 
+            // totalScore
+            // 
+            this.totalScore.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.Fill;
+            this.totalScore.FillWeight = 80F;
+            this.totalScore.HeaderText = "Total Score";
+            this.totalScore.MinimumWidth = 80;
+            this.totalScore.Name = "totalScore";
+            this.totalScore.ReadOnly = true;
             // 
             // scoreManagementUC
             // 
@@ -340,7 +340,7 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn SID;
         private System.Windows.Forms.DataGridViewTextBoxColumn pracScore;
         private System.Windows.Forms.DataGridViewTextBoxColumn progScore;
-        private System.Windows.Forms.DataGridViewTextBoxColumn finalExam;
         private System.Windows.Forms.DataGridViewTextBoxColumn finalScore;
+        private System.Windows.Forms.DataGridViewTextBoxColumn totalScore;
     }
 }

@@ -39,13 +39,13 @@ namespace AdminApp.Forms.Internal.NVPDT
 
             if (string.IsNullOrWhiteSpace(newMamm))
             {
-                MessageBox.Show("Vui lòng nhập Mã Môn học mở mới!", "Thiếu thông tin", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Please enter the new course offering ID!", "Missing Information", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
             if (newMamm == originalMAMM)
             {
-                MessageBox.Show("Không có thay đổi để cập nhật.", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show("No changes detected to update.", "Information", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 return;
             }
 
@@ -65,7 +65,7 @@ namespace AdminApp.Forms.Internal.NVPDT
 
                         if (exists > 0)
                         {
-                            MessageBox.Show("Sinh viên đã đăng ký môn học này rồi.", "Trùng đăng ký", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                            MessageBox.Show("The student has already registered for this course.", "Duplicate Registration", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                             return;
                         }
                     }
@@ -78,7 +78,7 @@ namespace AdminApp.Forms.Internal.NVPDT
 
                         if (exists != 1)
                         {
-                            MessageBox.Show("Môn này không được mở ở học kỳ hiện tại", "Môn chưa mở", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                            MessageBox.Show("This course is not currently offered in the current semester.", "Invalid Course", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                             return;
                         }
                     }
@@ -98,20 +98,20 @@ namespace AdminApp.Forms.Internal.NVPDT
                         int rows = updateCmd.ExecuteNonQuery();
                         if (rows > 0)
                         {
-                            MessageBox.Show("Cập nhật đăng ký thành công!", "Thành công", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                            MessageBox.Show("Registration updated successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
                             this.DialogResult = DialogResult.OK;
                             this.Close();
                         }
                         else
                         {
-                            MessageBox.Show("Không tìm thấy đăng ký của sinh viên để cập nhật.", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                            MessageBox.Show("Unable to find the registration to update.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                         }
                     }
                 }
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Lỗi khi cập nhật: " + ex.Message, "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("An error occurred while updating: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
     }

@@ -34,12 +34,10 @@ namespace AdminApp.Forms.Internal.GV
                         DataTable dt = new DataTable();
                         adapter.Fill(dt);
 
-                        // Xóa dòng hiện tại (nếu có)
                         dgvAssignedClasses.Rows.Clear();
 
                         int index = 1;
 
-                        // Gán dữ liệu thủ công vào các cột đã thiết kế sẵn trong Designer
                         foreach (DataRow row in dt.Rows)
                         {
                             int rowIndex = dgvAssignedClasses.Rows.Add();
@@ -57,7 +55,8 @@ namespace AdminApp.Forms.Internal.GV
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show("Failed to load class list: " + ex.Message);
+                    MessageBox.Show("An error occurred while loading the assigned classes: " + ex.Message,
+                        "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
         }
@@ -74,9 +73,9 @@ namespace AdminApp.Forms.Internal.GV
             }
             else
             {
-                MessageBox.Show("Please select a class to view score!");
+                MessageBox.Show("Please select a class before attempting to view scores.",
+                    "No Class Selected", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
-
         }
 
         private void textSearch_TextChanged(object sender, EventArgs e)
@@ -86,6 +85,7 @@ namespace AdminApp.Forms.Internal.GV
             foreach (DataGridViewRow row in dgvAssignedClasses.Rows)
             {
                 if (row.IsNewRow) continue;
+
                 if (row.Cells["fullName"].Value != null &&
                     row.Cells["fullName"].Value.ToString().ToLower().Contains(searchText))
                 {

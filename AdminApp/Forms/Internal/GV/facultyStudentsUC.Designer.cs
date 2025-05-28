@@ -39,7 +39,7 @@
             this.studentID = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.fullName = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.sex = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.dateOfBirth = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.Birthdate = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.address = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.phoneNumber = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Faculty = new System.Windows.Forms.DataGridViewTextBoxColumn();
@@ -53,10 +53,10 @@
             this.guna2PictureBox1.BackColor = System.Drawing.Color.White;
             this.guna2PictureBox1.Image = global::AdminApp.Properties.Resources.search_icon;
             this.guna2PictureBox1.ImageRotate = 0F;
-            this.guna2PictureBox1.Location = new System.Drawing.Point(820, 50);
+            this.guna2PictureBox1.Location = new System.Drawing.Point(1025, 62);
             this.guna2PictureBox1.Margin = new System.Windows.Forms.Padding(2);
             this.guna2PictureBox1.Name = "guna2PictureBox1";
-            this.guna2PictureBox1.Size = new System.Drawing.Size(31, 29);
+            this.guna2PictureBox1.Size = new System.Drawing.Size(39, 36);
             this.guna2PictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.guna2PictureBox1.TabIndex = 54;
             this.guna2PictureBox1.TabStop = false;
@@ -72,22 +72,22 @@
             this.textSearch.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.textSearch.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.textSearch.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.textSearch.Location = new System.Drawing.Point(620, 48);
-            this.textSearch.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
+            this.textSearch.Location = new System.Drawing.Point(775, 60);
+            this.textSearch.Margin = new System.Windows.Forms.Padding(2, 4, 2, 4);
             this.textSearch.Name = "textSearch";
             this.textSearch.PlaceholderText = "Search here";
             this.textSearch.SelectedText = "";
-            this.textSearch.Size = new System.Drawing.Size(232, 31);
+            this.textSearch.Size = new System.Drawing.Size(290, 39);
             this.textSearch.TabIndex = 53;
             this.textSearch.TextChanged += new System.EventHandler(this.textSearch_TextChanged);
             // 
             // labelHeader
             // 
             this.labelHeader.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelHeader.Location = new System.Drawing.Point(338, 9);
+            this.labelHeader.Location = new System.Drawing.Point(422, 11);
             this.labelHeader.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.labelHeader.Name = "labelHeader";
-            this.labelHeader.Size = new System.Drawing.Size(225, 34);
+            this.labelHeader.Size = new System.Drawing.Size(281, 42);
             this.labelHeader.TabIndex = 51;
             this.labelHeader.Text = "FACULTY STUDENTS";
             // 
@@ -116,7 +116,7 @@
             this.studentID,
             this.fullName,
             this.sex,
-            this.dateOfBirth,
+            this.Birthdate,
             this.address,
             this.phoneNumber,
             this.Faculty,
@@ -130,7 +130,7 @@
             dataGridViewCellStyle3.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
             this.dgvfacultyStudent.DefaultCellStyle = dataGridViewCellStyle3;
             this.dgvfacultyStudent.GridColor = System.Drawing.Color.Black;
-            this.dgvfacultyStudent.Location = new System.Drawing.Point(37, 94);
+            this.dgvfacultyStudent.Location = new System.Drawing.Point(46, 118);
             this.dgvfacultyStudent.Margin = new System.Windows.Forms.Padding(2);
             this.dgvfacultyStudent.Name = "dgvfacultyStudent";
             this.dgvfacultyStudent.ReadOnly = true;
@@ -138,7 +138,7 @@
             this.dgvfacultyStudent.RowHeadersVisible = false;
             this.dgvfacultyStudent.RowHeadersWidth = 51;
             this.dgvfacultyStudent.RowTemplate.Height = 24;
-            this.dgvfacultyStudent.Size = new System.Drawing.Size(814, 411);
+            this.dgvfacultyStudent.Size = new System.Drawing.Size(1018, 514);
             this.dgvfacultyStudent.TabIndex = 55;
             this.dgvfacultyStudent.ThemeStyle.AlternatingRowsStyle.BackColor = System.Drawing.Color.White;
             this.dgvfacultyStudent.ThemeStyle.AlternatingRowsStyle.Font = null;
@@ -201,15 +201,15 @@
             this.sex.ReadOnly = true;
             this.sex.Width = 60;
             // 
-            // dateOfBirth
+            // Birthdate
             // 
-            this.dateOfBirth.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
-            this.dateOfBirth.FillWeight = 130F;
-            this.dateOfBirth.HeaderText = "Date of Birth";
-            this.dateOfBirth.MinimumWidth = 130;
-            this.dateOfBirth.Name = "dateOfBirth";
-            this.dateOfBirth.ReadOnly = true;
-            this.dateOfBirth.Width = 130;
+            this.Birthdate.AutoSizeMode = System.Windows.Forms.DataGridViewAutoSizeColumnMode.None;
+            this.Birthdate.FillWeight = 130F;
+            this.Birthdate.HeaderText = "Birthdate";
+            this.Birthdate.MinimumWidth = 130;
+            this.Birthdate.Name = "Birthdate";
+            this.Birthdate.ReadOnly = true;
+            this.Birthdate.Width = 130;
             // 
             // address
             // 
@@ -251,7 +251,7 @@
             // 
             // facultyStudentsUC
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(120F, 120F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.LightBlue;
             this.Controls.Add(this.dgvfacultyStudent);
@@ -259,9 +259,9 @@
             this.Controls.Add(this.textSearch);
             this.Controls.Add(this.labelHeader);
             this.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Margin = new System.Windows.Forms.Padding(4);
+            this.Margin = new System.Windows.Forms.Padding(5, 5, 5, 5);
             this.Name = "facultyStudentsUC";
-            this.Size = new System.Drawing.Size(895, 544);
+            this.Size = new System.Drawing.Size(1119, 680);
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvfacultyStudent)).EndInit();
             this.ResumeLayout(false);
@@ -278,7 +278,7 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn studentID;
         private System.Windows.Forms.DataGridViewTextBoxColumn fullName;
         private System.Windows.Forms.DataGridViewTextBoxColumn sex;
-        private System.Windows.Forms.DataGridViewTextBoxColumn dateOfBirth;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Birthdate;
         private System.Windows.Forms.DataGridViewTextBoxColumn address;
         private System.Windows.Forms.DataGridViewTextBoxColumn phoneNumber;
         private System.Windows.Forms.DataGridViewTextBoxColumn Faculty;

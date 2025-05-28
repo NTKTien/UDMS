@@ -16,6 +16,7 @@ namespace AdminApp.Forms.Internal.GV
     public partial class scoreForm : Form
     {
         private string classID;
+
         public scoreForm(string classID, string courseID)
         {
             InitializeComponent();
@@ -27,7 +28,6 @@ namespace AdminApp.Forms.Internal.GV
 
         public void loadScore()
         {
-
             using (OracleConnection conn = new OracleConnection(GlobalInfo.ConnectionString))
             {
                 try
@@ -38,16 +38,11 @@ namespace AdminApp.Forms.Internal.GV
                     using (OracleCommand cmd = new OracleCommand(procName, conn))
                     {
                         cmd.CommandType = CommandType.StoredProcedure;
-
-                        // Tham số vào: mã môn học
                         cmd.Parameters.Add("p_mamm", OracleDbType.Varchar2).Value = classID;
-
-                        // Tham số ra: cursor chứa bảng điểm
                         cmd.Parameters.Add("p_cursor", OracleDbType.RefCursor).Direction = ParameterDirection.Output;
 
                         using (OracleDataReader reader = cmd.ExecuteReader())
                         {
-                            // Xóa dữ liệu cũ
                             dgvfacultyStudent.Rows.Clear();
                             int index = 1;
 
@@ -59,14 +54,15 @@ namespace AdminApp.Forms.Internal.GV
                                 dgvfacultyStudent.Rows[rowIndex].Cells["pracScore"].Value = reader["DIEMTH"]?.ToString();
                                 dgvfacultyStudent.Rows[rowIndex].Cells["progScore"].Value = reader["DIEMQT"]?.ToString();
                                 dgvfacultyStudent.Rows[rowIndex].Cells["finalScore"].Value = reader["DIEMCK"]?.ToString();
-                                dgvfacultyStudent.Rows[rowIndex].Cells["avgScore"].Value = reader["DIEMTK"]?.ToString();
+                                dgvfacultyStudent.Rows[rowIndex].Cells["totalScore"].Value = reader["DIEMTK"]?.ToString();
                             }
                         }
                     }
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show("Failed to load score list: " + ex.Message);
+                    MessageBox.Show("An error occurred while loading the score list: " + ex.Message,
+                        "Load Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
         }
@@ -83,6 +79,7 @@ namespace AdminApp.Forms.Internal.GV
             foreach (DataGridViewRow row in dgvfacultyStudent.Rows)
             {
                 if (row.IsNewRow) continue;
+
                 if (row.Cells["studentID"].Value != null &&
                     row.Cells["studentID"].Value.ToString().ToLower().Contains(searchText))
                 {

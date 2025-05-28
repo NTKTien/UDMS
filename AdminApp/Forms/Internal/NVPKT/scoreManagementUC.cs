@@ -79,7 +79,7 @@ namespace AdminApp.Forms.Internal.NVPKT
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Load scores error: {ex.Message}", "Error",
+                MessageBox.Show($"An error occurred while loading scores: {ex.Message}", "Error",
                               MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
@@ -109,7 +109,7 @@ namespace AdminApp.Forms.Internal.NVPKT
             }
             else
             {
-                MessageBox.Show("Please select a student to update score!", "Information",
+                MessageBox.Show("Please select a student to update the score!", "Information",
                               MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
         }

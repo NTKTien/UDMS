@@ -10,6 +10,7 @@ namespace AdminApp.Forms.Internal.NVPDT
     public partial class manageRegisterUC : UserControl
     {
         private DataTable originalData;
+
         public manageRegisterUC()
         {
             InitializeComponent();
@@ -45,7 +46,7 @@ namespace AdminApp.Forms.Internal.NVPDT
 
                             dgvAssignedClasses.Rows[rowIndex].Cells["No"].Value = stt++;
                             dgvAssignedClasses.Rows[rowIndex].Cells["studentID"].Value = row["MASV"];
-                            dgvAssignedClasses.Rows[rowIndex].Cells["courseID"].Value = row["MAMM"];
+                            dgvAssignedClasses.Rows[rowIndex].Cells["courseOfferingID"].Value = row["MAMM"];
                         }
 
                         // Format hiển thị đẹp
@@ -58,7 +59,7 @@ namespace AdminApp.Forms.Internal.NVPDT
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Lỗi khi tải dữ liệu đăng ký: " + ex.Message, "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Failed to load registration data: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
@@ -89,7 +90,7 @@ namespace AdminApp.Forms.Internal.NVPDT
 
                 dgvAssignedClasses.Rows[rowIndex].Cells["No"].Value = stt++;
                 dgvAssignedClasses.Rows[rowIndex].Cells["studentID"].Value = row["studentID"];
-                dgvAssignedClasses.Rows[rowIndex].Cells["courseID"].Value = row["courseID"];
+                dgvAssignedClasses.Rows[rowIndex].Cells["courseOfferingID"].Value = row["courseOfferingID"];
                 dgvAssignedClasses.Rows[rowIndex].Cells["pracScore"].Value = row["pracScore"];
                 dgvAssignedClasses.Rows[rowIndex].Cells["progScore"].Value = row["progScore"];
                 dgvAssignedClasses.Rows[rowIndex].Cells["finalScore"].Value = row["finalScore"];
@@ -112,21 +113,7 @@ namespace AdminApp.Forms.Internal.NVPDT
 
         private void butAddUser_Click(object sender, EventArgs e)
         {
-            if (dgvAssignedClasses.CurrentRow == null)
-            {
-                MessageBox.Show("Vui lòng chọn sinh viên để thêm đăng ký.", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                return;
-            }
-
-            string selectedStudentID = dgvAssignedClasses.CurrentRow.Cells["studentID"].Value?.ToString();
-
-            if (string.IsNullOrWhiteSpace(selectedStudentID))
-            {
-                MessageBox.Show("Không thể xác định mã sinh viên.", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
-                return;
-            }
-
-            addRegistrationForm form = new addRegistrationForm(selectedStudentID);
+            addRegistrationForm form = new addRegistrationForm();
             var result = form.ShowDialog();
 
             if (result == DialogResult.OK)
@@ -140,16 +127,16 @@ namespace AdminApp.Forms.Internal.NVPDT
             if (dgvAssignedClasses.CurrentRow != null)
             {
                 string studentID = dgvAssignedClasses.CurrentRow.Cells["studentID"].Value?.ToString();
-                string courseID = dgvAssignedClasses.CurrentRow.Cells["courseID"].Value?.ToString();
+                string courseOfferingID = dgvAssignedClasses.CurrentRow.Cells["courseOfferingID"].Value?.ToString();
 
-                if (string.IsNullOrEmpty(studentID) || string.IsNullOrEmpty(courseID))
+                if (string.IsNullOrEmpty(studentID) || string.IsNullOrEmpty(courseOfferingID))
                 {
-                    MessageBox.Show("Không thể xác định thông tin để chỉnh sửa.", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show("Unable to determine the registration to edit.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                     return;
                 }
 
                 // Gọi form cập nhật, truyền đủ 2 tham số
-                updateRegistrationForm updateForm = new updateRegistrationForm(studentID, courseID);
+                updateRegistrationForm updateForm = new updateRegistrationForm(studentID, courseOfferingID);
                 var result = updateForm.ShowDialog();
 
                 if (result == DialogResult.OK)
@@ -159,7 +146,7 @@ namespace AdminApp.Forms.Internal.NVPDT
             }
             else
             {
-                MessageBox.Show("Vui lòng chọn dòng để chỉnh sửa!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Please select a row to edit!", "Notification", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
 
@@ -167,22 +154,22 @@ namespace AdminApp.Forms.Internal.NVPDT
         {
             if (dgvAssignedClasses.SelectedRows.Count == 0)
             {
-                MessageBox.Show("Vui lòng chọn dòng đăng ký để xóa!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Please select a registration row to delete!", "Notification", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
             string studentID = dgvAssignedClasses.SelectedRows[0].Cells["studentID"].Value?.ToString();
-            string courseID = dgvAssignedClasses.SelectedRows[0].Cells["courseID"].Value?.ToString();
+            string courseOfferingID = dgvAssignedClasses.SelectedRows[0].Cells["courseOfferingID"].Value?.ToString();
 
-            if (string.IsNullOrEmpty(studentID) || string.IsNullOrEmpty(courseID))
+            if (string.IsNullOrEmpty(studentID) || string.IsNullOrEmpty(courseOfferingID))
             {
-                MessageBox.Show("Không thể xác định sinh viên hoặc môn học mở.", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Unable to identify the student or course offering.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
             }
 
             DialogResult result = MessageBox.Show(
-                $"Bạn có chắc muốn xóa đăng ký môn '{courseID}' của sinh viên '{studentID}'?",
-                "Xác nhận xóa",
+                $"Are you sure you want to delete registration of course '{courseOfferingID}' for student '{studentID}'?",
+                "Confirm Deletion",
                 MessageBoxButtons.YesNo,
                 MessageBoxIcon.Question
             );
@@ -199,23 +186,23 @@ namespace AdminApp.Forms.Internal.NVPDT
                     using (OracleCommand cmd = new OracleCommand(deleteQuery, conn))
                     {
                         cmd.Parameters.Add(new OracleParameter("masv", studentID));
-                        cmd.Parameters.Add(new OracleParameter("mamm", courseID));
+                        cmd.Parameters.Add(new OracleParameter("mamm", courseOfferingID));
 
                         int rowsAffected = cmd.ExecuteNonQuery();
                         if (rowsAffected > 0)
                         {
-                            MessageBox.Show("Xóa đăng ký thành công!", "Thành công", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                            MessageBox.Show("Registration deleted successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
                             LoadRegisterData(); // Refresh lại danh sách
                         }
                         else
                         {
-                            MessageBox.Show("Không tìm thấy đăng ký để xóa!", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                            MessageBox.Show("No matching registration found to delete.", "Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                         }
                     }
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show("Lỗi khi xóa đăng ký: " + ex.Message, "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show("An error occurred while deleting the registration: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
         }

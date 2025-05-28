@@ -34,20 +34,17 @@ namespace AdminApp.Forms.Internal.GV
                         DataTable dt = new DataTable();
                         adapter.Fill(dt);
 
-                        // Xóa dòng hiện tại (nếu có)
                         dgvfacultyStudent.Rows.Clear();
-
                         int index = 1;
 
-                        // Gán dữ liệu thủ công vào các cột đã thiết kế sẵn trong Designer
                         foreach (DataRow row in dt.Rows)
                         {
                             int rowIndex = dgvfacultyStudent.Rows.Add();
                             dgvfacultyStudent.Rows[rowIndex].Cells["No"].Value = index++;
                             dgvfacultyStudent.Rows[rowIndex].Cells["studentID"].Value = row["MASV"];
                             dgvfacultyStudent.Rows[rowIndex].Cells["fullName"].Value = row["HOTEN"];
-                            dgvfacultyStudent.Rows[rowIndex].Cells["sex"].Value = row["PHAi"];
-                            dgvfacultyStudent.Rows[rowIndex].Cells["dateOfBirth"].Value = Convert.ToDateTime(row["NGSINH"]).ToString("dd/MM/yyyy");
+                            dgvfacultyStudent.Rows[rowIndex].Cells["sex"].Value = row["PHAI"];
+                            dgvfacultyStudent.Rows[rowIndex].Cells["birthdate"].Value = Convert.ToDateTime(row["NGSINH"]).ToString("dd/MM/yyyy");
                             dgvfacultyStudent.Rows[rowIndex].Cells["address"].Value = row["DCHI"];
                             dgvfacultyStudent.Rows[rowIndex].Cells["phoneNumber"].Value = row["DT"];
                             dgvfacultyStudent.Rows[rowIndex].Cells["faculty"].Value = row["KHOA"];
@@ -57,7 +54,8 @@ namespace AdminApp.Forms.Internal.GV
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show("Failed to load user list: " + ex.Message);
+                    MessageBox.Show("An error occurred while loading the student list: " + ex.Message,
+                        "Load Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
         }
@@ -69,6 +67,7 @@ namespace AdminApp.Forms.Internal.GV
             foreach (DataGridViewRow row in dgvfacultyStudent.Rows)
             {
                 if (row.IsNewRow) continue;
+
                 if (row.Cells["fullName"].Value != null &&
                     row.Cells["fullName"].Value.ToString().ToLower().Contains(searchText))
                 {

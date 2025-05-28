@@ -15,7 +15,7 @@ namespace AdminApp.Forms.Internal.NVPDT
 {
     public partial class manageCourseUC : UserControl
     {
-        private DataTable originalData; 
+        private DataTable originalData;
 
         public manageCourseUC()
         {
@@ -25,7 +25,7 @@ namespace AdminApp.Forms.Internal.NVPDT
         private void LoadCourses()
         {
             string query = @"
-                SELECT MAMM AS ""Open Course ID"", 
+                SELECT MAMM AS ""Course Offering ID"", 
                        MAHP AS ""Course ID"", 
                        MAGV AS ""Lecturer ID"", 
                        HK AS ""Semester"", 
@@ -44,7 +44,7 @@ namespace AdminApp.Forms.Internal.NVPDT
                     int rowIndex = dgvAssignedClasses.Rows.Add();
 
                     dgvAssignedClasses.Rows[rowIndex].Cells["No"].Value = stt++;
-                    dgvAssignedClasses.Rows[rowIndex].Cells["courseOpenID"].Value = row["Open Course ID"];
+                    dgvAssignedClasses.Rows[rowIndex].Cells["courseOfferingID"].Value = row["Course Offering ID"];
                     dgvAssignedClasses.Rows[rowIndex].Cells["courseID"].Value = row["Course ID"];
                     dgvAssignedClasses.Rows[rowIndex].Cells["lecturerID"].Value = row["Lecturer ID"];
                     dgvAssignedClasses.Rows[rowIndex].Cells["Semester"].Value = row["Semester"];
@@ -53,19 +53,19 @@ namespace AdminApp.Forms.Internal.NVPDT
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Lỗi khi load dữ liệu môn học mở: " + ex.Message,
-                                "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Failed to load course offerings: " + ex.Message,
+                                "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
         private void manageCourseUC_Load_1(object sender, EventArgs e)
         {
             LoadCourses();
-
         }
+
         private void textSearch_TextChanged(object sender, EventArgs e)
         {
-            string keyword = textSearch.Text.Trim().ToLower(); 
+            string keyword = textSearch.Text.Trim().ToLower();
 
             if (originalData == null) return;
 
@@ -86,7 +86,7 @@ namespace AdminApp.Forms.Internal.NVPDT
             {
                 int rowIndex = dgvAssignedClasses.Rows.Add();
                 dgvAssignedClasses.Rows[rowIndex].Cells["No"].Value = stt++;
-                dgvAssignedClasses.Rows[rowIndex].Cells["courseOpenID"].Value = row["Open Course ID"];
+                dgvAssignedClasses.Rows[rowIndex].Cells["courseOfferingID"].Value = row["Course Offering ID"];
                 dgvAssignedClasses.Rows[rowIndex].Cells["courseID"].Value = row["Course ID"];
                 dgvAssignedClasses.Rows[rowIndex].Cells["lecturerID"].Value = row["Lecturer ID"];
                 dgvAssignedClasses.Rows[rowIndex].Cells["Semester"].Value = row["Semester"];
@@ -109,19 +109,19 @@ namespace AdminApp.Forms.Internal.NVPDT
         {
             if (dgvAssignedClasses.SelectedRows.Count == 0)
             {
-                MessageBox.Show("Vui lòng chọn môn học mở để xóa!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Please select a course offering to delete!", "Notification", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
-            string mamm = dgvAssignedClasses.SelectedRows[0].Cells["courseOpenID"].Value?.ToString();
+            string mamm = dgvAssignedClasses.SelectedRows[0].Cells["courseOfferingID"].Value?.ToString();
 
             if (string.IsNullOrEmpty(mamm))
             {
-                MessageBox.Show("Không thể lấy mã môn học mở.", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Failed to retrieve course offering ID.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
             }
 
-            DialogResult result = MessageBox.Show($"Bạn có chắc muốn xóa môn học mở '{mamm}'?", "Xác nhận", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+            DialogResult result = MessageBox.Show($"Are you sure you want to delete course offering '{mamm}'?", "Confirmation", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
             if (result != DialogResult.Yes) return;
 
             using (OracleConnection conn = new OracleConnection(GlobalInfo.ConnectionString))
@@ -139,12 +139,12 @@ namespace AdminApp.Forms.Internal.NVPDT
 
                         if (rows > 0)
                         {
-                            MessageBox.Show("Xóa môn học mở thành công!", "Thành công", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                            MessageBox.Show("Course offering deleted successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
                             LoadCourses(); // Tải lại danh sách
                         }
                         else
                         {
-                            MessageBox.Show("Không tìm thấy môn học để xóa!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                            MessageBox.Show("No course offering found to delete!", "Notification", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                         }
                     }
                 }
@@ -152,30 +152,29 @@ namespace AdminApp.Forms.Internal.NVPDT
                 {
                     if (ex.Number == 2292) // Lỗi khóa ngoại: đang có sinh viên đăng ký môn học
                     {
-                        MessageBox.Show("Không thể xóa vì đã có sinh viên đăng ký môn học này!", "Ràng buộc dữ liệu", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                        MessageBox.Show("Cannot delete this course offering because students have already registered for it!", "Data Constraint", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                     }
                     else
                     {
-                        MessageBox.Show("Lỗi khi xóa môn học mở: " + ex.Message, "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        MessageBox.Show("Error while deleting course offering: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                     }
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show("Lỗi không xác định: " + ex.Message, "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show("An unexpected error occurred: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
         }
-        
 
         private void butEdit_Click(object sender, EventArgs e)
         {
             if (dgvAssignedClasses.CurrentRow != null)
             {
-                string selectedCourseID = dgvAssignedClasses.CurrentRow.Cells["courseOpenID"].Value?.ToString();
+                string selectedCourseID = dgvAssignedClasses.CurrentRow.Cells["courseOfferingID"].Value?.ToString();
 
                 if (string.IsNullOrEmpty(selectedCourseID))
                 {
-                    MessageBox.Show("Không thể xác định mã môn học mở để chỉnh sửa.", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show("Unable to identify course offering ID for editing.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                     return;
                 }
 
@@ -190,9 +189,8 @@ namespace AdminApp.Forms.Internal.NVPDT
             }
             else
             {
-                MessageBox.Show("Vui lòng chọn môn học mở để chỉnh sửa!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Please select a course offering to edit!", "Notification", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
-
         }
     }
 }

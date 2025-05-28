@@ -22,11 +22,11 @@ namespace AdminApp.Forms.Internal.NVPDT
             string semester = "";
 
             if (month >= 9 && month <= 12)
-                semester = "3";
-            else if (month >= 1 && month <= 4)
                 semester = "1";
-            else if (month >= 5 && month <= 8)
+            else if (month >= 1 && month <= 4)
                 semester = "2";
+            else if (month >= 5 && month <= 8)
+                semester = "3";
 
             tbSemester.Text = semester;
             tbSemester.Enabled = false; // Không cho chọn
@@ -50,7 +50,7 @@ namespace AdminApp.Forms.Internal.NVPDT
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Không thể khởi tạo mã môn học mở: " + ex.Message, "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Failed to generate Course Offering ID: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
@@ -69,7 +69,7 @@ namespace AdminApp.Forms.Internal.NVPDT
                 string.IsNullOrWhiteSpace(mahp) ||
                 string.IsNullOrWhiteSpace(magv))
             {
-                MessageBox.Show("Vui lòng nhập đầy đủ thông tin.", "Thiếu thông tin", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Please fill in all required fields.", "Missing Information", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
@@ -87,7 +87,7 @@ namespace AdminApp.Forms.Internal.NVPDT
                         int count = Convert.ToInt32(checkCmd.ExecuteScalar());
                         if (count > 0)
                         {
-                            MessageBox.Show("Mã môn đã tồn tại, vui lòng nhập mã khác!", "Trùng mã", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                            MessageBox.Show("Course Offering ID already exists. Please use a different ID!", "Duplicate ID", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                             return;
                         }
                     }
@@ -101,7 +101,7 @@ namespace AdminApp.Forms.Internal.NVPDT
                         int count = Convert.ToInt32(checkCmd.ExecuteScalar());
                         if (count == 0)
                         {
-                            MessageBox.Show("Học kỳ hoặc năm học không hợp lệ. Vui lòng nhập đúng học kỳ và năm có thể mở môn học!", "Sai học kỳ hoặc năm", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                            MessageBox.Show("Invalid semester or academic year. Please ensure the values are valid for Course Offering.", "Invalid Data", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                             return;
                         }
                     }
@@ -119,7 +119,7 @@ namespace AdminApp.Forms.Internal.NVPDT
                         cmd.Parameters.Add(new OracleParameter("nam", tbYear.Text));
 
                         cmd.ExecuteNonQuery();
-                        MessageBox.Show("Thêm môn học mở thành công!", "Thành công", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        MessageBox.Show("Course Offering added successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
                         this.DialogResult = DialogResult.OK;
                         this.Close();
                     }
@@ -129,20 +129,20 @@ namespace AdminApp.Forms.Internal.NVPDT
             {
                 if (ex.Number == 1)
                 {
-                    MessageBox.Show("Mã môn đã tồn tại, vui lòng nhập mã khác!", "Trùng mã", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    MessageBox.Show("Course Offering ID already exists. Please use a different ID!", "Duplicate ID", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 }
                 else if (ex.Number == 2291)
                 {
-                    MessageBox.Show("Mã học phần hoặc giảng viên không tồn tại trong hệ thống!", "Lỗi ràng buộc khóa ngoại", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    MessageBox.Show("The course ID or lecturer ID does not exist in the system!", "Foreign Key Violation", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 }
                 else
                 {
-                    MessageBox.Show("Lỗi Oracle: " + ex.Message, "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show("Oracle error: " + ex.Message, "Database Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Lỗi không xác định: " + ex.Message, "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("An unexpected error occurred: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
     }

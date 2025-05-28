@@ -29,8 +29,8 @@
         private void InitializeComponent()
         {
             this.panelMain = new System.Windows.Forms.Panel();
+            this.lbTotalScore = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.lbFinalScore = new Guna.UI2.WinForms.Guna2HtmlLabel();
-            this.lbFinalExam = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.lbProgScore = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.labPracScore = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.lbClassID = new Guna.UI2.WinForms.Guna2HtmlLabel();
@@ -53,8 +53,8 @@
             // 
             // panelMain
             // 
+            this.panelMain.Controls.Add(this.lbTotalScore);
             this.panelMain.Controls.Add(this.lbFinalScore);
-            this.panelMain.Controls.Add(this.lbFinalExam);
             this.panelMain.Controls.Add(this.lbProgScore);
             this.panelMain.Controls.Add(this.labPracScore);
             this.panelMain.Controls.Add(this.lbClassID);
@@ -75,29 +75,29 @@
             this.panelMain.Size = new System.Drawing.Size(701, 472);
             this.panelMain.TabIndex = 0;
             // 
+            // lbTotalScore
+            // 
+            this.lbTotalScore.AutoSize = false;
+            this.lbTotalScore.BackColor = System.Drawing.Color.Transparent;
+            this.lbTotalScore.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbTotalScore.Location = new System.Drawing.Point(364, 310);
+            this.lbTotalScore.Margin = new System.Windows.Forms.Padding(2);
+            this.lbTotalScore.Name = "lbTotalScore";
+            this.lbTotalScore.Size = new System.Drawing.Size(124, 30);
+            this.lbTotalScore.TabIndex = 100;
+            this.lbTotalScore.Text = "Total Score";
+            // 
             // lbFinalScore
             // 
             this.lbFinalScore.AutoSize = false;
             this.lbFinalScore.BackColor = System.Drawing.Color.Transparent;
             this.lbFinalScore.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbFinalScore.Location = new System.Drawing.Point(364, 310);
+            this.lbFinalScore.Location = new System.Drawing.Point(362, 240);
             this.lbFinalScore.Margin = new System.Windows.Forms.Padding(2);
             this.lbFinalScore.Name = "lbFinalScore";
-            this.lbFinalScore.Size = new System.Drawing.Size(124, 30);
-            this.lbFinalScore.TabIndex = 100;
+            this.lbFinalScore.Size = new System.Drawing.Size(125, 36);
+            this.lbFinalScore.TabIndex = 99;
             this.lbFinalScore.Text = "Final Score";
-            // 
-            // lbFinalExam
-            // 
-            this.lbFinalExam.AutoSize = false;
-            this.lbFinalExam.BackColor = System.Drawing.Color.Transparent;
-            this.lbFinalExam.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbFinalExam.Location = new System.Drawing.Point(362, 240);
-            this.lbFinalExam.Margin = new System.Windows.Forms.Padding(2);
-            this.lbFinalExam.Name = "lbFinalExam";
-            this.lbFinalExam.Size = new System.Drawing.Size(125, 36);
-            this.lbFinalExam.TabIndex = 99;
-            this.lbFinalExam.Text = "Final Exam";
             // 
             // lbProgScore
             // 
@@ -367,8 +367,8 @@
         #endregion
 
         private System.Windows.Forms.Panel panelMain;
+        private Guna.UI2.WinForms.Guna2HtmlLabel lbTotalScore;
         private Guna.UI2.WinForms.Guna2HtmlLabel lbFinalScore;
-        private Guna.UI2.WinForms.Guna2HtmlLabel lbFinalExam;
         private Guna.UI2.WinForms.Guna2HtmlLabel lbProgScore;
         private Guna.UI2.WinForms.Guna2HtmlLabel labPracScore;
         private Guna.UI2.WinForms.Guna2HtmlLabel lbClassID;

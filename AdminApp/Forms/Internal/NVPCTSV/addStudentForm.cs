@@ -14,7 +14,6 @@ namespace AdminApp.Forms.Internal.NVPCTSV
 {
     public partial class addStudentForm : Form
     {
-
         public addStudentForm()
         {
             InitializeComponent();
@@ -63,8 +62,8 @@ namespace AdminApp.Forms.Internal.NVPCTSV
                 }
                 catch (Exception ex)
                 {
-                    MessageBox.Show("Failed to load faculty: " + ex.Message, "Error",
-                                  MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show("Failed to load faculty data: " + ex.Message, "Error",
+                        MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
         }
@@ -77,9 +76,9 @@ namespace AdminApp.Forms.Internal.NVPCTSV
                 {
                     conn.Open();
 
-                    string query = @"SELECT NVL(MAX(TO_NUMBER(SUBSTR(masv, 3))), 0) + 1 as next_id 
-                                   FROM admin.SINHVIEN
-                                   WHERE REGEXP_LIKE(masv, '^SV[0-9]{8}$')";
+                    string query = @"SELECT NVL(MAX(TO_NUMBER(SUBSTR(masv, 3))), 0) + 1 AS next_id 
+                                     FROM admin.SINHVIEN 
+                                     WHERE REGEXP_LIKE(masv, '^SV[0-9]{8}$')";
 
                     using (OracleCommand cmd = new OracleCommand(query, conn))
                     {
@@ -94,31 +93,24 @@ namespace AdminApp.Forms.Internal.NVPCTSV
                 string timeId = DateTime.Now.ToString("yyyyMMddHHmmss").Substring(2, 8);
                 tbStudentID.Text = $"SV{timeId}";
 
-                MessageBox.Show($"Can not use: {tbStudentID.Text}\nFailed to add new student: " + ex.Message,
+                MessageBox.Show($"Temporary ID generated: {tbStudentID.Text}\nUnable to auto-generate student ID: {ex.Message}",
                     "Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
         }
+
         private bool IsValidPhoneNumber(string phone)
         {
-            if (phone.Length < 10 || phone.Length > 11)
-                return false;
-
-            if (!phone.StartsWith("0"))
-                return false;
-
-            foreach (char c in phone)
-            {
-                if (!char.IsDigit(c))
-                    return false;
-            }
-
+            if (phone.Length < 10 || phone.Length > 11) return false;
+            if (!phone.StartsWith("0")) return false;
+            foreach (char c in phone) if (!char.IsDigit(c)) return false;
             return true;
         }
+
         private bool ValidateInput()
         {
             if (string.IsNullOrWhiteSpace(tbStudentID.Text))
             {
-                MessageBox.Show("Student ID cannot be empty!", "Input Error",
+                MessageBox.Show("Student ID must not be empty.", "Validation Error",
                     MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 tbStudentID.Focus();
                 return false;
@@ -126,7 +118,7 @@ namespace AdminApp.Forms.Internal.NVPCTSV
 
             if (string.IsNullOrWhiteSpace(tbFullName.Text))
             {
-                MessageBox.Show("Full Name cannot be empty!", "Input Error",
+                MessageBox.Show("Full name must not be empty.", "Validation Error",
                     MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 tbFullName.Focus();
                 return false;
@@ -134,7 +126,7 @@ namespace AdminApp.Forms.Internal.NVPCTSV
 
             if (cmbGender.SelectedIndex == -1)
             {
-                MessageBox.Show("Please select Gender!", "Input Error",
+                MessageBox.Show("Please select gender.", "Validation Error",
                     MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 cmbGender.Focus();
                 return false;
@@ -142,7 +134,7 @@ namespace AdminApp.Forms.Internal.NVPCTSV
 
             if (cmbFaculty.SelectedIndex == -1)
             {
-                MessageBox.Show("Please select Faculty!", "Input Error",
+                MessageBox.Show("Please select faculty.", "Validation Error",
                     MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 cmbFaculty.Focus();
                 return false;
@@ -153,8 +145,8 @@ namespace AdminApp.Forms.Internal.NVPCTSV
                 string phone = tbPhoneNumber.Text.Trim();
                 if (!IsValidPhoneNumber(phone))
                 {
-                    MessageBox.Show("Invalid phone number!", "Warning",
-                                  MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    MessageBox.Show("Invalid phone number format.", "Validation Error",
+                        MessageBoxButtons.OK, MessageBoxIcon.Warning);
                     tbPhoneNumber.Focus();
                     return false;
                 }
@@ -162,7 +154,7 @@ namespace AdminApp.Forms.Internal.NVPCTSV
 
             if (DateTimePickerBirth.Value > DateTime.Now.AddYears(-18))
             {
-                MessageBox.Show("Student must be at least 18 years old!", "Input Error",
+                MessageBox.Show("Student must be at least 18 years old.", "Validation Error",
                     MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 DateTimePickerBirth.Focus();
                 return false;
@@ -190,7 +182,7 @@ namespace AdminApp.Forms.Internal.NVPCTSV
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Error checking Student ID: {ex.Message}", "Error",
+                MessageBox.Show("Failed to check student ID: " + ex.Message, "Error",
                     MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return true;
             }
@@ -202,7 +194,7 @@ namespace AdminApp.Forms.Internal.NVPCTSV
             {
                 if (IsStudentIDExists(tbStudentID.Text.Trim()))
                 {
-                    MessageBox.Show("Student ID already exists!", "Error",
+                    MessageBox.Show("Student ID already exists.", "Duplicate Error",
                         MessageBoxButtons.OK, MessageBoxIcon.Warning);
                     return false;
                 }
@@ -212,7 +204,7 @@ namespace AdminApp.Forms.Internal.NVPCTSV
                     conn.Open();
 
                     string query = @"INSERT INTO admin.sinhvien (masv, hoten, phai, ngsinh, dchi, dt, khoa, tinhtrang) 
-                                   VALUES (:masv, :hoten, :phai, :ngsinh, :dchi, :dt, :khoa, :tinhtrang)";
+                                     VALUES (:masv, :hoten, :phai, :ngsinh, :dchi, :dt, :khoa, :tinhtrang)";
 
                     using (OracleCommand cmd = new OracleCommand(query, conn))
                     {
@@ -221,15 +213,13 @@ namespace AdminApp.Forms.Internal.NVPCTSV
                         cmd.Parameters.Add(":phai", OracleDbType.Varchar2).Value = cmbGender.SelectedItem.ToString();
                         cmd.Parameters.Add(":ngsinh", OracleDbType.Date).Value = DateTimePickerBirth.Value.Date;
 
-                        if (string.IsNullOrWhiteSpace(tbAddress.Text))
-                            cmd.Parameters.Add(":dchi", OracleDbType.Varchar2).Value = DBNull.Value;
-                        else
-                            cmd.Parameters.Add(":dchi", OracleDbType.Varchar2).Value = tbAddress.Text.Trim();
+                        cmd.Parameters.Add(":dchi", OracleDbType.Varchar2).Value = string.IsNullOrWhiteSpace(tbAddress.Text)
+                            ? DBNull.Value
+                            : (object)tbAddress.Text.Trim();
 
-                        if (string.IsNullOrWhiteSpace(tbPhoneNumber.Text))
-                            cmd.Parameters.Add(":dt", OracleDbType.Varchar2).Value = DBNull.Value;
-                        else
-                            cmd.Parameters.Add(":dt", OracleDbType.Varchar2).Value = tbPhoneNumber.Text.Trim();
+                        cmd.Parameters.Add(":dt", OracleDbType.Varchar2).Value = string.IsNullOrWhiteSpace(tbPhoneNumber.Text)
+                            ? DBNull.Value
+                            : (object)tbPhoneNumber.Text.Trim();
 
                         cmd.Parameters.Add(":khoa", OracleDbType.Varchar2).Value = cmbFaculty.SelectedValue.ToString();
                         cmd.Parameters.Add(":tinhtrang", OracleDbType.Varchar2).Value = DBNull.Value;
@@ -238,13 +228,13 @@ namespace AdminApp.Forms.Internal.NVPCTSV
 
                         if (result > 0)
                         {
-                            MessageBox.Show("Student added successfully!", "Success",
+                            MessageBox.Show("Student added successfully.", "Success",
                                 MessageBoxButtons.OK, MessageBoxIcon.Information);
                             return true;
                         }
                         else
                         {
-                            MessageBox.Show("Failed to add student!", "Error",
+                            MessageBox.Show("Failed to add student.", "Database Error",
                                 MessageBoxButtons.OK, MessageBoxIcon.Error);
                             return false;
                         }
@@ -253,17 +243,17 @@ namespace AdminApp.Forms.Internal.NVPCTSV
             }
             catch (OracleException ex)
             {
-                string errorMsg = "Database Error: ";
+                string errorMsg = "Database error: ";
                 switch (ex.Number)
                 {
                     case 1:
-                        errorMsg += "Student ID already exists!";
+                        errorMsg += "Student ID already exists.";
                         break;
                     case 1400:
-                        errorMsg += "Missing required information!";
+                        errorMsg += "Missing required information.";
                         break;
                     case 12899:
-                        errorMsg += "Data too long for input field!";
+                        errorMsg += "Input exceeds maximum allowed length.";
                         break;
                     default:
                         errorMsg += ex.Message;
@@ -275,7 +265,7 @@ namespace AdminApp.Forms.Internal.NVPCTSV
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Unknown error: {ex.Message}", "Error",
+                MessageBox.Show("Unexpected error: " + ex.Message, "Error",
                     MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return false;
             }
@@ -292,6 +282,7 @@ namespace AdminApp.Forms.Internal.NVPCTSV
             DateTimePickerBirth.Value = DateTime.Now.AddYears(-18);
             GenerateStudentID();
         }
+
         private void butSave_Click(object sender, EventArgs e)
         {
             if (ValidateInput())
@@ -299,8 +290,8 @@ namespace AdminApp.Forms.Internal.NVPCTSV
                 if (AddStudent())
                 {
                     DialogResult result = MessageBox.Show(
-                        "Do you want to add another student?",
-                        "Success",
+                        "Would you like to add another student?",
+                        "Continue",
                         MessageBoxButtons.YesNo,
                         MessageBoxIcon.Question);
 
@@ -317,11 +308,12 @@ namespace AdminApp.Forms.Internal.NVPCTSV
                 }
             }
         }
+
         private void butCancel_Click(object sender, EventArgs e)
         {
             DialogResult result = MessageBox.Show(
                 "Are you sure you want to cancel this operation?",
-                "Confirm",
+                "Confirmation",
                 MessageBoxButtons.YesNo,
                 MessageBoxIcon.Question);
 
@@ -330,11 +322,6 @@ namespace AdminApp.Forms.Internal.NVPCTSV
                 this.DialogResult = DialogResult.Cancel;
                 this.Close();
             }
-        }
-
-        private void addStudentForm_Load(object sender, EventArgs e)
-        {
-            tbFullName.Focus();
         }
     }
 }

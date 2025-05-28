@@ -21,7 +21,7 @@ namespace AdminApp.Forms.Internal.NVCB
 
         private void profileNVUC_Load(object sender, EventArgs e)
         {
-            string manv = GlobalInfo.CurrentUsername; // Lấy mã nhân viên đang đăng nhập
+            string manv = GlobalInfo.CurrentUsername; 
 
             string query = @"
                 SELECT MANV, HOTEN, PHAI, TO_CHAR(NGSINH, 'YYYY-MM-DD') AS NGSINH,
@@ -48,12 +48,12 @@ namespace AdminApp.Forms.Internal.NVCB
                 }
                 else
                 {
-                    MessageBox.Show("Không tìm thấy thông tin nhân viên.");
+                    MessageBox.Show("Employee information not found.");
                 }
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Lỗi khi tải hồ sơ: " + ex.Message);
+                MessageBox.Show("Error loading profile: " + ex.Message);
             }
         }
 
@@ -61,17 +61,15 @@ namespace AdminApp.Forms.Internal.NVCB
         {
             string phone = tbPhoneNumber.Text.Trim();
 
-            // Kiểm tra rỗng
             if (string.IsNullOrWhiteSpace(phone))
             {
-                MessageBox.Show("Vui lòng nhập số điện thoại!", "Thiếu thông tin", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Please enter a phone number!", "Missing Information", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
-            // Kiểm tra độ dài và chỉ chứa số
             if (phone.Length != 10 || !phone.All(char.IsDigit))
             {
-                MessageBox.Show("Số điện thoại phải đúng 10 chữ số và chỉ chứa số!", "Dữ liệu không hợp lệ", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Phone number must be exactly 10 digits and contain only numbers!", "Invalid Data", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
@@ -91,24 +89,19 @@ namespace AdminApp.Forms.Internal.NVCB
 
                         if (rows > 0)
                         {
-                            MessageBox.Show("Cập nhật số điện thoại thành công!", "Thành công", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                            MessageBox.Show("Phone number updated successfully!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
                         }
                         else
                         {
-                            MessageBox.Show("Không tìm thấy nhân viên để cập nhật.", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                            MessageBox.Show("Employee not found to update.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                         }
                     }
                 }
             }
             catch (Exception ex)
             {
-                MessageBox.Show("Lỗi khi cập nhật: " + ex.Message, "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Error updating phone number: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
-        }
-
-        private void butCancel_Click(object sender, EventArgs e)
-        {
-            this.Visible = false; // Ẩn UserControl để "trở về"
         }
     }
 }
