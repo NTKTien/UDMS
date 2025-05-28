@@ -16,21 +16,39 @@ ALTER SESSION SET CURRENT_SCHEMA = ADMIN;
 -- ==============================================
 -- Câu 2: Standard Audit (truy vết thao tác của user)
 -- ==============================================
-AUDIT SELECT, INSERT, UPDATE, DELETE ON ADMIN.NHANVIEN BY ACCESS;
-AUDIT SELECT, INSERT, UPDATE, DELETE ON ADMIN.SINHVIEN BY ACCESS;
-AUDIT SELECT, INSERT, UPDATE, DELETE ON ADMIN.DANGKY BY ACCESS;
+AUDIT SELECT, INSERT, UPDATE, DELETE ON admin.NHANVIEN BY ACCESS;
+AUDIT SELECT, INSERT, UPDATE, DELETE ON admin.SINHVIEN BY ACCESS;
+AUDIT SELECT, INSERT, UPDATE, DELETE ON admin.DANGKY BY ACCESS;
+AUDIT SELECT, INSERT, UPDATE, DELETE ON admin.MOMON BY ACCESS;
+AUDIT SELECT, INSERT, UPDATE, DELETE ON admin.HOCPHAN BY ACCESS;
+AUDIT SELECT, INSERT, UPDATE, DELETE ON admin.DONVI BY ACCESS;
 
-AUDIT SELECT ON ADMIN.v_nhanvien_trgđv BY ACCESS;
-AUDIT SELECT ON ADMIN.v_momon_gv BY ACCESS;
-AUDIT SELECT ON ADMIN.v_momon_pdt BY ACCESS;
-AUDIT SELECT ON ADMIN.v_momon_trgdv BY ACCESS;
-AUDIT SELECT ON ADMIN.v_momon_sv BY ACCESS;
+AUDIT SELECT ON admin.v_nhanvien_nvcb BY ACCESS;
+AUDIT SELECT ON admin.v_nhanvien_trgđv BY ACCESS;
+AUDIT SELECT ON admin.v_momon_gv BY ACCESS;
+AUDIT SELECT ON admin.v_momon_pdt BY ACCESS;
+AUDIT SELECT ON admin.v_momon_trgdv BY ACCESS;
+AUDIT SELECT ON admin.v_momon_sv BY ACCESS;
+AUDIT SELECT ON admin.v_ds_khoa BY ACCESS;
+AUDIT SELECT ON admin.v_ds_donvi BY ACCESS;
 
 -- Procedure
-AUDIT EXECUTE ON ADMIN.P_VIEW_SCORE_STUDENT_OF_CLASS BY ACCESS;
-AUDIT EXECUTE ON ADMIN.P_VIEW_DANGKY_SV BY ACCESS;
-AUDIT EXECUTE ON ADMIN.P_DELETE_DANGKY_SV BY ACCESS;
-AUDIT EXECUTE ON ADMIN.P_REGISTER_DANGKY_SV BY ACCESS;
+AUDIT EXECUTE ON admin.P_VIEW_SCORE_STUDENT_OF_CLASS BY ACCESS;
+AUDIT EXECUTE ON admin.P_VIEW_DANGKY_SV BY ACCESS;
+AUDIT EXECUTE ON admin.P_DELETE_DANGKY_SV BY ACCESS;
+AUDIT EXECUTE ON admin.P_REGISTER_DANGKY_SV BY ACCESS;
+AUDIT EXECUTE ON admin.P_UPDATE_SINHVIEN BY ACCESS;
+AUDIT EXECUTE ON admin.P_TAO_USER_VA_GRANT_ROLE BY ACCESS;
+
+AUDIT EXECUTE ON admin.F_GET_CUR_SEM BY ACCESS;
+AUDIT EXECUTE ON admin.F_GET_USER_ROLE BY ACCESS;
+AUDIT EXECUTE ON admin.F_VPD_SINHVIEN_SELECT BY ACCESS;
+AUDIT EXECUTE ON admin.F_VPD_SINHVIEN_UPDATE BY ACCESS;
+AUDIT EXECUTE ON admin.F_VPD_SINHVIEN_ID BY ACCESS;
+AUDIT EXECUTE ON admin.F_VPD_DANGKY_SELECT BY ACCESS;
+AUDIT EXECUTE ON admin.F_VPD_DANGKY_U BY ACCESS;
+AUDIT EXECUTE ON admin.F_VPD_DANGKY_ID BY ACCESS;
+
 
 -- ==============================================
 -- Câu 3: Fine-Grained Audit (FGA theo điều kiện)
@@ -55,27 +73,72 @@ BEGIN
   );
 END;
 /
-
 -- b. Xem/sửa lương hoặc phụ cấp nhưng không phải NV TCHC
+--  Tạo bảng chứa NV TCHC 
+CREATE TABLE t_nv_tchc (
+    manv VARCHAR2(20) PRIMARY KEY
+);
+
+--  Insert danh sách nhân viên TCHC 
+INSERT INTO t_nv_tchc (manv)
+SELECT manv FROM admin.nhanvien WHERE vaitro = 'NV TCHC';
+
+COMMIT;
+
+--  Tạo context để lưu trạng thái người dùng
+CREATE OR REPLACE CONTEXT ctx_user USING pkg_ctx;
+
+--  Tạo package để thiết lập context khi đăng nhập
+CREATE OR REPLACE PACKAGE pkg_ctx IS
+  PROCEDURE set_ctx;
+END;
+/
+
+CREATE OR REPLACE PACKAGE BODY pkg_ctx IS
+  PROCEDURE set_ctx IS
+    v_count NUMBER;
+  BEGIN
+    SELECT COUNT(*) INTO v_count
+    FROM t_nv_tchc
+    WHERE manv = SYS_CONTEXT('USERENV', 'SESSION_USER');
+
+    IF v_count > 0 THEN
+      DBMS_SESSION.SET_CONTEXT('ctx_user', 'is_tchc', '1');
+    ELSE
+      DBMS_SESSION.SET_CONTEXT('ctx_user', 'is_tchc', '0');
+    END IF;
+  END;
+END;
+/
+
+--  Gọi thủ công 1 lần để set context cho user hiện tại (hoặc làm trong trigger login)
+BEGIN
+  pkg_ctx.set_ctx;
+END;
+/
+
+--  Xóa chính sách FGA cũ nếu tồn tại
 BEGIN
   DBMS_FGA.DROP_POLICY('ADMIN', 'NHANVIEN', 'fga_luong_read_write');
 EXCEPTION WHEN OTHERS THEN NULL;
 END;
 /
 
+--  Thêm lại chính sách FGA mới, sử dụng context
 BEGIN
   DBMS_FGA.ADD_POLICY(
     object_schema   => 'ADMIN',
     object_name     => 'NHANVIEN',
     policy_name     => 'fga_luong_read_write',
-    audit_condition => 'SYS_CONTEXT(''USERENV'', ''SESSION_USER'') NOT IN (
-                         SELECT MANV FROM ADMIN.NHANVIEN WHERE VAITRO = ''NV TCHC'')',
+    audit_condition => 'SYS_CONTEXT(''ctx_user'', ''is_tchc'') = ''0''',
     audit_column    => 'LUONG,PHUCAP',
     enable          => TRUE,
-    statement_types => 'SELECT,UPDATE'
+    statement_types => 'SELECT,UPDATE',
+    audit_column_opts => DBMS_FGA.ANY_COLUMNS
   );
 END;
 /
+
 
 -- c. SV thao tác INSERT/DELETE/UPDATE sai hoặc ngoài thời gian cho phép
 BEGIN
@@ -101,17 +164,21 @@ END;
 -- Câu 4: Xem dữ liệu nhật ký audit
 -- ==============================================
 -- Xem Standard Audit
-SELECT USERNAME, ACTION_NAME, OBJ_NAME, RETURNCODE,
-       TO_CHAR(TIMESTAMP, 'DD-MM-YYYY HH24:MI:SS') AS AUDIT_TIME
+SELECT
+    USERNAME,
+    ACTION_NAME,
+    OBJ_NAME,
+    RETURNCODE,
+    TO_CHAR(TIMESTAMP, 'DD-MM-YYYY HH24:MI:SS') AS AUDIT_TIME
 FROM DBA_AUDIT_TRAIL
 WHERE OBJ_NAME IN (
-  'NHANVIEN', 'SINHVIEN', 'DANGKY',
-  'V_NHANVIEN_TRGĐV', 'V_MOMON_GV', 'V_MOMON_PDT', 'V_MOMON_TRGDV', 'V_MOMON_SV',
-  'P_VIEW_SCORE_STUDENT_OF_CLASS', 'P_VIEW_DANGKY_SV', 'P_DELETE_DANGKY_SV', 'P_REGISTER_DANGKY_SV'
+    'NHANVIEN', 'SINHVIEN', 'DANGKY', 'MOMON', 'HOCPHAN', 'DONVI',
+    'V_NHANVIEN_NVCB', 'V_NHANVIEN_TRGĐV', 'V_MOMON_GV', 'V_MOMON_PDT',
+    'V_MOMON_TRGDV', 'V_MOMON_SV', 'V_DS_KHOA', 'V_DS_DONVI',
+    'P_VIEW_SCORE_STUDENT_OF_CLASS', 'P_VIEW_DANGKY_SV',
+    'P_DELETE_DANGKY_SV', 'P_REGISTER_DANGKY_SV', 'P_UPDATE_SINHVIEN',
+    'P_TAO_USER_VA_GRANT_ROLE', 'F_GET_CUR_SEM', 'F_GET_USER_ROLE',
+    'F_VPD_SINHVIEN_SELECT', 'F_VPD_SINHVIEN_UPDATE', 'F_VPD_SINHVIEN_ID',
+    'F_VPD_DANGKY_SELECT', 'F_VPD_DANGKY_U', 'F_VPD_DANGKY_ID'
 )
-ORDER BY TIMESTAMP DESC;
-
--- Xem Fine-Grained Audit
-SELECT DB_USER, OBJECT_NAME, SQL_TEXT, TIMESTAMP
-FROM DBA_FGA_AUDIT_TRAIL
 ORDER BY TIMESTAMP DESC;
