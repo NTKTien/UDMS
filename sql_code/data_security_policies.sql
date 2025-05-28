@@ -481,13 +481,41 @@ CREATE OR REPLACE PROCEDURE admin.P_REGISTER_DANGKY_SV (
     p_ketqua  OUT NUMBER
 )
 IS
+    v_HK    NUMBER;
+    v_NAM   NUMBER;
+    v_day   NUMBER := TO_NUMBER(TO_CHAR(SYSDATE, 'DD'));
+    v_month NUMBER := TO_NUMBER(TO_CHAR(SYSDATE, 'MM'));
+    v_year  NUMBER := TO_NUMBER(TO_CHAR(SYSDATE, 'YYYY'));
 BEGIN
-    INSERT INTO DANGKY(MASV, MAMM, DIEMTH, DIEMQT, DIEMCK, DIEMTK) VALUES (sys_context('USERENV', 'SESSION_USER'), p_mamm, null, null, null, null);
+    -- Lấy học kỳ và năm của môn học cần đăng ký
+    SELECT HK, NAM INTO v_HK, v_NAM
+    FROM admin.MOMON
+    WHERE MAMM = p_mamm;
 
-    p_ketqua := SQL%ROWCOUNT;  -- Có  1 dòng bị xóa
+    -- Kiểm tra năm hiện tại trùng với năm của môn học
+    IF v_year = v_NAM THEN
+        -- Kiểm tra điều kiện tháng tương ứng với học kỳ
+        IF (v_HK = 1 AND v_month = 9) OR 
+           (v_HK = 2 AND v_month = 1) OR 
+           (v_HK = 3 AND v_month = 5) THEN
+           
+            -- Nếu ngày trong tháng hợp lệ
+            IF v_day <= 30 THEN
+                INSERT INTO admin.DANGKY (MASV, MAMM, DIEMTH, DIEMQT, DIEMCK, DIEMTK)
+                    VALUES (SYS_CONTEXT('USERENV', 'SESSION_USER'), p_mamm, NULL, NULL, NULL, NULL);
+
+                p_ketqua := SQL%ROWCOUNT;  -- Gán số dòng đã chèn (1 nếu thành công)
+                RETURN;
+            END IF;
+        END IF;
+    END IF;
+
+    -- Nếu không thỏa điều kiện, gán kết quả là 0
+    p_ketqua := 0;
+
 EXCEPTION
     WHEN OTHERS THEN
-        p_ketqua := 0; -- Lỗi bất kỳ cũng coi là thất bại
+        p_ketqua := 0;  -- Gặp lỗi bất kỳ thì trả về 0
 END;
 /
 
