@@ -37,6 +37,9 @@
             this.labelPassword = new System.Windows.Forms.Label();
             this.tbPass = new Guna.UI2.WinForms.Guna2TextBox();
             this.butLogin = new Guna.UI2.WinForms.Guna2Button();
+            this.loginFailedMessage = new Guna.UI2.WinForms.Guna2MessageDialog();
+            this.loginSuccessMessage = new Guna.UI2.WinForms.Guna2MessageDialog();
+            this.missingFieldsMessage = new Guna.UI2.WinForms.Guna2MessageDialog();
             this.panelHeader.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.guna2PictureBox1)).BeginInit();
             this.SuspendLayout();
@@ -99,7 +102,7 @@
             this.labelUsername.ForeColor = System.Drawing.Color.CornflowerBlue;
             this.labelUsername.Location = new System.Drawing.Point(89, 210);
             this.labelUsername.Name = "labelUsername";
-            this.labelUsername.Size = new System.Drawing.Size(106, 28);
+            this.labelUsername.Size = new System.Drawing.Size(87, 21);
             this.labelUsername.TabIndex = 1;
             this.labelUsername.Text = "Username";
             // 
@@ -130,7 +133,7 @@
             this.labelPassword.ForeColor = System.Drawing.Color.CornflowerBlue;
             this.labelPassword.Location = new System.Drawing.Point(89, 315);
             this.labelPassword.Name = "labelPassword";
-            this.labelPassword.Size = new System.Drawing.Size(101, 28);
+            this.labelPassword.Size = new System.Drawing.Size(82, 21);
             this.labelPassword.TabIndex = 1;
             this.labelPassword.Text = "Password";
             // 
@@ -172,9 +175,36 @@
             this.butLogin.Text = "Login";
             this.butLogin.Click += new System.EventHandler(this.butLogin_Click);
             // 
+            // loginFailedMessage
+            // 
+            this.loginFailedMessage.Buttons = Guna.UI2.WinForms.MessageDialogButtons.OK;
+            this.loginFailedMessage.Caption = "Login Failed";
+            this.loginFailedMessage.Icon = Guna.UI2.WinForms.MessageDialogIcon.Error;
+            this.loginFailedMessage.Parent = this;
+            this.loginFailedMessage.Style = Guna.UI2.WinForms.MessageDialogStyle.Default;
+            this.loginFailedMessage.Text = null;
+            // 
+            // loginSuccessMessage
+            // 
+            this.loginSuccessMessage.Buttons = Guna.UI2.WinForms.MessageDialogButtons.OK;
+            this.loginSuccessMessage.Caption = "Login Successful";
+            this.loginSuccessMessage.Icon = Guna.UI2.WinForms.MessageDialogIcon.Information;
+            this.loginSuccessMessage.Parent = this;
+            this.loginSuccessMessage.Style = Guna.UI2.WinForms.MessageDialogStyle.Default;
+            this.loginSuccessMessage.Text = null;
+            // 
+            // missingFieldsMessage
+            // 
+            this.missingFieldsMessage.Buttons = Guna.UI2.WinForms.MessageDialogButtons.OK;
+            this.missingFieldsMessage.Caption = "Missing Information";
+            this.missingFieldsMessage.Icon = Guna.UI2.WinForms.MessageDialogIcon.Error;
+            this.missingFieldsMessage.Parent = this;
+            this.missingFieldsMessage.Style = Guna.UI2.WinForms.MessageDialogStyle.Default;
+            this.missingFieldsMessage.Text = null;
+            // 
             // Login
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 23F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 19F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(496, 512);
             this.Controls.Add(this.butLogin);
@@ -207,5 +237,8 @@
         private System.Windows.Forms.Label labelHeader;
         private Guna.UI2.WinForms.Guna2PictureBox guna2PictureBox1;
         private Guna.UI2.WinForms.Guna2Button butExit;
+        private Guna.UI2.WinForms.Guna2MessageDialog loginFailedMessage;
+        private Guna.UI2.WinForms.Guna2MessageDialog loginSuccessMessage;
+        private Guna.UI2.WinForms.Guna2MessageDialog missingFieldsMessage;
     }
 }

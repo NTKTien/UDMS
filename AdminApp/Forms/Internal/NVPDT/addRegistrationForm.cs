@@ -145,7 +145,7 @@ namespace AdminApp.Forms.Internal.NVPDT
                         break;
                 }
             }
-            catch (Exception ex)
+            catch (Exception)
             {
                 MessageBox.Show("An unexpected error occurred. Please contact the administrator.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }

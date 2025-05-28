@@ -13,12 +13,13 @@ using System.Windows.Forms;
 namespace AdminApp.Forms.Internal
 
 {
-    public partial class Student : Form
+    public partial class StudentForm : Form
     {
-        public Student()
+        public StudentForm()
         {
             InitializeComponent();
             LoadForm();
+
         }
 
         private void LoadForm()

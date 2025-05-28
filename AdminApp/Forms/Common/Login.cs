@@ -35,8 +35,7 @@ namespace AdminApp.Forms
 
             if (string.IsNullOrEmpty(username) || string.IsNullOrEmpty(password))
             {
-                MessageBox.Show("Please enter Username and Password!",
-                                "Missing fields", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                missingFieldsMessage.Show("Please enter Username and Password!");
                 return;
             }
 
@@ -65,7 +64,7 @@ namespace AdminApp.Forms
                 GlobalInfo.Role = role;
                 GlobalInfo.LoginTime = DateTime.Now;
 
-                MessageBox.Show("Login successful!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                loginSuccessMessage.Show("Welcome! You have logged in successfully");
                 //MessageBox.Show("Role hiện tại là: " + role, "Thông báo");
 
 
@@ -81,7 +80,7 @@ namespace AdminApp.Forms
 
                     if (role.Equals("SV", StringComparison.OrdinalIgnoreCase))
                     {
-                        Student s = new Student();
+                        StudentForm s = new StudentForm();
                         s.Show();
                     }
                     else if (role.Equals("NVCB", StringComparison.OrdinalIgnoreCase))
@@ -124,10 +123,9 @@ namespace AdminApp.Forms
                 }
 
             }
-            catch (Exception ex)
+            catch (Exception)
             {
-                MessageBox.Show("Invalid username, password, or container name.\n\nDetail: " + ex.Message,
-                                "Login failed", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                loginFailedMessage.Show("Invalid username or password. Please try again.");
             }
         }
 

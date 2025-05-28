@@ -49,8 +49,8 @@
             this.lbBirthdate = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.panelHeader = new System.Windows.Forms.Panel();
             this.labelHeader = new System.Windows.Forms.Label();
-            this.logo = new Guna.UI2.WinForms.Guna2PictureBox();
             this.tbEmpID = new Guna.UI2.WinForms.Guna2TextBox();
+            this.logo = new Guna.UI2.WinForms.Guna2PictureBox();
             this.panelMain.SuspendLayout();
             this.panelHeader.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.logo)).BeginInit();
@@ -82,7 +82,7 @@
             this.panelMain.Location = new System.Drawing.Point(0, 0);
             this.panelMain.Margin = new System.Windows.Forms.Padding(2);
             this.panelMain.Name = "panelMain";
-            this.panelMain.Size = new System.Drawing.Size(900, 482);
+            this.panelMain.Size = new System.Drawing.Size(720, 386);
             this.panelMain.TabIndex = 0;
             // 
             // cmbRole
@@ -95,10 +95,9 @@
             this.cmbRole.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.cmbRole.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(88)))), ((int)(((byte)(112)))));
             this.cmbRole.ItemHeight = 30;
-            this.cmbRole.Location = new System.Drawing.Point(188, 108);
-            this.cmbRole.Margin = new System.Windows.Forms.Padding(4);
+            this.cmbRole.Location = new System.Drawing.Point(145, 86);
             this.cmbRole.Name = "cmbRole";
-            this.cmbRole.Size = new System.Drawing.Size(210, 36);
+            this.cmbRole.Size = new System.Drawing.Size(169, 36);
             this.cmbRole.TabIndex = 118;
             // 
             // butCancel
@@ -113,10 +112,10 @@
             this.butCancel.FillColor = System.Drawing.Color.Red;
             this.butCancel.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butCancel.ForeColor = System.Drawing.Color.Black;
-            this.butCancel.Location = new System.Drawing.Point(459, 428);
+            this.butCancel.Location = new System.Drawing.Point(367, 342);
             this.butCancel.Margin = new System.Windows.Forms.Padding(2);
             this.butCancel.Name = "butCancel";
-            this.butCancel.Size = new System.Drawing.Size(120, 40);
+            this.butCancel.Size = new System.Drawing.Size(96, 32);
             this.butCancel.TabIndex = 117;
             this.butCancel.Text = "Cancel";
             this.butCancel.Click += new System.EventHandler(this.butCancel_Click);
@@ -133,10 +132,10 @@
             this.butSave.FillColor = System.Drawing.Color.LimeGreen;
             this.butSave.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.butSave.ForeColor = System.Drawing.Color.Black;
-            this.butSave.Location = new System.Drawing.Point(319, 428);
+            this.butSave.Location = new System.Drawing.Point(255, 342);
             this.butSave.Margin = new System.Windows.Forms.Padding(2);
             this.butSave.Name = "butSave";
-            this.butSave.Size = new System.Drawing.Size(120, 40);
+            this.butSave.Size = new System.Drawing.Size(96, 32);
             this.butSave.TabIndex = 116;
             this.butSave.Text = "Add";
             this.butSave.Click += new System.EventHandler(this.butSave_Click);
@@ -148,13 +147,12 @@
             this.cmbDepartment.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cmbDepartment.FocusedColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.cmbDepartment.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.cmbDepartment.Font = new System.Drawing.Font("Segoe UI", 10F);
+            this.cmbDepartment.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cmbDepartment.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(88)))), ((int)(((byte)(112)))));
             this.cmbDepartment.ItemHeight = 30;
-            this.cmbDepartment.Location = new System.Drawing.Point(650, 258);
-            this.cmbDepartment.Margin = new System.Windows.Forms.Padding(4);
+            this.cmbDepartment.Location = new System.Drawing.Point(482, 206);
             this.cmbDepartment.Name = "cmbDepartment";
-            this.cmbDepartment.Size = new System.Drawing.Size(200, 36);
+            this.cmbDepartment.Size = new System.Drawing.Size(205, 36);
             this.cmbDepartment.TabIndex = 115;
             // 
             // cmbGender
@@ -167,10 +165,9 @@
             this.cmbGender.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.cmbGender.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(88)))), ((int)(((byte)(112)))));
             this.cmbGender.ItemHeight = 30;
-            this.cmbGender.Location = new System.Drawing.Point(188, 254);
-            this.cmbGender.Margin = new System.Windows.Forms.Padding(4);
+            this.cmbGender.Location = new System.Drawing.Point(145, 203);
             this.cmbGender.Name = "cmbGender";
-            this.cmbGender.Size = new System.Drawing.Size(210, 36);
+            this.cmbGender.Size = new System.Drawing.Size(169, 36);
             this.cmbGender.TabIndex = 114;
             // 
             // DateTimePickerBirth
@@ -178,12 +175,11 @@
             this.DateTimePickerBirth.Checked = true;
             this.DateTimePickerBirth.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.DateTimePickerBirth.Format = System.Windows.Forms.DateTimePickerFormat.Long;
-            this.DateTimePickerBirth.Location = new System.Drawing.Point(188, 331);
-            this.DateTimePickerBirth.Margin = new System.Windows.Forms.Padding(4);
+            this.DateTimePickerBirth.Location = new System.Drawing.Point(145, 265);
             this.DateTimePickerBirth.MaxDate = new System.DateTime(9998, 12, 31, 0, 0, 0, 0);
             this.DateTimePickerBirth.MinDate = new System.DateTime(1753, 1, 1, 0, 0, 0, 0);
             this.DateTimePickerBirth.Name = "DateTimePickerBirth";
-            this.DateTimePickerBirth.Size = new System.Drawing.Size(210, 38);
+            this.DateTimePickerBirth.Size = new System.Drawing.Size(168, 30);
             this.DateTimePickerBirth.TabIndex = 113;
             this.DateTimePickerBirth.Value = new System.DateTime(2025, 5, 21, 22, 20, 27, 234);
             // 
@@ -198,12 +194,12 @@
             this.tbPhoneNumber.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.tbPhoneNumber.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.tbPhoneNumber.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.tbPhoneNumber.Location = new System.Drawing.Point(650, 331);
-            this.tbPhoneNumber.Margin = new System.Windows.Forms.Padding(2, 4, 2, 4);
+            this.tbPhoneNumber.Location = new System.Drawing.Point(482, 265);
+            this.tbPhoneNumber.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
             this.tbPhoneNumber.Name = "tbPhoneNumber";
             this.tbPhoneNumber.PlaceholderText = "";
             this.tbPhoneNumber.SelectedText = "";
-            this.tbPhoneNumber.Size = new System.Drawing.Size(200, 38);
+            this.tbPhoneNumber.Size = new System.Drawing.Size(204, 30);
             this.tbPhoneNumber.TabIndex = 112;
             // 
             // tbAllowance
@@ -217,12 +213,12 @@
             this.tbAllowance.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.tbAllowance.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.tbAllowance.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.tbAllowance.Location = new System.Drawing.Point(650, 181);
-            this.tbAllowance.Margin = new System.Windows.Forms.Padding(2, 4, 2, 4);
+            this.tbAllowance.Location = new System.Drawing.Point(482, 145);
+            this.tbAllowance.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
             this.tbAllowance.Name = "tbAllowance";
             this.tbAllowance.PlaceholderText = "";
             this.tbAllowance.SelectedText = "";
-            this.tbAllowance.Size = new System.Drawing.Size(200, 38);
+            this.tbAllowance.Size = new System.Drawing.Size(204, 30);
             this.tbAllowance.TabIndex = 111;
             // 
             // tbSalary
@@ -236,12 +232,12 @@
             this.tbSalary.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.tbSalary.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.tbSalary.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.tbSalary.Location = new System.Drawing.Point(650, 108);
-            this.tbSalary.Margin = new System.Windows.Forms.Padding(2, 4, 2, 4);
+            this.tbSalary.Location = new System.Drawing.Point(482, 86);
+            this.tbSalary.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
             this.tbSalary.Name = "tbSalary";
             this.tbSalary.PlaceholderText = "";
             this.tbSalary.SelectedText = "";
-            this.tbSalary.Size = new System.Drawing.Size(200, 38);
+            this.tbSalary.Size = new System.Drawing.Size(204, 30);
             this.tbSalary.TabIndex = 110;
             // 
             // tbFullName
@@ -255,12 +251,12 @@
             this.tbFullName.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.tbFullName.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.tbFullName.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.tbFullName.Location = new System.Drawing.Point(188, 181);
-            this.tbFullName.Margin = new System.Windows.Forms.Padding(2, 4, 2, 4);
+            this.tbFullName.Location = new System.Drawing.Point(145, 145);
+            this.tbFullName.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
             this.tbFullName.Name = "tbFullName";
             this.tbFullName.PlaceholderText = "";
             this.tbFullName.SelectedText = "";
-            this.tbFullName.Size = new System.Drawing.Size(210, 38);
+            this.tbFullName.Size = new System.Drawing.Size(168, 30);
             this.tbFullName.TabIndex = 109;
             // 
             // lbPhone
@@ -268,10 +264,10 @@
             this.lbPhone.AutoSize = false;
             this.lbPhone.BackColor = System.Drawing.Color.Transparent;
             this.lbPhone.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbPhone.Location = new System.Drawing.Point(492, 338);
+            this.lbPhone.Location = new System.Drawing.Point(351, 270);
             this.lbPhone.Margin = new System.Windows.Forms.Padding(2);
             this.lbPhone.Name = "lbPhone";
-            this.lbPhone.Size = new System.Drawing.Size(149, 30);
+            this.lbPhone.Size = new System.Drawing.Size(127, 24);
             this.lbPhone.TabIndex = 106;
             this.lbPhone.Text = "Phone Number";
             // 
@@ -280,10 +276,10 @@
             this.Department.AutoSize = false;
             this.Department.BackColor = System.Drawing.Color.Transparent;
             this.Department.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.Department.Location = new System.Drawing.Point(492, 258);
+            this.Department.Location = new System.Drawing.Point(351, 206);
             this.Department.Margin = new System.Windows.Forms.Padding(2);
             this.Department.Name = "Department";
-            this.Department.Size = new System.Drawing.Size(126, 30);
+            this.Department.Size = new System.Drawing.Size(109, 24);
             this.Department.TabIndex = 105;
             this.Department.Text = "Department";
             // 
@@ -292,10 +288,10 @@
             this.butAllowance.AutoSize = false;
             this.butAllowance.BackColor = System.Drawing.Color.Transparent;
             this.butAllowance.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.butAllowance.Location = new System.Drawing.Point(492, 184);
+            this.butAllowance.Location = new System.Drawing.Point(351, 147);
             this.butAllowance.Margin = new System.Windows.Forms.Padding(2);
             this.butAllowance.Name = "butAllowance";
-            this.butAllowance.Size = new System.Drawing.Size(126, 30);
+            this.butAllowance.Size = new System.Drawing.Size(109, 24);
             this.butAllowance.TabIndex = 104;
             this.butAllowance.Text = "Allowance";
             // 
@@ -304,10 +300,10 @@
             this.lbSalary.AutoSize = false;
             this.lbSalary.BackColor = System.Drawing.Color.Transparent;
             this.lbSalary.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbSalary.Location = new System.Drawing.Point(492, 110);
+            this.lbSalary.Location = new System.Drawing.Point(351, 88);
             this.lbSalary.Margin = new System.Windows.Forms.Padding(2);
             this.lbSalary.Name = "lbSalary";
-            this.lbSalary.Size = new System.Drawing.Size(71, 30);
+            this.lbSalary.Size = new System.Drawing.Size(87, 24);
             this.lbSalary.TabIndex = 103;
             this.lbSalary.Text = "Salary";
             // 
@@ -316,10 +312,10 @@
             this.lbGender.AutoSize = false;
             this.lbGender.BackColor = System.Drawing.Color.Transparent;
             this.lbGender.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbGender.Location = new System.Drawing.Point(44, 258);
+            this.lbGender.Location = new System.Drawing.Point(30, 206);
             this.lbGender.Margin = new System.Windows.Forms.Padding(2);
             this.lbGender.Name = "lbGender";
-            this.lbGender.Size = new System.Drawing.Size(71, 30);
+            this.lbGender.Size = new System.Drawing.Size(102, 24);
             this.lbGender.TabIndex = 101;
             this.lbGender.Text = "Gender";
             // 
@@ -328,10 +324,10 @@
             this.lbFullName.AutoSize = false;
             this.lbFullName.BackColor = System.Drawing.Color.Transparent;
             this.lbFullName.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbFullName.Location = new System.Drawing.Point(44, 184);
+            this.lbFullName.Location = new System.Drawing.Point(30, 147);
             this.lbFullName.Margin = new System.Windows.Forms.Padding(2);
             this.lbFullName.Name = "lbFullName";
-            this.lbFullName.Size = new System.Drawing.Size(128, 30);
+            this.lbFullName.Size = new System.Drawing.Size(102, 24);
             this.lbFullName.TabIndex = 107;
             this.lbFullName.Text = "Full Name";
             // 
@@ -340,10 +336,10 @@
             this.lbRole.AutoSize = false;
             this.lbRole.BackColor = System.Drawing.Color.Transparent;
             this.lbRole.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbRole.Location = new System.Drawing.Point(44, 110);
+            this.lbRole.Location = new System.Drawing.Point(30, 88);
             this.lbRole.Margin = new System.Windows.Forms.Padding(2);
             this.lbRole.Name = "lbRole";
-            this.lbRole.Size = new System.Drawing.Size(128, 30);
+            this.lbRole.Size = new System.Drawing.Size(102, 24);
             this.lbRole.TabIndex = 100;
             this.lbRole.Text = "Role";
             // 
@@ -352,10 +348,10 @@
             this.lbBirthdate.AutoSize = false;
             this.lbBirthdate.BackColor = System.Drawing.Color.Transparent;
             this.lbBirthdate.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbBirthdate.Location = new System.Drawing.Point(44, 338);
+            this.lbBirthdate.Location = new System.Drawing.Point(30, 270);
             this.lbBirthdate.Margin = new System.Windows.Forms.Padding(2);
             this.lbBirthdate.Name = "lbBirthdate";
-            this.lbBirthdate.Size = new System.Drawing.Size(128, 30);
+            this.lbBirthdate.Size = new System.Drawing.Size(102, 24);
             this.lbBirthdate.TabIndex = 102;
             this.lbBirthdate.Text = "Birthdate";
             // 
@@ -367,34 +363,18 @@
             this.panelHeader.Controls.Add(this.tbEmpID);
             this.panelHeader.Dock = System.Windows.Forms.DockStyle.Top;
             this.panelHeader.Location = new System.Drawing.Point(0, 0);
-            this.panelHeader.Margin = new System.Windows.Forms.Padding(4);
             this.panelHeader.Name = "panelHeader";
-            this.panelHeader.Size = new System.Drawing.Size(898, 64);
+            this.panelHeader.Size = new System.Drawing.Size(718, 51);
             this.panelHeader.TabIndex = 99;
             // 
             // labelHeader
             // 
             this.labelHeader.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.labelHeader.Location = new System.Drawing.Point(62, 16);
-            this.labelHeader.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.labelHeader.Location = new System.Drawing.Point(50, 13);
             this.labelHeader.Name = "labelHeader";
-            this.labelHeader.Size = new System.Drawing.Size(185, 34);
+            this.labelHeader.Size = new System.Drawing.Size(148, 27);
             this.labelHeader.TabIndex = 24;
             this.labelHeader.Text = "ADD EMPLOYEE";
-            // 
-            // logo
-            // 
-            this.logo.Anchor = System.Windows.Forms.AnchorStyles.Left;
-            this.logo.FillColor = System.Drawing.Color.Transparent;
-            this.logo.Image = global::AdminApp.Properties.Resources.systemUser_icon;
-            this.logo.ImageRotate = 0F;
-            this.logo.Location = new System.Drawing.Point(5, 2);
-            this.logo.Margin = new System.Windows.Forms.Padding(4);
-            this.logo.Name = "logo";
-            this.logo.Size = new System.Drawing.Size(49, 56);
-            this.logo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.logo.TabIndex = 16;
-            this.logo.TabStop = false;
             // 
             // tbEmpID
             // 
@@ -408,24 +388,37 @@
             this.tbEmpID.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.tbEmpID.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.tbEmpID.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.tbEmpID.Location = new System.Drawing.Point(249, 13);
-            this.tbEmpID.Margin = new System.Windows.Forms.Padding(2, 4, 2, 4);
+            this.tbEmpID.Location = new System.Drawing.Point(199, 10);
+            this.tbEmpID.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
             this.tbEmpID.Name = "tbEmpID";
             this.tbEmpID.PlaceholderText = "";
             this.tbEmpID.SelectedText = "";
-            this.tbEmpID.Size = new System.Drawing.Size(210, 38);
+            this.tbEmpID.Size = new System.Drawing.Size(168, 30);
             this.tbEmpID.TabIndex = 108;
+            // 
+            // logo
+            // 
+            this.logo.Anchor = System.Windows.Forms.AnchorStyles.Left;
+            this.logo.FillColor = System.Drawing.Color.Transparent;
+            this.logo.Image = global::AdminApp.Properties.Resources.systemUser_icon;
+            this.logo.ImageRotate = 0F;
+            this.logo.Location = new System.Drawing.Point(4, 2);
+            this.logo.Name = "logo";
+            this.logo.Size = new System.Drawing.Size(39, 45);
+            this.logo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.logo.TabIndex = 16;
+            this.logo.TabStop = false;
             // 
             // addEmployeeForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(120F, 120F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(96F, 96F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Dpi;
             this.BackColor = System.Drawing.Color.LightBlue;
-            this.ClientSize = new System.Drawing.Size(900, 482);
+            this.ClientSize = new System.Drawing.Size(720, 386);
             this.Controls.Add(this.panelMain);
             this.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
-            this.Margin = new System.Windows.Forms.Padding(2, 4, 2, 4);
+            this.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
             this.Name = "addEmployeeForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "addEmployeeID";

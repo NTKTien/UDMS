@@ -8,6 +8,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using AdminApp.Forms.Internal.Student;
 
 namespace AdminApp.Forms.Internal
 {
@@ -23,6 +24,12 @@ namespace AdminApp.Forms.Internal
 
             tableLayoutPanel1.Parent = homeImg;
             tableLayoutPanel1.BackColor = Color.Transparent;
+        }
+
+        private void butNotify_Click(object sender, EventArgs e)
+        {
+            Notify notify = new Notify();
+            notify.ShowDialog();
         }
     }
 }

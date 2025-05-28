@@ -2,7 +2,7 @@
 
 namespace AdminApp.Forms.Internal
 {
-    partial class Student
+    partial class StudentForm
     {
         /// <summary>
         /// Required designer variable.
