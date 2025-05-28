@@ -161,17 +161,12 @@ BEGIN
         RETURN 'masv = ''' || v_user || '''';
 
     ELSIF v_role = 'NV PĐT' THEN
-        RETURN 'EXISTS (
-                    SELECT 1 FROM momon m
-                    WHERE m.mamm = mamm
-                      AND m.nam = ' || v_year || '
-                      AND (
-                            (m.hk = 1 AND ' || v_month || ' = 9 AND ' || v_day || ' <= 30) OR
-                            (m.hk = 2 AND ' || v_month || ' = 1 AND ' || v_day || ' <= 30) OR
-                            (m.hk = 3 AND ' || v_month || ' = 5 AND ' || v_day || ' <= 30)
-                          )
-                )
-                AND diemth IS NULL AND diemqt IS NULL AND diemck IS NULL AND diemtk IS NULL';
+        RETURN 'EXISTS (SELECT 1 FROM momon m ' ||
+               'WHERE m.mamm = mamm AND m.nam = ' || v_year || ' AND ( ' ||
+               '(m.hk = 1 AND ' || v_month || ' = 9 AND ' || v_day || ' <= 30) OR ' ||
+               '(m.hk = 2 AND ' || v_month || ' = 1 AND ' || v_day || ' <= 30) OR ' ||
+               '(m.hk = 3 AND ' || v_month || ' = 5 AND ' || v_day || ' <= 30))) ' ||
+               'AND diemth IS NULL AND diemqt IS NULL AND diemck IS NULL AND diemtk IS NULL';
 
     ELSIF v_role = 'NV PKT' THEN
         RETURN '1=1';
@@ -450,6 +445,18 @@ BEGIN
 END;
 /
 
+--SV cập nhật DT và DCHI của chính mình
+CREATE OR REPLACE PROCEDURE ADMIN.P_UPDATE_SINHVIEN (
+    v_dt    IN VARCHAR2,
+    v_dchi  IN VARCHAR2
+) AS
+    v_masv VARCHAR2(30) := SYS_CONTEXT('USERENV', 'SESSION_USER');
+BEGIN
+    UPDATE admin.sinhvien
+    SET dt = v_dt,
+        dchi = v_dchi;
+END;
+/
 --SV xóa lớp môn mình đã đăng ký
 CREATE OR REPLACE PROCEDURE admin.P_DELETE_DANGKY_SV (
     p_mamm    IN  admin.DANGKY.MAMM%TYPE,
@@ -493,6 +500,7 @@ GRANT SELECT ON admin.SINHVIEN TO "SV";
 GRANT UPDATE (DCHI, DT) ON admin.SINHVIEN TO "SV";
 GRANT SELECT, INSERT, UPDATE, DELETE ON admin.DANGKY TO "SV";
 GRANT EXECUTE ON admin.P_VIEW_DANGKY_SV TO "SV";
+GRANT EXECUTE ON admin.P_UPDATE_SINHVIEN TO "SV";
 GRANT EXECUTE ON admin.P_DELETE_DANGKY_SV TO "SV";
 GRANT EXECUTE ON admin.P_REGISTER_DANGKY_SV TO "SV";
 
