@@ -100,7 +100,7 @@ CREATE OR REPLACE FUNCTION F_VPD_SINHVIEN_ID (
     object_schema VARCHAR2,
     object_name   VARCHAR2
 ) RETURN VARCHAR2 AS
-    v_user VARCHAR2(30) := SYS_CONTEXT('USERENV', 'SESSION_USER');
+    v_user VARCHAR2(40) := SYS_CONTEXT('USERENV', 'SESSION_USER');
     v_role VARCHAR2(20);
 BEGIN
     IF v_user LIKE 'NV%' THEN
@@ -162,7 +162,7 @@ BEGIN
 
     ELSIF v_role = 'NV PĐT' THEN
         RETURN 'EXISTS (SELECT 1 FROM momon m ' ||
-               'WHERE m.mamm = mamm AND m.nam = ' || v_year || ' AND ( ' ||
+               'WHERE m.mamm = admin.dangky.mamm AND m.nam = ' || v_year || ' AND ( ' ||
                '(m.hk = 1 AND ' || v_month || ' = 9 AND ' || v_day || ' <= 30) OR ' ||
                '(m.hk = 2 AND ' || v_month || ' = 1 AND ' || v_day || ' <= 30) OR ' ||
                '(m.hk = 3 AND ' || v_month || ' = 5 AND ' || v_day || ' <= 30))) ' ||
@@ -172,13 +172,14 @@ BEGIN
         RETURN '1=1';
 
     ELSIF v_role = 'GV' THEN
-        RETURN 'mamm IN (SELECT mamm FROM momon WHERE magv = ''' || v_user || ''')';
+        RETURN 'mamm IN (SELECT mamm FROM admin.dangky.momon WHERE magv = ''' || v_user || ''')';
 
     ELSE
         RETURN '1=0';
     END IF;
 END;
 /
+
 --
 CREATE OR REPLACE FUNCTION F_VPD_DANGKY_U (
     object_schema VARCHAR2,
@@ -214,7 +215,7 @@ BEGIN
     IF v_role = 'SV' THEN
         RETURN 'masv = ''' || v_user || ''' AND ' ||
                'EXISTS (SELECT 1 FROM momon m ' ||
-               'WHERE m.mamm = mamm AND m.nam = ' || v_year || ' AND ( ' ||
+               'WHERE m.mamm = admin.dangky.mamm AND m.nam = ' || v_year || ' AND ( ' ||
                '(m.hk = 1 AND ' || v_month || ' = 9 AND ' || v_day || ' <= 30) OR ' ||
                '(m.hk = 2 AND ' || v_month || ' = 1 AND ' || v_day || ' <= 30) OR ' ||
                '(m.hk = 3 AND ' || v_month || ' = 5 AND ' || v_day || ' <= 30))) ' ||
@@ -222,7 +223,7 @@ BEGIN
     
     ELSIF v_role = 'NV PĐT' THEN
         RETURN 'EXISTS (SELECT 1 FROM momon m ' ||
-               'WHERE m.mamm = mamm AND m.nam = ' || v_year || ' AND ( ' ||
+               'WHERE m.mamm = admin.dangky.mamm AND m.nam = ' || v_year || ' AND ( ' ||
                '(m.hk = 1 AND ' || v_month || ' = 9 AND ' || v_day || ' <= 30) OR ' ||
                '(m.hk = 2 AND ' || v_month || ' = 1 AND ' || v_day || ' <= 30) OR ' ||
                '(m.hk = 3 AND ' || v_month || ' = 5 AND ' || v_day || ' <= 30))) ' ||
@@ -238,7 +239,7 @@ END;
 /
 
 -- 
-CREATE OR REPLACE FUNCTION F_VPD_DANGKY_ID (
+CREATE OR REPLACE FUNCTION admin.F_VPD_DANGKY_ID (
     object_schema VARCHAR2,
     object_name   VARCHAR2
 ) RETURN VARCHAR2 AS
@@ -247,6 +248,7 @@ CREATE OR REPLACE FUNCTION F_VPD_DANGKY_ID (
     v_day    NUMBER := TO_NUMBER(TO_CHAR(SYSDATE, 'DD'));
     v_month  NUMBER := TO_NUMBER(TO_CHAR(SYSDATE, 'MM'));
     v_year   NUMBER := TO_NUMBER(TO_CHAR(SYSDATE, 'YYYY'));
+    v_sql  VARCHAR(2000);
 BEGIN
     -- Xác định vai trò
     IF v_user LIKE 'SV%' THEN
@@ -270,17 +272,19 @@ BEGIN
 
     -- Quyền INSERT & DELETE
     IF v_role = 'SV' THEN
-        RETURN 'masv = ''' || v_user || ''' AND ' ||
-               'EXISTS (SELECT 1 FROM momon m ' ||
-               'WHERE m.mamm = mamm AND m.nam = ' || v_year || ' AND ( ' ||
+         v_sql := 'masv = ''' || v_user || ''' AND ' ||
+               'EXISTS (SELECT 1 FROM admin.momon m ' ||
+               'WHERE m.mamm = admin.dangky.mamm AND m.nam = ' || v_year || ' AND ( ' ||
                '(m.hk = 1 AND ' || v_month || ' = 9 AND ' || v_day || ' <= 30) OR ' ||
                '(m.hk = 2 AND ' || v_month || ' = 1 AND ' || v_day || ' <= 30) OR ' ||
                '(m.hk = 3 AND ' || v_month || ' = 5 AND ' || v_day || ' <= 30))) AND ' ||
                'DIEMTH IS NULL AND DIEMQT IS NULL AND DIEMCK IS NULL AND DIEMTK IS NULL';
+                   DBMS_OUTPUT.PUT_LINE('v_sql: ' || v_sql);
+        RETURN v_sql;
 
     ELSIF v_role = 'NV PĐT' THEN
         RETURN 'EXISTS (SELECT 1 FROM momon m ' ||
-               'WHERE m.mamm = mamm AND m.nam = ' || v_year || ' AND ( ' ||
+               'WHERE m.mamm = admin.dangky.mamm AND m.nam = ' || v_year || ' AND ( ' ||
                '(m.hk = 1 AND ' || v_month || ' = 9 AND ' || v_day || ' <= 30) OR ' ||
                '(m.hk = 2 AND ' || v_month || ' = 1 AND ' || v_day || ' <= 30) OR ' ||
                '(m.hk = 3 AND ' || v_month || ' = 5 AND ' || v_day || ' <= 30))) AND ' ||
@@ -481,38 +485,10 @@ CREATE OR REPLACE PROCEDURE admin.P_REGISTER_DANGKY_SV (
     p_ketqua  OUT NUMBER
 )
 IS
-    v_HK    NUMBER;
-    v_NAM   NUMBER;
-    v_day   NUMBER := TO_NUMBER(TO_CHAR(SYSDATE, 'DD'));
-    v_month NUMBER := TO_NUMBER(TO_CHAR(SYSDATE, 'MM'));
-    v_year  NUMBER := TO_NUMBER(TO_CHAR(SYSDATE, 'YYYY'));
 BEGIN
-    -- Lấy học kỳ và năm của môn học cần đăng ký
-    SELECT HK, NAM INTO v_HK, v_NAM
-    FROM admin.MOMON
-    WHERE MAMM = p_mamm;
-
-    -- Kiểm tra năm hiện tại trùng với năm của môn học
-    IF v_year = v_NAM THEN
-        -- Kiểm tra điều kiện tháng tương ứng với học kỳ
-        IF (v_HK = 1 AND v_month = 9) OR 
-           (v_HK = 2 AND v_month = 1) OR 
-           (v_HK = 3 AND v_month = 5) THEN
-           
-            -- Nếu ngày trong tháng hợp lệ
-            IF v_day <= 30 THEN
-                INSERT INTO admin.DANGKY (MASV, MAMM, DIEMTH, DIEMQT, DIEMCK, DIEMTK)
-                    VALUES (SYS_CONTEXT('USERENV', 'SESSION_USER'), p_mamm, NULL, NULL, NULL, NULL);
-
-                p_ketqua := SQL%ROWCOUNT;  -- Gán số dòng đã chèn (1 nếu thành công)
-                RETURN;
-            END IF;
-        END IF;
-    END IF;
-
-    -- Nếu không thỏa điều kiện, gán kết quả là 0
-    p_ketqua := 0;
-
+        INSERT INTO admin.DANGKY (MASV, MAMM, DIEMTH, DIEMQT, DIEMCK, DIEMTK)
+            VALUES (SYS_CONTEXT('USERENV', 'SESSION_USER'), p_mamm, NULL, NULL, NULL, NULL);
+        p_ketqua := SQL%ROWCOUNT;  -- Gán số dòng đã chèn (1 nếu thành công)
 EXCEPTION
     WHEN OTHERS THEN
         p_ketqua := 0;  -- Gặp lỗi bất kỳ thì trả về 0
