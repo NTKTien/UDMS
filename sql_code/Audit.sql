@@ -54,22 +54,66 @@ AUDIT EXECUTE ON admin.F_VPD_DANGKY_ID BY ACCESS;
 -- Câu 3: Fine-Grained Audit (FGA theo điều kiện)
 -- ==============================================
 -- a. Cập nhật điểm nhưng không phải NV PKT
+--  TẠO BẢNG LƯU DANH SÁCH NHÂN VIÊN PHÒNG KHẢO THÍ (NV PKT)
+CREATE TABLE t_nv_pkt (
+    manv VARCHAR2(20) PRIMARY KEY
+);
+
+--  CHÈN NHỮNG NHÂN VIÊN CÓ VAITRO = 'NV PKT' VÀO BẢNG TRÊN
+INSERT INTO t_nv_pkt (manv)
+SELECT manv FROM admin.nhanvien WHERE vaitro = 'NV PKT';
+
+COMMIT;
+
+--  TẠO CONTEXT ĐỂ LƯU TRẠNG THÁI NGƯỜI DÙNG (PKT HAY KHÔNG)
+CREATE OR REPLACE CONTEXT ctx_user USING pkg_ctx_pkt ACCESSED GLOBALLY;
+
+--  TẠO PACKAGE ĐỂ THIẾT LẬP CONTEXT TỰ ĐỘNG
+CREATE OR REPLACE PACKAGE pkg_ctx_pkt IS
+  PROCEDURE set_ctx;
+END;
+/
+CREATE OR REPLACE PACKAGE BODY pkg_ctx_pkt IS
+  PROCEDURE set_ctx IS
+    v_count NUMBER;
+  BEGIN
+    SELECT COUNT(*) INTO v_count
+    FROM t_nv_pkt
+    WHERE manv = SYS_CONTEXT('USERENV', 'SESSION_USER');
+
+    IF v_count > 0 THEN
+      DBMS_SESSION.SET_CONTEXT('ctx_user', 'is_pkt', '1');
+    ELSE
+      DBMS_SESSION.SET_CONTEXT('ctx_user', 'is_pkt', '0');
+    END IF;
+  END;
+END;
+/
+
+-- GỌI THỦ CÔNG ĐỂ SET CONTEXT KHI ĐĂNG NHẬP
+BEGIN
+  pkg_ctx_pkt.set_ctx;
+END;
+/
+
+-- XÓA CHÍNH SÁCH FGA CŨ (NẾU ĐÃ TỒN TẠI)
 BEGIN
   DBMS_FGA.DROP_POLICY('ADMIN', 'DANGKY', 'fga_diem_update');
 EXCEPTION WHEN OTHERS THEN NULL;
 END;
 /
 
+-- THÊM CHÍNH SÁCH FGA MỚI: KIỂM TRA UPDATE TRÁI PHÉP ĐIỂM
 BEGIN
   DBMS_FGA.ADD_POLICY(
-    object_schema   => 'ADMIN',
-    object_name     => 'DANGKY',
-    policy_name     => 'fga_diem_update',
-    audit_condition => 'SYS_CONTEXT(''USERENV'', ''SESSION_USER'') NOT IN (
-                         SELECT MANV FROM ADMIN.NHANVIEN WHERE VAITRO = ''NV PKT'')',
-    audit_column    => 'DIEMTH,DIEMQT,DIEMCK,DIEMTK',
-    enable          => TRUE,
-    statement_types => 'UPDATE'
+    object_schema       => 'ADMIN',
+    object_name         => 'DANGKY',
+    policy_name         => 'fga_diem_update',
+    audit_condition     => 'SYS_CONTEXT(''ctx_user'', ''is_pkt'') = ''0''', -- Không phải NV PKT
+    audit_column        => 'DIEMTH, DIEMQT, DIEMCK, DIEMTK',
+    statement_types     => 'UPDATE',
+    audit_column_opts   => DBMS_FGA.ANY_COLUMNS,
+    enable              => TRUE
   );
 END;
 /
@@ -141,6 +185,7 @@ END;
 
 
 -- c. SV thao tác INSERT/DELETE/UPDATE sai hoặc ngoài thời gian cho phép
+-- c. SV thao tác INSERT/DELETE/UPDATE sai (khác chính mình)
 BEGIN
   DBMS_FGA.DROP_POLICY('ADMIN', 'DANGKY', 'fga_sv_illegal_edit');
 EXCEPTION WHEN OTHERS THEN NULL;
@@ -151,14 +196,14 @@ BEGIN
   DBMS_FGA.ADD_POLICY(
     object_schema   => 'ADMIN',
     object_name     => 'DANGKY',
-policy_name     => 'fga_sv_illegal_edit',
-    audit_condition => 'MASV != SYS_CONTEXT(''USERENV'', ''SESSION_USER'') 
-                        OR F_CHECK_14_DAYS(MAMM) = FALSE',
+    policy_name     => 'fga_sv_illegal_edit',
+    audit_condition => 'MASV != SYS_CONTEXT(''USERENV'', ''SESSION_USER'')',
     statement_types => 'INSERT,DELETE,UPDATE',
     enable          => TRUE
   );
 END;
 /
+
 
 -- ==============================================
 -- Câu 4: Xem dữ liệu nhật ký audit
@@ -182,3 +227,19 @@ WHERE OBJ_NAME IN (
     'F_VPD_DANGKY_SELECT', 'F_VPD_DANGKY_U', 'F_VPD_DANGKY_ID'
 )
 ORDER BY TIMESTAMP DESC;
+
+SELECT
+  DB_USER,
+  OBJECT_SCHEMA,
+  OBJECT_NAME,
+  POLICY_NAME,
+  STATEMENT_TYPE,
+  SQL_TEXT,
+  TIMESTAMP AS AUDIT_TIME,
+  SESSION_ID,
+  OS_USER,
+  USERHOST
+FROM
+  DBA_FGA_AUDIT_TRAIL
+ORDER BY
+  TIMESTAMP DESC;
