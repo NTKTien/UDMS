@@ -121,7 +121,7 @@ BEGIN
 END;
 /
 
-CREATE OR REPLACE FUNCTION F_VPD_DANGKY_SELECT (
+CREATE OR REPLACE FUNCTION admin.F_VPD_DANGKY_SELECT (
     object_schema VARCHAR2,
     object_name   VARCHAR2
 ) RETURN VARCHAR2 AS
@@ -172,7 +172,7 @@ BEGIN
         RETURN '1=1';
 
     ELSIF v_role = 'GV' THEN
-        RETURN 'mamm IN (SELECT mamm FROM admin.dangky.momon WHERE magv = ''' || v_user || ''')';
+        RETURN 'mamm IN (SELECT mamm FROM admin.momon WHERE magv = ''' || v_user || ''')';
 
     ELSE
         RETURN '1=0';
