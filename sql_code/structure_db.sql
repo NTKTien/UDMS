@@ -40,7 +40,7 @@ END;
 
 CREATE PLUGGABLE DATABASE pdbqldlnb
   ADMIN USER admin IDENTIFIED BY 123 ROLES = (dba)
-   FILE_NAME_CONVERT = ('/opt/oracle/oradata/XE/pdbseed/', '/opt/oracle/oradata/XE/pdbqldlnb/')
+--   FILE_NAME_CONVERT = ('/opt/oracle/oradata/XE/pdbseed/', '/opt/oracle/oradata/XE/pdbqldlnb/')
   ;
 
 
@@ -238,13 +238,12 @@ CREATE OR REPLACE DIRECTORY dpdir AS '/opt/oracle/admin/XE/dpdump/';
 CREATE USER backup_admin IDENTIFIED BY 123 QUOTA UNLIMITED ON system;
 GRANT CONNECT, RESOURCE TO backup_admin;
 
-
 GRANT DATAPUMP_IMP_FULL_DATABASE TO backup_admin;
 GRANT DATAPUMP_EXP_FULL_DATABASE TO backup_admin;
 
 GRANT READ, WRITE ON DIRECTORY dpdir TO backup_admin;
 
---SETUP cho việc phục hồi băng flashback CHẠY  BẰNG SQLPLUS
+--SETUP cho việc phục hồi băng flashback, CHẠY  BẰNG SQLPLUS
 --SHUTDOWN IMMEDIATE;
 --STARTUP MOUNT;
 --
@@ -269,12 +268,12 @@ ALTER SESSION SET CONTAINER = PDBQLDLNB;
 ALTER SESSION SET current_schema = admin;
 
 -- Bật Row Movement cho tất cả các bảng (bắt buộc cho Flashback Table)
-ALTER TABLE SINHVIEN ENABLE ROW MOVEMENT;
-ALTER TABLE DANGKY ENABLE ROW MOVEMENT;
-ALTER TABLE DONVI ENABLE ROW MOVEMENT;
-ALTER TABLE HOCPHAN ENABLE ROW MOVEMENT;
-ALTER TABLE MOMON ENABLE ROW MOVEMENT;
-ALTER TABLE NHANVIEN ENABLE ROW MOVEMENT;
+--ALTER TABLE SINHVIEN ENABLE ROW MOVEMENT;
+--ALTER TABLE DANGKY ENABLE ROW MOVEMENT;
+--ALTER TABLE DONVI ENABLE ROW MOVEMENT;
+--ALTER TABLE HOCPHAN ENABLE ROW MOVEMENT;
+--ALTER TABLE MOMON ENABLE ROW MOVEMENT;
+--ALTER TABLE NHANVIEN ENABLE ROW MOVEMENT;
 
 --  Tạo Flashback Data Archive để lưu lịch sử dài ngày
 -- Cấp quyền cần thiết
@@ -302,3 +301,29 @@ ALTER TABLE NHANVIEN FLASHBACK ARCHIVE fda_archive;
 GRANT FLASHBACK ANY TABLE TO admin;
 GRANT SELECT ON V$DATABASE TO admin;
 GRANT EXECUTE ON DBMS_FLASHBACK TO admin;
+
+-- SETUP sao lưu hằng ngày
+BEGIN
+  -- Xóa job nếu đã tồn tại
+  BEGIN
+    DBMS_SCHEDULER.drop_job('EXPDP_DAILY_BACKUP_JOB', force => TRUE);
+  EXCEPTION
+    WHEN OTHERS THEN
+      IF SQLCODE != -27475 THEN  -- ORA-27475: job does not exist
+        RAISE;
+      END IF;
+  END;
+
+  --tần suất 3 phút 1 lần
+  DBMS_SCHEDULER.create_job (
+    job_name        => 'EXPDP_DAILY_BACKUP_JOB',
+    job_type        => 'EXECUTABLE',
+    job_action      => '/opt/oracle/scripts/backup/backup.sh',
+    start_date      => SYSTIMESTAMP,
+    repeat_interval => 'FREQ=MINUTELY;INTERVAL=3',
+    enabled         => TRUE,
+    comments        => 'Backup schema admin mỗi 3 phút'
+  );
+END;
+/
+
