@@ -40,7 +40,7 @@ END;
 
 CREATE PLUGGABLE DATABASE pdbqldlnb
   ADMIN USER admin IDENTIFIED BY 123 ROLES = (dba)
-  -- FILE_NAME_CONVERT = ('/opt/oracle/oradata/XE/pdbseed/', '/opt/oracle/oradata/XE/pdbqldlnb/')
+   FILE_NAME_CONVERT = ('/opt/oracle/oradata/XE/pdbseed/', '/opt/oracle/oradata/XE/pdbqldlnb/')
   ;
 
 
@@ -48,22 +48,13 @@ ALTER PLUGGABLE DATABASE pdbqldlnb OPEN;
 
 ALTER SESSION SET CONTAINER = pdbqldlnb;
 
-ALTER USER admin
-    QUOTA UNLIMITED ON system;
+ALTER USER admin QUOTA UNLIMITED ON system;
 
-GRANT
-    CREATE USER
-TO admin;
+GRANT CREATE USER TO admin;
 
-GRANT
-    CREATE SESSION,
-    ALTER USER,
-    DROP USER
-TO admin;
+GRANT CREATE SESSION, ALTER USER, DROP USER TO admin;
 
-GRANT
-    GRANT ANY ROLE
-TO admin;
+GRANT GRANT ANY ROLE TO admin;
 
 ALTER SESSION SET CONTAINER = pdbqldlnb;
 
@@ -239,3 +230,75 @@ BEGIN
 END;
 /
 
+-- setup cho việc sao lưu bằng data bump
+-- Tạo folder lưu trữ file dump cho backup dữ liệu 
+CREATE OR REPLACE DIRECTORY dpdir AS '/opt/oracle/admin/XE/dpdump/';
+
+-- Tạo admin phục vụ cho backup
+CREATE USER backup_admin IDENTIFIED BY 123 QUOTA UNLIMITED ON system;
+GRANT CONNECT, RESOURCE TO backup_admin;
+
+
+GRANT DATAPUMP_IMP_FULL_DATABASE TO backup_admin;
+GRANT DATAPUMP_EXP_FULL_DATABASE TO backup_admin;
+
+GRANT READ, WRITE ON DIRECTORY dpdir TO backup_admin;
+
+--SETUP cho việc phục hồi băng flashback CHẠY  BẰNG SQLPLUS
+--SHUTDOWN IMMEDIATE;
+--STARTUP MOUNT;
+--
+--
+---- Bật ARCHIVELOG
+--ALTER DATABASE ARCHIVELOG;
+--
+---- Bật Flashback
+--ALTER DATABASE FLASHBACK ON;
+--
+---- Mở database lại
+--ALTER DATABASE OPEN;
+
+ALTER SESSION SET CONTAINER = CDB$ROOT;
+
+-- Thiết lập thư mục và dung lượng cho Flash Recovery Area (FRA)
+ALTER SYSTEM SET DB_RECOVERY_FILE_DEST = '/opt/oracle/FRA' SCOPE=BOTH;
+ALTER SYSTEM SET DB_RECOVERY_FILE_DEST_SIZE = 10G SCOPE=BOTH;
+
+-- Chuyển vào đúng PDB và schema
+ALTER SESSION SET CONTAINER = PDBQLDLNB;
+ALTER SESSION SET current_schema = admin;
+
+-- Bật Row Movement cho tất cả các bảng (bắt buộc cho Flashback Table)
+ALTER TABLE SINHVIEN ENABLE ROW MOVEMENT;
+ALTER TABLE DANGKY ENABLE ROW MOVEMENT;
+ALTER TABLE DONVI ENABLE ROW MOVEMENT;
+ALTER TABLE HOCPHAN ENABLE ROW MOVEMENT;
+ALTER TABLE MOMON ENABLE ROW MOVEMENT;
+ALTER TABLE NHANVIEN ENABLE ROW MOVEMENT;
+
+--  Tạo Flashback Data Archive để lưu lịch sử dài ngày
+-- Cấp quyền cần thiết
+GRANT FLASHBACK ARCHIVE ADMINISTER TO admin;
+
+-- Tạo tablespace lưu trữ
+CREATE TABLESPACE fda_ts 
+DATAFILE '/opt/oracle/oradata/fda01.dbf' 
+SIZE 100M AUTOEXTEND ON;
+
+-- Tạo Flashback Archive
+CREATE FLASHBACK ARCHIVE fda_archive 
+TABLESPACE fda_ts 
+RETENTION 30 DAY;
+
+-- Gán các bảng cần theo dõi
+ALTER TABLE SINHVIEN FLASHBACK ARCHIVE fda_archive;
+ALTER TABLE DANGKY FLASHBACK ARCHIVE fda_archive;
+ALTER TABLE DONVI FLASHBACK ARCHIVE fda_archive;
+ALTER TABLE HOCPHAN FLASHBACK ARCHIVE fda_archive;
+ALTER TABLE MOMON FLASHBACK ARCHIVE fda_archive;
+ALTER TABLE NHANVIEN FLASHBACK ARCHIVE fda_archive;
+
+
+GRANT FLASHBACK ANY TABLE TO admin;
+GRANT SELECT ON V$DATABASE TO admin;
+GRANT EXECUTE ON DBMS_FLASHBACK TO admin;

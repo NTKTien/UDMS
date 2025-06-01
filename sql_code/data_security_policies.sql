@@ -543,3 +543,4 @@ GRANT select ON admin.v_ds_donvi TO "NV TCHC";
 GRANT NVCB TO "TRGĐV";
 GRANT SELECT ON admin.v_momon_trgdv TO "TRGĐV";
 GRANT SELECT ON admin.v_nhanvien_trgđv TO "TRGĐV";
+
