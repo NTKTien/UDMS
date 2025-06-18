@@ -327,3 +327,17 @@ BEGIN
 END;
 /
 
+CREATE OR REPLACE PROCEDURE create_user_with_base_privileges (
+    p_username IN VARCHAR2,
+    p_password IN VARCHAR2
+) AUTHID CURRENT_USER IS
+BEGIN
+    EXECUTE IMMEDIATE 'CREATE USER ' || p_username || ' IDENTIFIED BY "' || p_password || '"';
+    EXECUTE IMMEDIATE 'GRANT CREATE SESSION TO ' || p_username;
+    COMMIT;
+EXCEPTION
+    WHEN OTHERS THEN
+        ROLLBACK;
+        RAISE;
+END;
+/

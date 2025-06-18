@@ -163,9 +163,9 @@ BEGIN
     ELSIF v_role = 'NV PĐT' THEN
         RETURN 'EXISTS (SELECT 1 FROM momon m ' ||
                'WHERE m.mamm = admin.dangky.mamm AND m.nam = ' || v_year || ' AND ( ' ||
-               '(m.hk = 1 AND ' || v_month || ' = 9 AND ' || v_day || ' <= 30) OR ' ||
-               '(m.hk = 2 AND ' || v_month || ' = 1 AND ' || v_day || ' <= 30) OR ' ||
-               '(m.hk = 3 AND ' || v_month || ' = 5 AND ' || v_day || ' <= 30))) ' ||
+               '(m.hk = 1 AND ' || v_month || ' = 9 AND ' || v_day || ' <= 14) OR ' ||
+               '(m.hk = 2 AND ' || v_month || ' = 1 AND ' || v_day || ' <= 14) OR ' ||
+               '(m.hk = 3 AND ' || v_month || ' = 5 AND ' || v_day || ' <= 14))) ' ||
                'AND diemth IS NULL AND diemqt IS NULL AND diemck IS NULL AND diemtk IS NULL';
 
     ELSIF v_role = 'NV PKT' THEN
@@ -216,17 +216,17 @@ BEGIN
         RETURN 'masv = ''' || v_user || ''' AND ' ||
                'EXISTS (SELECT 1 FROM momon m ' ||
                'WHERE m.mamm = admin.dangky.mamm AND m.nam = ' || v_year || ' AND ( ' ||
-               '(m.hk = 1 AND ' || v_month || ' = 9 AND ' || v_day || ' <= 30) OR ' ||
-               '(m.hk = 2 AND ' || v_month || ' = 1 AND ' || v_day || ' <= 30) OR ' ||
-               '(m.hk = 3 AND ' || v_month || ' = 5 AND ' || v_day || ' <= 30))) ' ||
+               '(m.hk = 1 AND ' || v_month || ' = 9 AND ' || v_day || ' <= 14) OR ' ||
+               '(m.hk = 2 AND ' || v_month || ' = 1 AND ' || v_day || ' <= 14) OR ' ||
+               '(m.hk = 3 AND ' || v_month || ' = 5 AND ' || v_day || ' <= 14))) ' ||
                'AND diemth IS NULL AND diemqt IS NULL AND diemck IS NULL AND diemtk IS NULL';
     
     ELSIF v_role = 'NV PĐT' THEN
         RETURN 'EXISTS (SELECT 1 FROM momon m ' ||
                'WHERE m.mamm = admin.dangky.mamm AND m.nam = ' || v_year || ' AND ( ' ||
-               '(m.hk = 1 AND ' || v_month || ' = 9 AND ' || v_day || ' <= 30) OR ' ||
-               '(m.hk = 2 AND ' || v_month || ' = 1 AND ' || v_day || ' <= 30) OR ' ||
-               '(m.hk = 3 AND ' || v_month || ' = 5 AND ' || v_day || ' <= 30))) ' ||
+               '(m.hk = 1 AND ' || v_month || ' = 9 AND ' || v_day || ' <= 14) OR ' ||
+               '(m.hk = 2 AND ' || v_month || ' = 1 AND ' || v_day || ' <= 14) OR ' ||
+               '(m.hk = 3 AND ' || v_month || ' = 5 AND ' || v_day || ' <= 14))) ' ||
                'AND diemth IS NULL AND diemqt IS NULL AND diemck IS NULL AND diemtk IS NULL';
     
     ELSIF v_role = 'NV PKT' THEN
@@ -275,9 +275,9 @@ BEGIN
          v_sql := 'masv = ''' || v_user || ''' AND ' ||
                'EXISTS (SELECT 1 FROM admin.momon m ' ||
                'WHERE m.mamm = admin.dangky.mamm AND m.nam = ' || v_year || ' AND ( ' ||
-               '(m.hk = 1 AND ' || v_month || ' = 9 AND ' || v_day || ' <= 30) OR ' ||
-               '(m.hk = 2 AND ' || v_month || ' = 1 AND ' || v_day || ' <= 30) OR ' ||
-               '(m.hk = 3 AND ' || v_month || ' = 5 AND ' || v_day || ' <= 30))) AND ' ||
+               '(m.hk = 1 AND ' || v_month || ' = 9 AND ' || v_day || ' <= 14) OR ' ||
+               '(m.hk = 2 AND ' || v_month || ' = 1 AND ' || v_day || ' <= 14) OR ' ||
+               '(m.hk = 3 AND ' || v_month || ' = 5 AND ' || v_day || ' <= 14))) AND ' ||
                'DIEMTH IS NULL AND DIEMQT IS NULL AND DIEMCK IS NULL AND DIEMTK IS NULL';
                    DBMS_OUTPUT.PUT_LINE('v_sql: ' || v_sql);
         RETURN v_sql;
@@ -285,9 +285,9 @@ BEGIN
     ELSIF v_role = 'NV PĐT' THEN
         RETURN 'EXISTS (SELECT 1 FROM momon m ' ||
                'WHERE m.mamm = admin.dangky.mamm AND m.nam = ' || v_year || ' AND ( ' ||
-               '(m.hk = 1 AND ' || v_month || ' = 9 AND ' || v_day || ' <= 30) OR ' ||
-               '(m.hk = 2 AND ' || v_month || ' = 1 AND ' || v_day || ' <= 30) OR ' ||
-               '(m.hk = 3 AND ' || v_month || ' = 5 AND ' || v_day || ' <= 30))) AND ' ||
+               '(m.hk = 1 AND ' || v_month || ' = 9 AND ' || v_day || ' <= 14) OR ' ||
+               '(m.hk = 2 AND ' || v_month || ' = 1 AND ' || v_day || ' <= 14) OR ' ||
+               '(m.hk = 3 AND ' || v_month || ' = 5 AND ' || v_day || ' <= 14))) AND ' ||
                'DIEMTH IS NULL AND DIEMQT IS NULL AND DIEMCK IS NULL AND DIEMTK IS NULL';
 
     ELSE
@@ -495,6 +495,21 @@ EXCEPTION
 END;
 /
 
+--Tạo người dùng với vai trò cơ bản
+CREATE OR REPLACE PROCEDURE create_user_with_base_privileges (
+    p_username IN VARCHAR2,
+    p_password IN VARCHAR2
+) AUTHID CURRENT_USER IS
+BEGIN
+    EXECUTE IMMEDIATE 'CREATE USER ' || p_username || ' IDENTIFIED BY "' || p_password || '"';
+    EXECUTE IMMEDIATE 'GRANT CREATE SESSION TO ' || p_username;
+    COMMIT;
+EXCEPTION
+    WHEN OTHERS THEN
+        ROLLBACK;
+        RAISE;
+END;
+/
 ------------------------------------- CẤP QUYỀN -------------------------------------
 -------------------------------------------------------------------------------------
 
